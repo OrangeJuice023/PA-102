@@ -24,7 +24,12 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/09 Topic 3.3|Topic 3.3: American colonization (1898 to 1946)]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.6 The Military, Uniformed, and Security Bureaucracy|4.6 The Military, Uniformed, and Security Bureaucracy]]

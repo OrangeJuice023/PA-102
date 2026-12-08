@@ -18,6 +18,8 @@ The **patronage / spoils system** (jobs given as political rewards).
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/01 Foundational Concepts|Foundational concepts (before Topic 2)]]
 - [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
 - [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]

@@ -26,7 +26,12 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/08 Topic 3.2|Topic 3.2: Spanish colonization (1521; 1565 to 1898)]]
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/Practice Questions|Finals Practice Questions]]

@@ -27,10 +27,15 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/07 Topic 3.1|Topic 3.1: Precolonial period]]
 - [[Topics/08 Topic 3.2|Topic 3.2: Spanish colonization (1521; 1565 to 1898)]]
 - [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|4.5 The Government Corporate and Enterprise Bureaucracy]]
 - [[Finals/5.3 Crises and Futureproofing the Bureaucracy|5.3 Crises and Futureproofing the Bureaucracy]]
 - [[Finals/Practice Questions|Finals Practice Questions]]

@@ -5,6 +5,11 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
+- [x] Step 10 (2026-12-09): brains segregated (concept notes split "Where it
+  appears" by coverage); finals study aids shipped (23 "In plain words"
+  glosses + Key-terms section per topic, all grounded in adopted text).
+  UI batch shipped earlier: floating Display panel, wide landing, sticky
+  tabs, centered focus (taste gate re-passed, 0 FAIL).
 - [x] Step 9 (2026-12-09): Chapter 5 shipped — Topics 5.1 (friction/ADR, from
   Second Year PDF pp. 53–59), 5.2 (street-level/citizenship, pp. 60–63), 5.3
   (Nancarrow thesis + video pointers, thinly sourced, Check-flagged); 4.x gap

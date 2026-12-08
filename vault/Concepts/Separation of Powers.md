@@ -19,6 +19,8 @@ Separation of powers **prevents concentrating** legislative, executive, and judi
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/02 Topic 2|Topic 2: Institutional overview of the Philippines]]
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/08 Topic 3.2|Topic 3.2: Spanish colonization (1521; 1565 to 1898)]]

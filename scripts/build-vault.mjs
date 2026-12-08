@@ -272,7 +272,14 @@ for (const c of CONCEPTS) {
     tags: ["concept"],
     topics: where.map((t) => yamlStr(`[[${notePath(t)}]]`)),
   })
-  const list = where.map((t) => `- [[${notePath(t)}|${titles[notePath(t)]}]]`).join("\n")
+  // The two brains stay segregated: appearances group by coverage.
+  const links = (ts) => ts.map((t) => `- [[${notePath(t)}|${titles[notePath(t)]}]]`).join("\n")
+  const groups = []
+  const mid = where.filter((t) => t.coverage === "midterm")
+  const fin = where.filter((t) => t.coverage === "finals")
+  if (mid.length) groups.push(`**Midterm**\n\n${links(mid)}`)
+  if (fin.length) groups.push(`**Finals**\n\n${links(fin)}`)
+  const list = groups.join("\n\n")
   const origin = TOPICS.find((t) => t.file === c.source && t.coverage === "midterm")
   const copied = `*Copied from [[${notePath(origin)}|${titles[notePath(origin)]}]].*`
   const definition = OWNER_DEFINITIONS[c.name]

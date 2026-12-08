@@ -22,5 +22,7 @@ Responds to excessive centralization: authority is **constitutionally divided** 
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
 - [[Topics/16 Practice Questions|Likely exam questions]]

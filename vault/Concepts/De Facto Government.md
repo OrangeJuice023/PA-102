@@ -17,6 +17,8 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/01 Foundational Concepts|Foundational concepts (before Topic 2)]]
 - [[Topics/09 Topic 3.3|Topic 3.3: American colonization (1898 to 1946)]]
 - [[Topics/10 Topic 3.4|Topic 3.4: British and Japanese occupation]]

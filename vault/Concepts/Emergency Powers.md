@@ -24,7 +24,12 @@ Congress may authorize the President, by law, to exercise powers necessary and p
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/15 OCT 3 Raw Notes|OCT 3 - RAW NOTES]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.2 The Legislative and Judicial Bureaucracies|4.2 The Legislative and Judicial Bureaucracies]]

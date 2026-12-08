@@ -26,6 +26,11 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.2 The Legislative and Judicial Bureaucracies|4.2 The Legislative and Judicial Bureaucracies]]

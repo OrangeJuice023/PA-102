@@ -16,6 +16,8 @@ The PH was an **unincorporated territory** of the US.
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/09 Topic 3.3|Topic 3.3: American colonization (1898 to 1946)]]
 - [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
 - [[Topics/16 Practice Questions|Likely exam questions]]

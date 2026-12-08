@@ -17,6 +17,8 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
 - [[Topics/06 Topic 2.5|Topic 2.5: Public demands and the street-level dilemma]]

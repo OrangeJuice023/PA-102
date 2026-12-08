@@ -25,6 +25,8 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/01 Foundational Concepts|Foundational concepts (before Topic 2)]]
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/07 Topic 3.1|Topic 3.1: Precolonial period]]
@@ -35,5 +37,8 @@ topics:
 - [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|4.7 Local, Regional, and Intergovernmental Bureaucracies]]
 - [[Finals/5.2 Street-level Bureaucracy and Citizenship|5.2 Street-level Bureaucracy and Citizenship]]

@@ -22,5 +22,7 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
 - [[Topics/16 Practice Questions|Likely exam questions]]

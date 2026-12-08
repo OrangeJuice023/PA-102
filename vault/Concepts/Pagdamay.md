@@ -22,5 +22,7 @@ The PH has a **pangulo regime** where the **executive is supreme**, rooted in th
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/16 Practice Questions|Likely exam questions]]

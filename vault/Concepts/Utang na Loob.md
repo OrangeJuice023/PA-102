@@ -18,6 +18,8 @@ A **"debt of good will"** from receiving someone's kindness.
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/02 Topic 2|Topic 2: Institutional overview of the Philippines]]
 - [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
 - [[Topics/05 Topic 2.4|Topic 2.4: Context of Philippine governance]]

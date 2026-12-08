@@ -24,6 +24,8 @@ The legislative branch primarily makes laws and performs oversight. The Judiciar
 
 The November 7 and in-class notes describe legislative power as **plenary**: broad, general, and comprehensive. The point is that Congress may legislate on a wide range of public matters, but its authority remains constitutionally limited. Plenary does not mean unlimited or immune from judicial review.
 
+**In plain words:** Congress can make laws about almost anything — but "almost" is doing real work: the Constitution sets the boundaries, and courts can strike down laws that cross them.
+
 The lecture also connects legislative power to the State's three inherent powers:
 
 - **Police power:** regulation for public welfare, health, safety, morals, and general welfare.
@@ -84,6 +86,8 @@ A classmate's notes head this discussion "Power of the Purse" (Art. VI, Secs. 25
 - **Section 25(5):** No law may authorize a transfer of appropriations, except the augmentation-from-savings exception. This is the provision the Court applied in Macalintal v. COMELEC below.
 - **Section 25(6):** Discretionary funds for particular officials must be used for public purposes, supported by vouchers, and governed by law.
 - **Section 25(7):** If Congress fails to pass the next General Appropriations Bill, the previous year's General Appropriations Act is deemed reenacted.
+
+**In plain words:** The power of the purse cuts both ways: it lets Congress control spending, but the no-transfer and no-increase rules mean Congress cannot move money around freely either.
 - **Section 29(1):** No money may be paid out of the Treasury except by an appropriation made by law.
 - **Section 29(2)–(3):** Public money generally cannot support religious groups or leaders (with narrow exceptions such as chaplains in the military, penal institutions, orphanages, or leprosaria); special-purpose tax proceeds may be used only for that purpose.
 
@@ -160,6 +164,8 @@ This second component is significant because judicial review is not limited to o
 - **Court of Appeals:** the notes draw the key distinction between **adjudicative functions** (resolving cases and issuing decisions) and **administrative functions** (case processing, records, finance, personnel, technology, and security) that let the Court operate.
 - **Court of Tax Appeals:** a specialized collegiate court for tax disputes, with its own judicial and administrative structure — Presiding Justice and Associate Justices; Clerk of Court and Division Clerks; Office of Legal and Technical Services (research and analysis); Office of Administrative and Finance Services (personnel, finances, facilities); and an Internal Audit Service.
 - **Sandiganbayan:** The lecture calls it the "weird" one out — classified as a collegiate court but functioning like both a trial and an appellate court. It is the people's court for citizens' grievances against public officials: a special court for specified graft and corruption cases, recognized under both the 1973 and 1987 Constitutions, with jurisdiction set by the applicable laws, the offense, and the accused's position or rank. Guiding principle: public office is a public trust.
+
+**In plain words:** Think of the Sandiganbayan as the anti-graft court: graft cases against public officials go here, not to ordinary trial courts.
 - **Trial courts:** where cases normally begin and factual issues are first resolved (see the hierarchy discussion below). The in-class notes add the working vocabulary: a **branch** or **sala** is a trial courtroom with a judge, and the **chamber** is the judge's private office.
 
 #### Judicial independence and administration
@@ -236,6 +242,21 @@ The notes also identify several special adjudicatory bodies:
 
 **Macalintal v. PET:** The notes cite the doctrine that resolving presidential election contests is a traditional judicial function, so Supreme Court Justices sitting as the PET do not violate the constitutional restriction on non-judicial assignments.
 
+### Key terms
+
+- **Plenary power** — Congress's broad, general, comprehensive legislative authority, still constitutionally limited.
+- **Power of the purse** — Congress's Art VI Secs 25/29 control over appropriations and spending, which also restricts Congress itself.
+- **Quorum** — a majority of each House, needed to do business.
+- **Veto override** — two-thirds of all members of each House, voting separately, defeats a veto.
+- **Item veto** — the President's veto of specific items in appropriation, revenue, or tariff bills.
+- **Riders** — unrelated provisions barred from the General Appropriations Bill (Sec 25(2)).
+- **Inquiries in aid of legislation** — the Sec 21 power, exercised under published rules with rights protections.
+- **Contempt power** — inquiries include compelling pertinent testimony (Arnault).
+- **Reenacted budget** — last year's GAA governs when Congress fails to pass a new one (25(7)).
+- **Senate Secretariat** — continuing staff support, distinct from the elected Senate Proper.
+- **En banc** — full-Court decision required for constitutional cases.
+- **Fiscal autonomy** — Judiciary appropriations cannot drop below last year's and release automatically.
+
 ### Key takeaways for 4.2
 
 - Congress has broad legislative power, but every exercise remains subject to constitutional limits.
@@ -270,6 +291,8 @@ They are governed by **Article IX-A** and the specific provisions of Articles IX
 - **Executive Commissions** are created by law to execute specific mandates. The lecture's examples are the National Labor Relations Commission (NLRC) and the Employees Compensation Commission (ECC).
 
 This is the lecture's institutional distinction — it is not a claim that all three are formal Article IX commission categories.
+
+**In plain words:** Only three bodies are Constitutional Commissions. If it was not created by Article IX with that independence, it may be independent without being a "Constitutional Commission" — the label is a legal status, not a compliment.
 
 Under Article IX-A:
 
@@ -353,6 +376,8 @@ The lecture adds historical context: the Ombudsman idea originated in Sweden and
 
 The Ombudsman is an independent constitutional office. The Ombudsman is an impeachable officer; the office is not ordinarily subject to the President's control or disciplinary supervision. The Act, however, contains important limits and exceptions to the Ombudsman's disciplinary authority, including matters involving officials removable only by impeachment and members of Congress and the Judiciary.
 
+**In plain words:** The Ombudsman is the government's own prosecutor against itself: it investigates public officials and brings graft cases to the Sandiganbayan.
+
 **Ifurung v. Carpio Morales, G.R. No. 232131 (April 24, 2018):** listed in the 4.3 readings. Doctrine: Section 8(3) of RA 6770 is constitutional — the Ombudsman and deputies are appointed to FULL seven-year terms from appointment (expired or unexpired vacancy alike), because the Ombudsman is not an Article IX commission (only rank-and-salary parity under Section 10 applies).
 
 > **Check:** Doctrine summarized from digests of the decision, not from the lecture notes — confirm against the full text before quoting.
@@ -366,6 +391,8 @@ The Ombudsman is an independent constitutional office. The Ombudsman is an impea
 The CHR is an independent constitutional office with a human-rights mandate. The notes emphasize its investigative function: it investigates alleged violations involving civil and political rights, makes findings, and recommends appropriate action. The lecture notes identify **Executive Order No. 163** in connection with the CHR.
 
 The CHR investigates and makes factual findings concerning alleged human-rights violations within its constitutional mandate. It does not function as a criminal court or criminal prosecution office. Findings may be referred to the DOJ for prosecution or to the appropriate government agency for action. Courts adjudicate cases.
+
+**In plain words:** The CHR investigates and exposes; it is the courts and prosecutors that punish. Remember Cariño: to investigate is not to adjudicate.
 
 **Cariño v. CHR, G.R. No. 96681 (December 2, 1991):** listed in the 4.3 readings. Doctrine: the CHR has NO adjudicatory power — "to investigate is not to adjudicate"; it may receive evidence and make findings of fact on civil and political-rights violations but cannot try and decide cases like courts or quasi-judicial bodies.
 
@@ -389,6 +416,19 @@ The CHR investigates and makes factual findings concerning alleged human-rights 
 - **Senate trial:** Senators must take an oath or affirmation before acting. When the President is on trial, the Chief Justice presides but does not vote. Conviction requires the concurrence of two-thirds of all Senate Members. Judgment is limited to removal from office and disqualification from holding public office, without prejudice to separate criminal prosecution: an impeached official may still be tried and punished criminally outside the impeachment court.
 
 > **Check:** The class notes' initiation shorthand ("by any citizen or a complaint made by at least 1/3rd of the House") is garbled — the procedure above follows Article XI, Section 3. Confirm exact wording against the Constitution. The notes also state removal as the limit; disqualification is added per Section 3(7) — confirm.
+
+### Key terms
+
+- **Constitutional Commissions** — only the CSC, COMELEC, and COA (Art IX).
+- **Staggered terms** — first appointees' differing lengths (CSC 7/5/3) vs regular seven-year terms.
+- **Merit and fitness** — the CSC's civil-service standard.
+- **Suffrage** — the right that COMELEC-administered elections protect.
+- **Disallowance** — COA's strike against irregular, unnecessary, excessive, extravagant, or unconscionable spending.
+- **Special Prosecutor** — the Ombudsman's prosecution arm.
+- **Impeachable officers** — President, VP, SC members, commission members, Ombudsman.
+- **Initiation vs trial** — the House starts impeachment; the Senate decides.
+- **One-year bar** — no second initiation against the same official within a year.
+- **Investigate vs adjudicate** — the CHR's boundary (Cariño).
 
 ### Key takeaways for 4.3
 
@@ -472,6 +512,8 @@ The lecture emphasizes that the national budget is an instrument of national dev
 
 The Second Year notes label DOF, BTr, and DepDev the **"in-betweens"**: each does both accumulation and utilization — DOF through the BESF and public debt, BTr through the Treasury Single Account, and DepDev through the Philippine Development Plan. They connect the two sides because revenue must be held, managed against debt, matched to planned priorities, and released for spending: generation alone is not a budget, and allocation alone is not cash.
 
+**In plain words:** Follow the money in three steps: the government collects it (accumulation), spends it (utilization), and gets checked on it (audit). Every agency in this topic sits in one of those steps.
+
 **Bureau of the Treasury (BTr)**  
 **Legal basis:** Administrative Code, Book IV, Title II, Chapter 4, Sections 29–32.
 
@@ -497,6 +539,8 @@ RA 12145 reorganized NEDA into DepDev and reconstituted the NEDA Board as the Ec
 The class notes use an illustrative classroom example — not a claim about actual UP appropriations — involving a change in the allocation for UP between the NEP, GAB, and GAA. The point is that congressional deliberations may change individual allocations before enactment, subject to constitutional and statutory budget rules, including the Article VI, Section 25(1) bar on increasing the President's recommended operating appropriations.
 
 The Second Year notes state that "Unprogrammed Appropriations are illegal" and that every item must be itemized. Preserve this as the lecture-note statement; do not repeat it as an absolute legal rule.
+
+**In plain words:** "Illegal" here has a precise meaning: specific court-voided increases, not the whole budget category. Read the Check note before repeating the shorthand.
 
 > **Check:** Unprogrammed Appropriations are a distinct budget category subject to legal conditions and current judicial directives — not every unprogrammed item is illegal. On October 20, 2026, the Supreme Court invalidated specific increases or provisions involving the 2024, 2025, and 2026 budgets (not a blanket declaration): https://sc.judiciary.gov.ph/sc-holds-unprogrammed-appropriations-subject-to-guidelines-voids-congressional-increases-in-2024-and-2025-budgets/ The DBM's October 25, 2026 statement says unaffected provisions remain implementable subject to their legal bases, funding conditions, and budget procedures: https://www.dbm.gov.ph/index.php/management-2/4332-dbm-to-comply-with-sc-directives-on-2026-ua-unaffected-budget-provisions-remain-implementable Verify current status before quoting.
 
@@ -565,12 +609,27 @@ The Insurance Commission supervises insurance and pre-need providers. The notes 
 
 The Nov. 7 lecture groups BSP, PDIC, SEC, and the Insurance Commission within the wider financial-stability system. They remain separate regulators with distinct mandates. The SEC is not a unit under the BSP.
 
+**In plain words:** Four separate watchdogs, four separate jobs: the BSP guards money and banks, PDIC guards depositors, the SEC guards corporations and investors, and the Insurance Commission guards policyholders. None works for the others.
+
 ### C. Related professional regulators
 
 The notes also identify Professional Regulatory Boards, including Accountancy and Customs Brokers, operating under the Professional Regulation Commission. They regulate professional practice and standards in their respective fields. The lecture notes refer to 46 PRBs under the PRC. This is related to financial administration but should not be confused with the core fiscal and monetary agencies.
 
 > [!plain] Source note
 > The PRC confirms 46 Professional Regulatory Boards. Source: https://prc.gov.ph/professional-regulatory-boards
+
+### Key terms
+
+- **Accumulation / utilization / auditing** — collect, spend, check.
+- **NEP → GAB → GAA** — proposal, bill, enacted appropriations law.
+- **BESF** — the expenditure program plus its financing sources.
+- **TSA** — the unified government cash structure (Treasury Single Account).
+- **Augmentation from savings** — the only appropriation-transfer exception (25(5)).
+- **Unprogrammed appropriations** — a distinct conditional category, not blanket-illegal.
+- **Monetary Board** — the BSP's policy-making body.
+- **Prudential regulation** — keeping banks sound.
+- **Receivership and liquidation** — PDIC's closed-bank role since 1992.
+- **Bancassurance** — selling insurance inside bank premises without required equity.
 
 ### Key takeaways for 4.4
 
@@ -605,6 +664,8 @@ The law establishes a centralized framework for the governance and monitoring of
 - Ensuring that governing boards are competent and act in the interest of the State.
 - Adopting reasonable compensation and avoiding excessive remuneration.
 - Separating regulatory functions from proprietary or commercial activities where required.
+
+**In plain words:** RA 10149 asks first whether the corporate form is even justified — the government should not run a corporation just because it can.
 
 **Coverage and exclusions (Section 4).** The Act applies to GOCCs, GICPs/GCEs, and government financial institutions, including their subsidiaries — but excludes the Bangko Sentral ng Pilipinas, state universities and colleges, cooperatives, local water districts, economic zone authorities, and research institutions. Proviso: in economic zone authorities and research institutions, the President appoints one-third of the board members from the list submitted by the GCG.
 
@@ -666,6 +727,8 @@ The notes cite the **Administrative Code of 1987, Introductory Provisions, Secti
 
 **For purposes of RA 10149**, Section 3(o) expands the term GOCC to include GICPs/GCEs and GFIs as defined in that Act. This does not erase the distinction under the general Administrative Code definition: an entity may be an instrumentality with corporate powers without being a GOCC in the strict Section 2(13) sense, while still falling within RA 10149's expanded coverage.
 
+**In plain words:** Shares decide it: no shares and no members, no GOCC — that is why the LRTA counts as an instrumentality instead. Form first, label second.
+
 > [!plain] Source note
 > The LRTA decision quotes and applies these Section 2(10) and 2(13) definitions: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/18/68398
 
@@ -682,6 +745,8 @@ The notes cite the **Administrative Code of 1987, Introductory Provisions, Secti
 - COA did not commit grave abuse of discretion in disallowing the payments.
 - The lawyer-payees who had already rendered legal services in good faith were not required to refund the amounts they received. This payee-protection point is separate from the personal liability of the approving officers.
 - The Court relieved Alejandrino and Pasetes of personal liability because their participation was ministerial — as Head of Human Resources and Administration and as Acting Treasurer — they were not involved in policy-making or decision-making on the hiring, and bad faith was not shown. This was the Court's case-specific ruling, not a blanket rule immunizing all officers involved in audit disallowances.
+
+**In plain words:** A disallowance punishes the decision, not everyone who touched the paper: approve in bad faith and you pay; process papers in good faith and you walk.
 
 **Takeaway:** A COA disallowance does not automatically make every officer involved personally liable. The official's role in the transaction, actual participation in the decision, and good faith matter. For COA's side of the audit relationship, see [[Finals/4.3 Constitutional Commissions and Independent Bodies|Topic 4.3]] and [[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy|Topic 4.4]].
 
@@ -700,6 +765,19 @@ The notes cite the **Administrative Code of 1987, Introductory Provisions, Secti
 **Takeaway:** Legal classification matters. Hindi porke may corporate powers ang isang government entity, GOCC na agad ito. Its legal form and the use of its property affect the applicable tax treatment.
 
 **Date note:** The class notes list June 29, 2022, but the official decision is dated June 28, 2022.
+
+### Key terms
+
+- **GOCC** — state-owned stock or non-stock corporation for public needs (51%+ rule).
+- **GICP/GCE** — instrumentality with corporate powers but no shares or members (LRTA).
+- **GFI** — government financial institutions (LandBank, DBP, GSIS, SSS, PDIC).
+- **GCG** — the central GOCC oversight body under the OP.
+- **Instrumentality** — non-integrated agency with special functions, possibly corporate powers.
+- **Chartered institution** — created by special charter (SUCs, monetary authority).
+- **OGCC concurrence** — required with COA's before a GOCC hires private counsel.
+- **Disallowance** — COA strike; personal liability turns on role and good faith.
+- **Beneficial users** — private lessees taxed on exempt-entity property (LRTA).
+- **Ministerial participation** — paper-processing role relieved of liability (Alejandrino).
 
 ### Key takeaways for 4.5
 
@@ -765,6 +843,8 @@ Key constitutional provisions:
 - **Article XVI, Section 4:** the AFP is composed of a citizen armed force, with a regular force maintained as necessary for State security.
 - **Article XVI, Section 5:** military members must uphold the Constitution, respect people's rights, maintain professionalism, remain insulated from partisan politics, and comply with restrictions on appointment to civilian government positions. The Chief of Staff's tour of duty is generally limited to three years, subject to the constitutional exception.
 
+**In plain words:** The Constitution puts civilians over soldiers, always: the President commands the AFP, the police answer through civilian channels, and no uniform exempts anyone from the Bill of Rights.
+
 #### Department of National Defense and AFP
 
 **Administrative Code, Book IV, Title VIII** sets out the national-defense framework, including the Department of National Defense, AFP, National Security Council, and National Intelligence Coordinating Agency.
@@ -792,6 +872,8 @@ The notes list the Philippine Army, Philippine Navy, Philippine Air Force, and M
 
 The Act defines and penalizes terrorism-related offenses and provides mechanisms for investigation and prevention, subject to constitutional safeguards and judicial authorization requirements. The notes identify detention and surveillance rules, including judicial authorization for surveillance and bank inquiry. Because these provisions are rights-sensitive, cite the precise statutory text and current jurisprudence rather than relying on shorthand summaries.
 
+**In plain words:** Security powers grow teeth — detention, surveillance, bank inquiry — but each tooth needs a judge's signature first.
+
 #### Self-Reliant Defense Posture
 
 **RA 12024 (2024), Self-Reliant Defense Posture Revitalization Act**
@@ -818,6 +900,8 @@ The President is Commander-in-Chief of the AFP under Article VII, Section 18. Th
 - **PPSC:** training and professional development for public-safety personnel.
 
 **RA 8551 (1998), PNP Reform and Reorganization Act** reinforced the civilian nature of the PNP, strengthened NAPOLCOM, introduced personnel and training requirements, and strengthened community accountability mechanisms such as the People's Law Enforcement Board.
+
+**In plain words:** Soldiers fight threats to the state; police keep civilian order. Same uniforms-and-ranks look, totally different chains of command.
 
 #### Carpio v. Executive Secretary, G.R. No. 96409 (February 14, 1992)
 
@@ -870,6 +954,20 @@ The November 7 discussion raises several useful analytical points:
 
 > **Check:** The class note criticizing the PNP's rank nomenclature and describing it as unconstitutional is a lecture observation, not a settled legal conclusion in the dossier. Verify the specific law or issuance and the controlling court ruling before presenting that claim as doctrine.
 
+### Key terms
+
+- **Civilian supremacy** — civilian authority always over the military (Art II Sec 3).
+- **Commander-in-Chief** — the President over the AFP (Art VII Sec 18).
+- **Call-out powers** — suppressing lawless violence, invasion, rebellion.
+- **Citizen armed force** — the AFP's constitutional composition (Art XVI Sec 4).
+- **Courts-martial** — general, special, and summary (CA 408).
+- **RA 7055 transfer** — specified crimes moved to civil courts.
+- **NAPOLCOM** — administrative control and operational supervision of the PNP.
+- **DILG** — the local-governance, peace-and-order, public-safety framework (RA 6975).
+- **PLEB** — the community accountability board.
+- **INTERPOL NCB** — the PNP-held liaison channel (MO 92).
+- **PCTC** — the EO 62/100 transnational-crime concerted program.
+
 ### Key takeaways for 4.6
 
 - Civilian authority is constitutionally supreme over the military.
@@ -900,6 +998,8 @@ The lecture also links local/intergovernmental administration to the long-runnin
 
 **General supervision vs. control:** General supervision means ensuring that local governments act within the law. It does not ordinarily allow the President to substitute the national government's judgment for the lawful discretion of an LGU. Control is broader and includes the power to alter, modify, or replace a subordinate's action within the legal limits of the relationship.
 
+**In plain words:** Supervision means the President can say "that is illegal, stop"; control would mean "do it my way instead." The Constitution gives only the first one over LGUs.
+
 ### B. Local Government Code and devolution
 
 **RA 7160 (1991), Local Government Code**
@@ -915,6 +1015,8 @@ The Code strengthened local autonomy by transferring powers, responsibilities, a
 - **National supervision:** autonomy operates within the Constitution and national laws.
 
 The lecture phrase “creatures of the State” means LGUs are established and governed within the constitutional and statutory framework of the Republic. It does not mean that local autonomy is meaningless; autonomy is itself constitutionally protected.
+
+**In plain words:** LGUs are created by the state but protected by the Constitution: Manila cannot abolish your city on a whim, and your city cannot ignore national law.
 
 ### C. Metropolitan Manila and intergovernmental coordination
 
@@ -963,6 +1065,8 @@ The Supreme Court held that EO 220 did not create a new political or territorial
 
 The Court held that a single province, Ifugao, could not by itself constitute an autonomous region. The constitutional concept of a region requires a grouping of more than one province, city, municipality, or geographical area, as contemplated by Article X.
 
+**In plain words:** Autonomy needs three yeses: Congress writes the organic act, the people approve it in a plebiscite, and the region actually forms. The Cordillera failed at the ballot box twice; Bangsamoro passed.
+
 ### F. Bangsamoro
 
 **RA 11054 (2018), Bangsamoro Organic Law**
@@ -1003,6 +1107,19 @@ For local and intergovernmental administration, the lecture emphasizes:
 
 These points help connect 4.7 to 4.6: security concerns may have a local or regional dimension, but local governance should not be reduced to a security problem. Most LGU functions concern ordinary democratic representation, local services, fiscal administration, and development.
 
+### Key terms
+
+- **General supervision** — ensuring lawfulness, not substituting judgment (Art X Sec 4).
+- **Devolution** — powers and resources moved to LGUs (RA 7160).
+- **Sanggunian** — the local legislature at each level.
+- **Fiscal autonomy** — local revenues plus the lawful national-tax share.
+- **MMDA** — metro coordinator, not an LGU (RA 7924).
+- **BCDA/SBMA** — bases-to-growth conversion (RA 7227).
+- **EO 220** — the transitional Cordillera CRA/CEB arrangement.
+- **Organic act + plebiscite** — autonomy's two gates (Art X Sec 18).
+- **BARMM** — the autonomous entity under RA 11054.
+- **Wali / Chief Minister** — ceremonial head / parliamentary head.
+
 ### Key takeaways for 4.7
 
 - LGUs are creatures of the State, but local autonomy is constitutionally protected.
@@ -1033,6 +1150,8 @@ Routing rules in the lecture notes:
 - Appeals go to the PRESIDENT where the claim or property value exceeds ₱1,000,000. The President's decision is final.
 - The Secretary of Justice dictates the implementing rules and regulations.
 
+**In plain words:** Pure law questions go up to the Justice Secretary for a final answer; mixed fact-and-law fights go to whoever is the government's lawyer for those parties — and million-peso fights can reach the President's desk.
+
 > **Check:** Confirm the Section 66–71 numbering and the exact routing language against EO 292 before quoting.
 
 ### B. DOJ Uniform Rules on Dispute Resolution (arbitration track)
@@ -1046,7 +1165,9 @@ Filing map:
 
 The head of the adjudicating office organizes an arbitration tribunal (Chairman plus two members picked by the head); a pure question of law gets a sole arbitrator. Within 15 days of the petition the tribunal issues an Order to Respond (answer within 30 days, copy to the claimant), then notices a mandatory conciliation conference within 5 days after the answer or lapse — representatives must hold settlement authority. Without settlement, a preliminary conference follows within 3 months (admissions, simplification, hearing plan); its order defines and limits the issues and controls the proceedings.
 
-Defaults are strict: a missing claimant means dismissal; a missing respondent means ex parte proceedings. The preliminary brief must reach the other side 3 days before the conference (failure equals non-attendance). An abandoning claimant faces motu proprio dismissal. Hearings happen only for factual issues; otherwise the case is decided on documents.
+Defaults are strict: a missing claimant means dismissal; a missing respondent means ex parte proceedings.
+
+**In plain words:** Skip your hearing and you lose by default: claimants get dismissed, respondents get judged without them. The system punishes no-shows, not wrong answers. The preliminary brief must reach the other side 3 days before the conference (failure equals non-attendance). An abandoning claimant faces motu proprio dismissal. Hearings happen only for factual issues; otherwise the case is decided on documents.
 
 Appeals follow the same rule as Administrative Code Section 70. General provisions: the Section 66 exclusions apply; the Rules of Court do not (except by analogy or suppletory application); unobjected non-compliance waives objection; no court intervention during proceedings; records stay confidential without both parties' consent.
 
@@ -1078,6 +1199,21 @@ Other ADR forms named: third-person evaluation, mini-trial, and mediation-arbitr
 - Component city/municipality vs. HUC, or HUC vs. HUC → the respective Sanggunian(s) of all parties.
 - No settlement in 60 days → certification; formal trial and decision within 60 days of the certificate.
 
+### Key terms
+
+- **Attorney-General** — the SOJ role for questions of law (binding rulings).
+- **SolGen** — fact-and-law arbiter for NGA-only parties.
+- **OGCC** — fact-and-law arbiter among GOCCs.
+- **Arbitration panel** — one representative per party plus an SOJ/SolGen chair.
+- **₱1M appeal** — the presidential-review threshold; the President is final.
+- **Conciliation** — the mandatory settlement conference.
+- **Ex parte** — one-sided proceedings on respondent default.
+- **Motu proprio dismissal** — the tribunal-initiated drop of abandoned claims.
+- **Compromise agreement** — settlement needing authority plus signatures.
+- **OADR** — the ADR training, certification, and coordination office.
+- **ADR exclusions** — labor, status, family, jurisdiction, legitime, criminal, non-compromisable.
+- **Sanggunian ladder** — the Sec 118 boundary forum by level.
+
 ### Key takeaways for 5.1
 
 - Intra-government disputes follow special rules, not ordinary court procedure.
@@ -1099,6 +1235,8 @@ Policy is made in offices but felt on the street. Topic 5.2 pairs two readings: 
 - They must meet citizen demands AND achieve policy objectives, under occupational rigidity and professional ideologies.
 - They experience their work as RELATIONSHIPS more than as rules or policies.
 - Authority paradox: higher officials hold more formal authority, but SLBs affect citizens' lives more.
+
+**In plain words:** The president signs the policy, but the clerk across the counter decides your day. That gap — between authority on paper and power in person — is what this whole topic is about.
 - SLB is granular and context-specific; it differs across policy settings.
 - The literature runs on two tracks: the POLISCI view (elected–bureaucrat–voter relations; wary of discretion's negatives) and the POLICY view (SLBs as implementers and (re)formulators; optimistic about discretion).
 - Knowledge gap: formal documents (rules, SOPs) are well studied; the unwritten craft knowledge administrators pass down is barely known.
@@ -1115,6 +1253,8 @@ The project: redefine citizens' roles in decision-making participation and in ac
 - Four elements of democratic vision: individual freedom plus responsibility; popular sovereignty plus political equality; a legal system against arbitrariness; human rationality and its power over events.
 - Democracy exceeds the ballot: a way of life, of relating to others and the state, of collective decision-making toward liberty, social justice, and equity.
 - Three models: ELITE democracy (the vote merely picks among elite bids for power); PARTICIPATORY democracy (good leaders make good citizens — ruling and being ruled, shaping public will); INDIGENOUS democracy (pragmatic, participatory, representative, common-good-centered — absent from formal democracy).
+
+**In plain words:** Elite democracy lets you pick your rulers; participatory democracy lets you be one; indigenous democracy asks what the community actually needs. The exam wants all three in one line each.
 - Citizenship: a legalistic frame, but better seen as belonging to a community plus negotiation of rights and duties — "an identity defined by a bundle of rights and duties and by an awareness of others in a similar position."
 - The good citizen goes beyond taxpaying and honest voting: asserting rights, defending the voiceless, respecting the environment, treating all equally.
 - Obligations run BOTH ways, citizen and state; Filipinos practice DUALISM — self-interest against the community good.
@@ -1123,6 +1263,21 @@ The project: redefine citizens' roles in decision-making participation and in ac
 - Honest caveats: officials and institutions have proved unreliable citizenship promoters; the community-vs-nation dichotomy persists; too little democracy discourse happens in our languages.
 - The citizen must be free AND responsible — not either alone.
 - Five actions: structural anti-poverty reforms; reexamine value-forming institutions (inculcate, not indoctrinate); cross-cultural activities across sectors; Filipino and Philippine languages in all transactions; harness formal and informal participation spaces.
+
+### Key terms
+
+- **Street-level bureaucrat** — the frontline worker facing citizens.
+- **Discretion** — frontline judgment calls.
+- **Relationships over rules** — how SLBs frame their work.
+- **Authority paradox** — less formal power, more life impact.
+- **PolSci track** — wary of discretion.
+- **Policy track** — optimistic about discretion.
+- **Craft knowledge** — the unwritten know-how gap.
+- **Elite democracy** — the vote picks among elites.
+- **Participatory democracy** — ruling and being ruled.
+- **Indigenous democracy** — pragmatic, communal, absent formally.
+- **Dualism** — self-interest vs community good.
+- **Free AND responsible** — Diokno's citizen formula.
 
 ### Key takeaways for 5.2
 
@@ -1145,6 +1300,8 @@ Susan Nancarrow, "What Comes After Bureaucracy? The Rise of Post-Bureaucratic Go
 
 Core claim: a new model is emerging — POST-BUREAUCRATIC GOVERNANCE, a way of organizing power, accountability, and decision-making beyond rigid hierarchies. It replaces centralized control with distributed, adaptive, and networked forms of governance.
 
+**In plain words:** Bureaucracy means orders flow down a pyramid. Post-bureaucracy means decisions spread across a network. The essay argues crises break pyramids faster than networks.
+
 The essay's eight-part arc: bureaucracy as the industrial-age machine; how neoliberalism propped up — and hollowed out — bureaucracy; a simple definition of post-bureaucratic governance; why now (the drivers of the shift); what it looks like; what is lost and gained after bureaucracy; the bigger paradigm shift; and what comes next.
 
 > **Check:** This section follows the essay's headings and thesis only — the full piece was not in the notes. Read Nancarrow before the exam; do not quote body arguments from this summary.
@@ -1155,6 +1312,14 @@ The essay's eight-part arc: bureaucracy as the industrial-age machine; how neoli
 - Crisis in Perception, "The Deepening Crisis — How Global Governance Became Fragmented" (YouTube, 7 March 2026).
 
 > **Check:** No transcript or notes for either video are in any source in hand. Watch both and take your own notes; nothing here substitutes for them.
+
+### Key terms
+
+- **Post-bureaucratic governance** — distributed, adaptive, networked beyond hierarchy.
+- **Centralized control** — what it replaces.
+- **Neoliberal hollowing** — propped up yet emptied bureaucracy.
+- **Paradigm shift** — the bigger frame Nancarrow claims.
+- **Drivers of the shift** — why now (read the essay).
 
 ### Key takeaways for 5.3
 

@@ -16,6 +16,8 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/02 Topic 2|Topic 2: Institutional overview of the Philippines]]
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/16 Practice Questions|Likely exam questions]]

@@ -20,10 +20,15 @@ topics:
 
 ## Where it appears
 
+**Midterm**
+
 - [[Topics/02 Topic 2|Topic 2: Institutional overview of the Philippines]]
 - [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
 - [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
 - [[Topics/15 OCT 3 Raw Notes|OCT 3 - RAW NOTES]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+
+**Finals**
+
 - [[Finals/4.2 The Legislative and Judicial Bureaucracies|4.2 The Legislative and Judicial Bureaucracies]]
 - [[Finals/Practice Questions|Finals Practice Questions]]
