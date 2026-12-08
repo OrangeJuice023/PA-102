@@ -323,27 +323,40 @@ fs.writeFileSync(
   ),
 )
 
-// Second Brain page: every concept (alphabetical) with its copied definition
-// and the topics it connects. The interactive map is drawn by the website
+// Second Brain pages: one per coverage. Each lists the concepts appearing in
+// that coverage (alphabetical) with the copied definition and the topics it
+// connects. The interactive map is drawn by the website
 // (quartz/components/pa102/SecondBrainGraph.tsx); in Obsidian use Graph view.
 const shortName = (t) => (t?.topic ? `Topic ${t.topic}` : t.file.replace(/^\d+ /, ""))
-const conceptBlocks = [...CONCEPTS]
-  .sort((a, b) => a.name.localeCompare(b.name))
-  .map((c) => {
-    const topics = appearances
-      .get(c.name)
-      .map((idx) => TOPICS[idx])
-      .map((t) => `[[${notePath(t)}|${shortName(t)}]]`)
-      .join(" · ")
-    // Prefer the owner's fuller definition here; the concept note keeps both.
-    const owner = OWNER_DEFINITIONS[c.name]
-    const definition = owner ? `${owner.text}\n\n*${sourceLabel(owner)}*` : c.definition
-    return `### [[${c.name}]]\n\n${definition}\n\n**Connects:** ${topics}`
-  })
-  .join("\n\n")
+function conceptBlocks(coverage) {
+  return [...CONCEPTS]
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .filter((c) => appearances.get(c.name).some((idx) => TOPICS[idx].coverage === coverage))
+    .map((c) => {
+      const topics = appearances
+        .get(c.name)
+        .map((idx) => TOPICS[idx])
+        .filter((t) => t.coverage === coverage)
+        .map((t) => `[[${notePath(t)}|${shortName(t)}]]`)
+        .join(" · ")
+      // Prefer the owner's fuller definition here; the concept note keeps both.
+      const owner = OWNER_DEFINITIONS[c.name]
+      const definition = owner ? `${owner.text}\n\n*${sourceLabel(owner)}*` : c.definition
+      return `### [[${c.name}]]\n\n${definition}\n\n**Connects:** ${topics}`
+    })
+    .join("\n\n")
+}
 fs.writeFileSync(
   path.join(vault, "Second Brain.md"),
-  `${frontmatter({ title: "Second Brain" })}\n# Second Brain\n\n## Concepts\n\n${conceptBlocks}\n`,
+  `${frontmatter({ title: "Second Brain", coverage: "midterm" })}\n# Second Brain\n\n## Concepts\n\n${conceptBlocks("midterm")}\n`,
+)
+const finalsBlocks = conceptBlocks("finals")
+fs.writeFileSync(
+  path.join(vault, "Finals Second Brain.md"),
+  `${frontmatter({ title: "Finals Second Brain", coverage: "finals" })}\n# Finals Second Brain\n\n## Concepts\n\n${
+    finalsBlocks ||
+    "No finals concepts yet. Concept links will appear here once the finals discussions are written."
+  }\n`,
 )
 
 // ---- report ---------------------------------------------------------------

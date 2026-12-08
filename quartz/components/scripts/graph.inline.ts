@@ -96,13 +96,20 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     ]),
   )
   // PA 102 change: the home page, the coverage homes, and the Second
-  // Brain page link to every note, so leave them out of whole-site graphs
-  // (depth -1) to avoid a hub.
+  // Brain pages link to every note, so leave them out of whole-site graphs
+  // (depth -1) to avoid a hub. The finals map additionally keeps only
+  // finals notes (concepts are trimmed to linked ones below).
   if (depth < 0) {
     data.delete("/" as SimpleSlug)
     data.delete("Midterm" as SimpleSlug)
     data.delete("Finals" as SimpleSlug)
     data.delete("Second-Brain" as SimpleSlug)
+    data.delete("Finals-Second-Brain" as SimpleSlug)
+    if (slug === ("Finals-Second-Brain" as SimpleSlug)) {
+      for (const key of [...data.keys()]) {
+        if (key.startsWith("Topics/") || key === "Second-Brain") data.delete(key)
+      }
+    }
   }
   const links: SimpleLinkData[] = []
   const tags: SimpleSlug[] = []
@@ -127,6 +134,22 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
       for (const tag of localTags) {
         links.push({ source: source, target: tag })
+      }
+    }
+  }
+
+  // PA 102 change: on the finals map, drop concept nodes left with no links,
+  // so only concepts appearing in finals notes are shown.
+  if (depth < 0 && slug === ("Finals-Second-Brain" as SimpleSlug)) {
+    const degree = new Map<SimpleSlug, number>()
+    for (const l of links) {
+      degree.set(l.source, (degree.get(l.source) ?? 0) + 1)
+      degree.set(l.target, (degree.get(l.target) ?? 0) + 1)
+    }
+    for (const key of [...data.keys()]) {
+      if ((data.get(key)?.tags ?? []).includes("concept") && (degree.get(key) ?? 0) === 0) {
+        data.delete(key)
+        validLinks.delete(key)
       }
     }
   }

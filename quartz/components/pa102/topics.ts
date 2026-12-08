@@ -9,8 +9,12 @@ export const MIDTERM_GROUPS = ["Start", "Topic 2", "Topic 3", "Topic 4", "Oct 3"
 export const FINALS_GROUPS = ["Finals", "Finals Practice"]
 export const SECOND_BRAIN = "Second Brain"
 export const SECOND_BRAIN_SLUG = "Second-Brain" as FullSlug
+export const FINALS_SECOND_BRAIN_SLUG = "Finals-Second-Brain" as FullSlug
 export const MIDTERM_SLUG = "Midterm" as FullSlug
 export const FINALS_SLUG = "Finals" as FullSlug
+
+export const secondBrainSlugFor = (coverage: Coverage): FullSlug =>
+  coverage === "finals" ? FINALS_SECOND_BRAIN_SLUG : SECOND_BRAIN_SLUG
 
 export const groupsFor = (coverage: Coverage): string[] =>
   coverage === "finals" ? FINALS_GROUPS : MIDTERM_GROUPS
@@ -18,13 +22,17 @@ export const groupsFor = (coverage: Coverage): string[] =>
 const frontmatterOf = (file: QuartzPluginData) =>
   (file.frontmatter ?? {}) as Record<string, unknown>
 
-// Which coverage a page belongs to. The coverage selector (index) belongs
-// to none; every other page defaults to midterm unless it lives under
-// the finals folder or is the finals home.
+// Which coverage a page belongs to. The build stamps `coverage` on every
+// note and coverage home, so frontmatter wins; the slug rules below cover
+// the selector (index, belongs to none) and shared pages such as concepts,
+// which default to midterm.
 export function coverageOf(file: QuartzPluginData): Coverage | undefined {
+  const frontmatter = frontmatterOf(file).coverage
+  if (frontmatter === "midterm" || frontmatter === "finals") return frontmatter
   const slug = file.slug ?? ""
   if (slug === "index") return undefined
-  if (slug === "Finals" || slug.startsWith("Finals/")) return "finals"
+  if (slug === "Finals" || slug === "Finals-Second-Brain" || slug.startsWith("Finals/"))
+    return "finals"
   return "midterm"
 }
 
@@ -42,7 +50,12 @@ export function topicPages(allFiles: QuartzPluginData[], coverage?: Coverage): Q
 // The midterm home behaves like the old index (Start tab).
 export function groupOf(file: QuartzPluginData): string | undefined {
   const slug = file.slug ?? ""
-  if (slug.startsWith("Concepts/") || slug === SECOND_BRAIN_SLUG) return SECOND_BRAIN
+  if (
+    slug.startsWith("Concepts/") ||
+    slug === SECOND_BRAIN_SLUG ||
+    slug === FINALS_SECOND_BRAIN_SLUG
+  )
+    return SECOND_BRAIN
   if (slug === "Midterm") return "Start"
   if (slug === "index") return undefined
   const group = frontmatterOf(file).group

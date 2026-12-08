@@ -2,10 +2,10 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import { FullSlug, resolveRelative } from "../../util/path"
 import {
   SECOND_BRAIN,
-  SECOND_BRAIN_SLUG,
   coverageOf,
   groupOf,
   groupsFor,
+  secondBrainSlugFor,
   shortLabel,
   titleOf,
   topicPages,
@@ -32,7 +32,7 @@ const TopicTabs: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
       pages: pages.filter((page) => groupOf(page) === name),
     }))
     .filter((group) => group.pages.length > 0)
-  const showSecondBrain = coverage === "midterm"
+  const secondBrainSlug = secondBrainSlugFor(coverage)
 
   return (
     <nav class="topic-tabs" aria-label="Reviewer topics">
@@ -64,15 +64,13 @@ const TopicTabs: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
             </button>
           )
         })}
-        {showSecondBrain && (
-          <a
-            class={`group-tab second-brain-tab${currentGroup === SECOND_BRAIN ? " active" : ""}`}
-            href={resolveRelative(here, SECOND_BRAIN_SLUG)}
-            aria-current={here === SECOND_BRAIN_SLUG ? "page" : undefined}
-          >
-            {SECOND_BRAIN}
-          </a>
-        )}
+        <a
+          class={`group-tab second-brain-tab${currentGroup === SECOND_BRAIN ? " active" : ""}`}
+          href={resolveRelative(here, secondBrainSlug)}
+          aria-current={here === secondBrainSlug ? "page" : undefined}
+        >
+          {SECOND_BRAIN}
+        </a>
       </div>
       {groups
         .filter((group) => group.pages.length > 1)

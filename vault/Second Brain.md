@@ -1,5 +1,6 @@
 ---
 title: "Second Brain"
+coverage: "midterm"
 ---
 
 # Second Brain

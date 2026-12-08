@@ -23,7 +23,9 @@ const midtermExplorer = Component.Explorer({
   folderDefaultState: "open",
   folderClickBehavior: "collapse",
   filterFn: (node) =>
-    !["tags", "Concepts", "Second-Brain", "Finals", "Midterm"].includes(node.slugSegment),
+    !["tags", "Concepts", "Second-Brain", "Finals", "Finals-Second-Brain", "Midterm"].includes(
+      node.slugSegment,
+    ),
   sortFn: explorerSort,
 })
 
@@ -34,7 +36,9 @@ const finalsExplorer = Component.Explorer({
   filterFn: (node) =>
     node.slugSegment === "Finals"
       ? node.isFolder
-      : !["tags", "Concepts", "Second-Brain", "Topics", "Midterm"].includes(node.slugSegment),
+      : !["tags", "Concepts", "Second-Brain", "Finals-Second-Brain", "Topics", "Midterm"].includes(
+          node.slugSegment,
+        ),
   sortFn: explorerSort,
 })
 
@@ -62,7 +66,11 @@ export const sharedPageComponents: SharedLayout = {
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    Component.ArticleTitle(),
+    // The landing carries its own h1; the article title would duplicate it.
+    Component.ConditionalRender({
+      component: Component.ArticleTitle(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
     // The coverage selector is not an article; "1 min read" would be noise.
     Component.ConditionalRender({
       component: Component.ContentMeta({ showReadingTime: true }),
@@ -80,17 +88,28 @@ export const defaultContentPageLayout: PageLayout = {
     ...coverageExplorer,
   ],
   right: [
-    Component.DesktopOnly(Component.TableOfContents()),
-    // Also loads the graph script that draws the Second Brain map, so keep it in
-    // the layout; it is only hidden (not removed) on the Second Brain page.
+    // The landing hides the whole right rail: it has its own navigation.
+    Component.ConditionalRender({
+      component: Component.DesktopOnly(Component.TableOfContents()),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    // Also loads the graph script that draws the Second Brain maps, so keep it
+    // in the layout; it is only hidden (not removed) on the Second Brain pages
+    // and the landing.
     Component.ConditionalRender({
       component: Component.Graph({
         localGraph: { showTags: false },
         globalGraph: { showTags: false, opacityScale: 2 },
       }),
-      condition: (page) => page.fileData.slug !== "Second-Brain",
+      condition: (page) =>
+        page.fileData.slug !== "index" &&
+        page.fileData.slug !== "Second-Brain" &&
+        page.fileData.slug !== "Finals-Second-Brain",
     }),
-    Component.Backlinks(),
+    Component.ConditionalRender({
+      component: Component.Backlinks(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
   ],
 }
 

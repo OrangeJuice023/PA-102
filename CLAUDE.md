@@ -23,16 +23,16 @@ copy text from them into the vault. Use them only to answer "is the reviewer
 faithful to the source?" and log any finding in `NOTES.md` for the owner.
 Local copies go in `references/` (gitignored: personal and classmate notes).
 
-| File | What it is | Covers |
-| --- | --- | --- |
-| `03Oct2026-LTD-Async-Summary-102 (1).pdf` | Sir's Oct 3 asynchronous study guide | Presidency and Executive Bureaucracy (= OCT 3 - RAW NOTES) |
-| `PA 102 2-3.7 notes so far - for my eyes only (2).pdf` | Owner's own lecture notes | Topics 2 to 3.7 |
-| `4,1 hyper pangulo storyline.pdf` | Owner's 4.1 notes | Topic 4.1 |
-| `Copy of PA102 NOTES - Galindez.pdf` | Classmate's lecture notes | Foundational, 2 to 2.5, 3.3 to 3.7, 4.1 (main cross-check for 3.3 to 4.1) |
-| `LTD-Midterms-Message.docx` | Lecturer's midterms message | Exam format and coverage only |
-| `[Second Year] PA 102 Notes .pdf` (`references/finals/raw-pdfs/`) | Student case digests + instructor lecture notes, 88 pp. | Finals 4.2+ (strong) + midterm back-matter |
-| 7 lecture-board photos (`references/finals/images/lecture-boards/`) | Whiteboard/smartboard lecture captures | Midterm-era diagrams (regime types, OP, colonial org charts) |
-| 2 classroom photos (`references/finals/images/classroom/`) | Room reference for the Phase 4 3D homepage | Not lecture content |
+| File                                                                | What it is                                              | Covers                                                                    |
+| ------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `03Oct2026-LTD-Async-Summary-102 (1).pdf`                           | Sir's Oct 3 asynchronous study guide                    | Presidency and Executive Bureaucracy (= OCT 3 - RAW NOTES)                |
+| `PA 102 2-3.7 notes so far - for my eyes only (2).pdf`              | Owner's own lecture notes                               | Topics 2 to 3.7                                                           |
+| `4,1 hyper pangulo storyline.pdf`                                   | Owner's 4.1 notes                                       | Topic 4.1                                                                 |
+| `Copy of PA102 NOTES - Galindez.pdf`                                | Classmate's lecture notes                               | Foundational, 2 to 2.5, 3.3 to 3.7, 4.1 (main cross-check for 3.3 to 4.1) |
+| `LTD-Midterms-Message.docx`                                         | Lecturer's midterms message                             | Exam format and coverage only                                             |
+| `[Second Year] PA 102 Notes .pdf` (`references/finals/raw-pdfs/`)   | Student case digests + instructor lecture notes, 88 pp. | Finals 4.2+ (strong) + midterm back-matter                                |
+| 7 lecture-board photos (`references/finals/images/lecture-boards/`) | Whiteboard/smartboard lecture captures                  | Midterm-era diagrams (regime types, OP, colonial org charts)              |
+| 2 classroom photos (`references/finals/images/classroom/`)          | Room reference for the Phase 4 3D homepage              | Not lecture content                                                       |
 
 Priority when they disagree (from reviewer.md): Sir's own materials win.
 
@@ -48,6 +48,10 @@ Priority when they disagree (from reviewer.md): Sir's own materials win.
     never replace the word-for-word reviewer line.
   - `vault/index.md`: the coverage selector (empty body; the site renders it).
     `vault/Midterm.md` / `vault/Finals.md`: per-coverage contents pages.
+  - `vault/assets/`: faceless room crops (landing stills + 3D whiteboard
+    texture). Hand-maintained; the build never touches this folder.
+  - Second Brain is per coverage (`vault/Second Brain.md`,
+    `vault/Finals Second Brain.md`); concept notes stay shared.
 - `scripts/topics.mjs`: registry shared by build and verify (source file +
   section + coverage per note). Add finals entries here, files as
   `Finals/<topic#> <title>.md`.
@@ -67,7 +71,13 @@ Priority when they disagree (from reviewer.md): Sir's own materials win.
     grouped topic tabs, prev/next, practice "Show all answers", coverage
     selector. `topics.ts` `coverageOf()` scopes tabs, explorer, and prev/next
     per coverage (midterm default; `Finals…` slugs are finals; index is
-    neither and shows no tab bar or topic tree).
+    neither and shows no tab bar, topic tree, right rail, or article title).
+- `CoverageHome` (index only) is the cinema landing: three.js classroom
+  (`scripts/coverage-home.inline.ts`: scene, countdown, tabs, gallery,
+  reveals), Letterboxd-dark fixed palette, room stills. three.js comes from
+  npm (`three`, `@types/three`); import OrbitControls from
+  `three/examples/jsm/…` (see NOTES.md 2026-12-09). Landing changes run the
+  taste-skill gate (`lint.mjs` + `inspect.mjs --allow off-centre`, 0 FAIL).
   - `quartz/styles/custom.scss`: sepia theme, `--pa-*` tokens, typography,
     callouts, tables, focus mode, reduced motion, print.
   - `quartz/plugins/transformers/dropTitleHeading.ts`: drops the vault's `# Title`
@@ -79,8 +89,9 @@ Priority when they disagree (from reviewer.md): Sir's own materials win.
   - `quartz/components/scripts/graph.inline.ts`: nodes colored by type
     (`--pa-node-topic/concept/oct3`; `Finals/` counts as topic), ring on the
     current note, labels start visible when `opacityScale` > 1, and whole-site
-    graphs (depth -1) leave out the home, both coverage homes, and Second Brain
-    pages (they link to everything).
+    graphs (depth -1) leave out the home, both coverage homes, and both
+    Second Brain pages (they link to everything). On the finals map it also
+    drops `Topics/*` and unlinked concepts.
 - Second Brain: `vault/Second Brain.md` is generated by `scripts/build-vault.mjs`
   (concepts A–Z, verbatim definitions, "Connects" links). The map above it is
   `quartz/components/pa102/SecondBrainGraph.tsx`, drawn by Quartz's graph script,

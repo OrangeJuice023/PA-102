@@ -5,14 +5,23 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
+- [x] Step 6 (2026-12-09): Letterboxd-style landing with a real-time 3D
+      classroom (three.js, built from the room dossier; smartboard shows a live
+      PA 102 screen, right glass board carries the photographed Jones chart).
+      Coverage diary, Midterm/Finals showcase tabs, stat tiles, room stills,
+      finals countdown. Taste-skill gate: lint clean, inspect 0 FAIL (off-centre
+      allowed: Quartz sidebar chrome). Critique rounds: 8.1, no open problems.
+- [x] Step 6 (2026-12-09): finals Second Brain (`Finals Second Brain.md` +
+      scoped map: finals notes and their concepts only). Empty-state copy until
+      finals notes exist; midterm map output unchanged.
 - [x] Step 5 (2026-12-08): two-coverage foundation. Home is a Midterm/Finals
-  selector; `content/finals-reviewer.md` (empty source) + `vault/Finals/` hold
-  the future finals reviewer; midterm notes keep their URLs and behavior.
-  Finals home is an honest coming-soon page until its notes exist.
+      selector; `content/finals-reviewer.md` (empty source) + `vault/Finals/` hold
+      the future finals reviewer; midterm notes keep their URLs and behavior.
+      Finals home is an honest coming-soon page until its notes exist.
 - [x] Step 5 (2026-12-08): reviewer scrubbed of personal names (78 reviewer
-  substitutions + 3 concept source-labels + 1 script comment). Rule going
-  forward: no student/owner/lecturer names anywhere in site content; scholar
-  citations (Weber, Morales, Agabin) and public/historical figures stay.
+      substitutions + 3 concept source-labels + 1 script comment). Rule going
+      forward: no student/owner/lecturer names anywhere in site content; scholar
+      citations (Weber, Morales, Agabin) and public/historical figures stay.
 - [x] Step 1: vault built and approved (17 topic notes, 26 concept notes).
 - [x] Step 2: Quartz v4 + Reviewer tab, approved 2026-10-06.
       The Second Brain tab link 404s until step 3.
@@ -48,14 +57,41 @@ on top. Add a line whenever you change something by hand or decide something.
   crises; Art VIII text missing. All 7 board photos are midterm-era (no
   finals boards). Gaps/ambiguities logged in the session's intake report.
 - Classroom 3D (Phase 4) has its reference dossier (2026-12-08): 2 wide shots
-  + 7 board photos inventoried (Huawei smartboard on easel stand, 2 glass
-  boards, teacher desk + credenza, tablet-arm chairs, door with slit window,
-  rear window bank + ACs seen only in reflection). Blind spots: rear wall
-  direct view, side walls, exact dimensions.
+  - 7 board photos inventoried (Huawei smartboard on easel stand, 2 glass
+    boards, teacher desk + credenza, tablet-arm chairs, door with slit window,
+    rear window bank + ACs seen only in reflection). Blind spots: rear wall
+    direct view, side walls, exact dimensions.
 - Reference files are not in `references/` yet (4 old PDFs + LTD-Midterms-Message.docx).
 
 ## Decisions
 
+- 2026-12-09: Landing art direction (taste skill, one-motif, seed 1863437241):
+  the cinema frame / letterbox bars are the motif; palette taken from the
+  Letterboxd brief instead of the dealt one (dark #14181c ground, green
+  now-showing, amber coming-soon — a real subject pair: two coverages).
+  Sections: film hero, programme diary, showcase tabs, exam band, stat tiles,
+  stills crossfade, block-mark close. All imagery is the room's own faceless
+  crops in `vault/assets/` (also the 3D whiteboard texture). Live thing: the
+  finals countdown. Recorded deviations: showcase h3s removed (inspector
+  eyebrow rule); phone stat tiles are strips, not stepped; gallery frame is
+  landscape 16:10 (stills are landscape); 4 stills, not 5–7 (only 4 honest
+  faceless crops exist).
+- 2026-12-09: three@0.187 (+@types/three) bundled by Quartz esbuild, index
+  page only (~1.3MB postscript.js). `three/addons/…` needs moduleResolution
+  bundler, which breaks 4 Quartz imports, so OrbitControls comes from
+  `three/examples/jsm/…` (still shipped; revisit if three drops it).
+  tsconfig stays `"moduleResolution": "node"`.
+- 2026-12-09: 3D room is primitives-only from the OBSERVED dossier (no
+  invented architecture); hotspots reuse real meshes (smartboard → Midterm,
+  chart board → Finals) with the HUD buttons as the accessible path.
+  Reduced-motion renders statically; no-WebGL/no-JS falls back to a static
+  panel with working links. A raycast bug (missing setFromCamera) was caught
+  by the hotspot click test, not by reading.
+- 2026-12-09: Second Brain is now per coverage (list + map); concept NOTES
+  stay shared. Midterm page output unchanged except its new frontmatter.
+  Graph script drops Topics/\* and unlinked concepts on the finals map.
+- 2026-12-09: Landing hides the right rail, ArticleTitle, and ContentMeta
+  (it has its own h1/nav); reviewer pages keep all chrome.
 - 2026-12-08: Coverage split. `coverageOf()` (slug-based) scopes tabs,
   explorer, and prev/next per coverage. Midterm keeps `vault/Topics/` and all
   URLs; finals live in `vault/Finals/`. `vault/index.md` is the selector (no
