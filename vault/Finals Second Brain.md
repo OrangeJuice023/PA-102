@@ -17,7 +17,7 @@ coverage: "finals"
 
 Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 
-**Connects:** [[Finals/4.2 The Legislative and Judicial Bureaucracies|Topic 4.2]] · [[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy|Topic 4.4]] · [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|Topic 4.5]] · [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|Topic 4.7]] · [[Finals/Practice Questions|Practice Questions]]
+**Connects:** [[Finals/4.2 The Legislative and Judicial Bureaucracies|Topic 4.2]] · [[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy|Topic 4.4]] · [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|Topic 4.5]] · [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|Topic 4.7]] · [[Finals/5.3 Crises and Futureproofing the Bureaucracy|Topic 5.3]] · [[Finals/Practice Questions|Practice Questions]]
 
 ### [[Centralization]]
 
@@ -25,7 +25,7 @@ Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 
 *Source: PA 102 notes (2–3.7)*
 
-**Connects:** [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|Topic 4.5]]
+**Connects:** [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|Topic 4.5]] · [[Finals/5.3 Crises and Futureproofing the Bureaucracy|Topic 5.3]] · [[Finals/Practice Questions|Practice Questions]]
 
 ### [[Decentralization]]
 
@@ -100,4 +100,4 @@ Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 
 **Sovereignty** = free from external influence; can be **transferred to a successor**.
 
-**Connects:** [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|Topic 4.7]]
+**Connects:** [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|Topic 4.7]] · [[Finals/5.2 Street-level Bureaucracy and Citizenship|Topic 5.2]]

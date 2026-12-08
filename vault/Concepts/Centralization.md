@@ -8,6 +8,8 @@ topics:
   - "[[Topics/12 Topic 3.6]]"
   - "[[Topics/16 Practice Questions]]"
   - "[[Finals/4.5 The Government Corporate and Enterprise Bureaucracy]]"
+  - "[[Finals/5.3 Crises and Futureproofing the Bureaucracy]]"
+  - "[[Finals/Practice Questions]]"
 ---
 
 # Centralization
@@ -30,3 +32,5 @@ topics:
 - [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
 - [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|4.5 The Government Corporate and Enterprise Bureaucracy]]
+- [[Finals/5.3 Crises and Futureproofing the Bureaucracy|5.3 Crises and Futureproofing the Bureaucracy]]
+- [[Finals/Practice Questions|Finals Practice Questions]]

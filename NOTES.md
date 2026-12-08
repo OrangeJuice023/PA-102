@@ -5,6 +5,13 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
+- [x] Step 9 (2026-12-09): Chapter 5 shipped — Topics 5.1 (friction/ADR, from
+  Second Year PDF pp. 53–59), 5.2 (street-level/citizenship, pp. 60–63), 5.3
+  (Nancarrow thesis + video pointers, thinly sourced, Check-flagged); 4.x gap
+  fills (Ayer, Ifurung, Cariño digests; PCTC from official EO texts — all
+  Check-flagged web research, not lecture notes). Practice bank is 50 items.
+  "OSS" appears in NONE of the 4 sources searched (88pp + 75pp PDFs, 71pp
+  Galindez, nov7 docx) — asked owner; suspected OSG typo.
 - [x] Step 8 (2026-12-09): finals content shipped — Topics 4.2–4.7 adopted
   from the reviewed PR #1 draft (owner-reviewed 4.2–4.5 wording kept),
   scrubbed, cross-links rewritten to Finals/ paths; new 36-item practice

@@ -13,6 +13,7 @@ topics:
   - "[[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy]]"
   - "[[Finals/4.5 The Government Corporate and Enterprise Bureaucracy]]"
   - "[[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies]]"
+  - "[[Finals/5.3 Crises and Futureproofing the Bureaucracy]]"
   - "[[Finals/Practice Questions]]"
 ---
 
@@ -34,4 +35,5 @@ Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 - [[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy|4.4 The Fiscal, Financial, and Monetary Bureaucracy]]
 - [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|4.5 The Government Corporate and Enterprise Bureaucracy]]
 - [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|4.7 Local, Regional, and Intergovernmental Bureaucracies]]
+- [[Finals/5.3 Crises and Futureproofing the Bureaucracy|5.3 Crises and Futureproofing the Bureaucracy]]
 - [[Finals/Practice Questions|Finals Practice Questions]]

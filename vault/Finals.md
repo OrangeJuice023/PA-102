@@ -5,7 +5,7 @@ coverage: "finals"
 
 Topic 4.2 onwards · Final exam December 12, 2026
 
-Finals coverage runs from Topic 4.2 (legislative and judicial bureaucracies) through Topic 4.7 (local, regional, and intergovernmental bureaucracies): the bureaucracies of the legislature and courts, constitutional commissions and independent bodies, fiscal–financial–monetary administration, government corporations, the military and uniformed services, and local and intergovernmental administration.
+Finals coverage runs from Topic 4.2 (legislative and judicial bureaucracies) through Topic 5.3 (crises and futureproofing): the bureaucracies of the legislature and courts, constitutional commissions and independent bodies, fiscal–financial–monetary administration, government corporations, the military and uniformed services, local and intergovernmental administration, bureaucratic friction and ADR, street-level bureaucracy and citizenship, and crises and futureproofing.
 
 The December 12 finals emphasize agency functions and applied reasoning: modified true-or-false, agency identification and function matching, coverage questions across both exams, and fiction-based scenarios on emergency powers and the power of the purse. The practice bank below follows that format. These are practice items written for this reviewer, not the actual examination questions.
 
@@ -21,6 +21,9 @@ Concepts link to the shared Second Brain, and the Finals Second Brain maps this 
 - [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|4.5 The Government Corporate and Enterprise Bureaucracy]]
 - [[Finals/4.6 The Military, Uniformed, and Security Bureaucracy|4.6 The Military, Uniformed, and Security Bureaucracy]]
 - [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|4.7 Local, Regional, and Intergovernmental Bureaucracies]]
+- [[Finals/5.1 Intra- and Inter-bureaucratic Friction|5.1 Intra- and Inter-bureaucratic Friction]]
+- [[Finals/5.2 Street-level Bureaucracy and Citizenship|5.2 Street-level Bureaucracy and Citizenship]]
+- [[Finals/5.3 Crises and Futureproofing the Bureaucracy|5.3 Crises and Futureproofing the Bureaucracy]]
 
 **Finals Practice**
 

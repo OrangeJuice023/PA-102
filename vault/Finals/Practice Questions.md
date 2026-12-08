@@ -1,15 +1,15 @@
 ---
 title: "Finals Practice Questions"
-order: 23
+order: 26
 coverage: "finals"
 group: "Finals Practice"
 ---
 
 # Finals Practice Questions
 
-Finals practice bank: 10 modified true-or-false items, 15 agency identifications, 1 agency–function matching set, 5 fiction-based scenarios, and 5 coverage checks — patterned after the December 12 exam format. These are practice items written for this reviewer, not the actual examination questions. Answers sit under each question.
+Finals practice bank: 50 items — 16 modified true-or-false, 21 agency identifications, 1 agency–function matching set, 5 fiction-based scenarios, 5 coverage checks, and 2 short answers — patterned after the December 12 exam format. These are practice items written for this reviewer, not the actual examination questions. Answers sit under each question.
 
-Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2.2, 2.3, 2.4, 2.5; Topic 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7; Topic 4.1; OCT 3 Raw Notes; Practice Questions. Finals: Topic 4.2 (legislative and judicial [[Bureaucracy (Weber)|bureaucracies]]); Topic 4.3 (constitutional commissions and independent bodies); Topic 4.4 (fiscal, financial, and monetary bureaucracy); Topic 4.5 (government corporate and enterprise bureaucracy); Topic 4.6 (military, uniformed, and security bureaucracy); Topic 4.7 (local, regional, and intergovernmental bureaucracies); Practice Questions. Use this inventory for coverage questions; anything outside both lists can only be confirmed against the official course coverage.
+Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2.2, 2.3, 2.4, 2.5; Topic 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7; Topic 4.1; OCT 3 Raw Notes; Practice Questions. Finals: Topic 4.2 (legislative and judicial [[Bureaucracy (Weber)|bureaucracies]]); Topic 4.3 (constitutional commissions and independent bodies); Topic 4.4 (fiscal, financial, and monetary bureaucracy); Topic 4.5 (government corporate and enterprise bureaucracy); Topic 4.6 (military, uniformed, and security bureaucracy); Topic 4.7 (local, regional, and intergovernmental bureaucracies); Topic 5.1 (intra- and inter-bureaucratic friction); Topic 5.2 (street-level bureaucracy and citizenship); Topic 5.3 (crises and futureproofing); Practice Questions. Use this inventory for coverage questions; anything outside both lists can only be confirmed against the official course coverage.
 
 ## Questions
 
@@ -192,3 +192,73 @@ Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2
 
 > [!answer]- Show answer
 > Midterm — OCT 3 Raw Notes.
+
+37. [5.1] Questions of law between government offices are settled by the Solicitor-General, whose rulings are merely advisory.
+
+> [!answer]- Show answer
+> FALSE — questions of law go to the Secretary of Justice as Attorney-General, and the rulings are conclusive and binding (5.1).
+
+38. [5.1] Book IV, Chapter 14 covers controversies involving Congress, the Supreme Court, the Constitutional Commissions, and LGUs.
+
+> [!answer]- Show answer
+> FALSE — Congress, the Supreme Court, the Constitutional Commissions, and LGUs are expressly excluded from Chapter 14 (5.1).
+
+39. [5.1] Which office adjudicates fact-and-law petitions among national government agencies under the DOJ Uniform Rules?
+
+> [!answer]- Show answer
+> The Office of the Solicitor General (OSG) — the Solicitor-General (5.1).
+
+40. [5.1] Which office adjudicates fact-and-law petitions among GOCCs?
+
+> [!answer]- Show answer
+> The Office of the Government Corporate Counsel (OGCC) (5.1).
+
+41. [5.1] A claimant skips the mandatory conciliation conference. What is the consequence?
+
+> [!answer]- Show answer
+> Immediate dismissal of the petition (5.1).
+
+42. [5.1] A boundary dispute arises between two municipalities in the same province. Who settles it?
+
+> [!answer]- Show answer
+> The Sangguniang Panlalawigan (5.1).
+
+43. [5.2] Street-level bureaucrats experience their work mainly as adherence to rules and policies.
+
+> [!answer]- Show answer
+> FALSE — they experience it mainly as relationships, more than rules or policies (5.2).
+
+44. [5.2] In which democracy model does the vote merely pick among elite bids for power?
+
+> [!answer]- Show answer
+> Elite democracy (5.2).
+
+45. [5.2] Per Diokno, name the two components every citizen must combine.
+
+> [!answer]- Show answer
+> Free AND responsible — not either alone (5.2).
+
+46. [5.3] Define post-bureaucratic governance in Nancarrow's thesis.
+
+> [!answer]- Show answer
+> Organizing power, accountability, and decision-making beyond rigid hierarchies: distributed, adaptive, networked forms replacing [[Centralization|centralized]] control (5.3).
+
+47. [4.3] Under Ifurung v. Carpio Morales, an Ombudsman appointee filling a vacancy serves only the unexpired portion of the term.
+
+> [!answer]- Show answer
+> FALSE — appointees serve FULL seven-year terms from appointment, expired or unexpired vacancy alike; the Ombudsman is not an Article IX commission (4.3).
+
+48. [4.3] Under Cariño v. CHR, the Commission may try and decide human-rights cases on the merits like a quasi-judicial body.
+
+> [!answer]- Show answer
+> FALSE — to investigate is not to adjudicate; the CHR makes findings of fact but cannot try and decide cases (4.3).
+
+49. [4.6] Which center, created by EO 62 and strengthened by EO 100, coordinates the concerted anti-transnational-crime program?
+
+> [!answer]- Show answer
+> The Philippine Center on Transnational Crime (PCTC) (4.6).
+
+50. [4.2] Under Ayer Productions v. Capulong, a public figure's right to privacy is as broad as an ordinary citizen's and always defeats freedom of expression.
+
+> [!answer]- Show answer
+> FALSE — a public figure's privacy is necessarily narrower, and expression prevails for truthful historical matters of public interest (4.2).

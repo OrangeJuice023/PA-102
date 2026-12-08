@@ -2,7 +2,7 @@
 
 Topic 4.2 onwards · Final exam December 12, 2026
 
-Finals coverage runs from Topic 4.2 (legislative and judicial bureaucracies) through Topic 4.7 (local, regional, and intergovernmental bureaucracies): the bureaucracies of the legislature and courts, constitutional commissions and independent bodies, fiscal–financial–monetary administration, government corporations, the military and uniformed services, and local and intergovernmental administration.
+Finals coverage runs from Topic 4.2 (legislative and judicial bureaucracies) through Topic 5.3 (crises and futureproofing): the bureaucracies of the legislature and courts, constitutional commissions and independent bodies, fiscal–financial–monetary administration, government corporations, the military and uniformed services, local and intergovernmental administration, bureaucratic friction and ADR, street-level bureaucracy and citizenship, and crises and futureproofing.
 
 The December 12 finals emphasize agency functions and applied reasoning: modified true-or-false, agency identification and function matching, coverage questions across both exams, and fiction-based scenarios on emergency powers and the power of the purse. The practice bank below follows that format. These are practice items written for this reviewer, not the actual examination questions.
 
@@ -100,6 +100,10 @@ A classmate's notes head this discussion "Power of the Purse" (Art. VI, Secs. 25
 **ABAKADA GURO Partylist v. Purisima, G.R. No. 166715 (August 14, 2008):** mentioned in the class notes under "Legislative Veto and Procedure in Lawmaking." The notes give no doctrine or digest for this case.
 
 > **Check:** ABAKADA needs a primary-source case digest before the exam. Do not cite any doctrine for it from memory.
+
+**Ayer Productions v. Capulong, G.R. No. L-82380 (April 29, 1988):** listed in the 4.2 readings. Doctrine: freedom of expression includes motion pictures; the right to privacy is not absolute — a public figure's privacy is necessarily narrower, and limited intrusion is allowed for matters of public interest confined to a fairly truthful historical account, with no knowing or reckless disregard of truth and no intimate or embarrassing personal facts.
+
+> **Check:** Doctrine summarized from digests of the decision, not from the lecture notes — confirm against the full text before quoting.
 
 #### Internal administrative structure of Congress
 
@@ -349,6 +353,10 @@ The lecture adds historical context: the Ombudsman idea originated in Sweden and
 
 The Ombudsman is an independent constitutional office. The Ombudsman is an impeachable officer; the office is not ordinarily subject to the President's control or disciplinary supervision. The Act, however, contains important limits and exceptions to the Ombudsman's disciplinary authority, including matters involving officials removable only by impeachment and members of Congress and the Judiciary.
 
+**Ifurung v. Carpio Morales, G.R. No. 232131 (April 24, 2018):** listed in the 4.3 readings. Doctrine: Section 8(3) of RA 6770 is constitutional — the Ombudsman and deputies are appointed to FULL seven-year terms from appointment (expired or unexpired vacancy alike), because the Ombudsman is not an Article IX commission (only rank-and-salary parity under Section 10 applies).
+
+> **Check:** Doctrine summarized from digests of the decision, not from the lecture notes — confirm against the full text before quoting.
+
 > **Check:** The three references call this "the Act" without giving its number. "RA 6770, the Ombudsman Act of 1989" is the drafter's precise citation — confirm it against the statute.
 
 ### F. Commission on Human Rights (CHR)
@@ -358,6 +366,10 @@ The Ombudsman is an independent constitutional office. The Ombudsman is an impea
 The CHR is an independent constitutional office with a human-rights mandate. The notes emphasize its investigative function: it investigates alleged violations involving civil and political rights, makes findings, and recommends appropriate action. The lecture notes identify **Executive Order No. 163** in connection with the CHR.
 
 The CHR investigates and makes factual findings concerning alleged human-rights violations within its constitutional mandate. It does not function as a criminal court or criminal prosecution office. Findings may be referred to the DOJ for prosecution or to the appropriate government agency for action. Courts adjudicate cases.
+
+**Cariño v. CHR, G.R. No. 96681 (December 2, 1991):** listed in the 4.3 readings. Doctrine: the CHR has NO adjudicatory power — "to investigate is not to adjudicate"; it may receive evidence and make findings of fact on civil and political-rights violations but cannot try and decide cases like courts or quasi-judicial bodies.
+
+> **Check:** Doctrine summarized from digests of the decision, not from the lecture notes — confirm against the full text before quoting.
 
 ### G. Electoral tribunals
 
@@ -825,6 +837,11 @@ The notes identify these doctrines:
 
 The NCB is an institutional channel for law-enforcement cooperation; it is not a separate international police force that independently exercises police powers inside the Philippines.
 
+**Philippine Center on Transnational Crime (PCTC):** created under the Office of the President by EO 62 (January 15, 1999) to formulate and implement a concerted anti-transnational-crime program across law-enforcement, intelligence, and other agencies; EO 100 (May 7, 1999) strengthened its operational, administrative, and information support, with INTERPOL NCB-Manila as liaison.
+
+> [!plain] Source note
+> Summarized from the official EO texts, not from the lecture notes — confirm against current issuances before presenting it as current. References: https://www.officialgazette.gov.ph/1999/05/07/executive-order-no-100-s-1999/ and https://lawphil.net/executive/execord/eo1999/eo_100_1999.html
+
 ### D. National Bureau of Investigation (NBI)
 
 **RA 10867 (2016), NBI Reorganization and Modernization Act**
@@ -996,11 +1013,160 @@ These points help connect 4.7 to 4.6: security concerns may have a local or regi
 - BARMM is an autonomous political entity established under RA 11054 within national sovereignty and territorial integrity.
 - Reintegration into civilian institutions is an important public-administration concern in post-conflict governance.
 
+## 5.1 Intra- and Inter-bureaucratic Friction
+
+### Overview
+
+When government offices disagree with each other — over contracts, territory, jurisdiction, or the meaning of a law — the dispute stays inside the state. Topic 5.1 collects the rules of procedure for settling these internal controversies: the Administrative Code framework, the DOJ Uniform Rules, the OSG mediation and arbitration rules, the ADR Act, and the boundary-dispute ladder of the Local Government Code.
+
+### A. Administrative Code, Book IV, Chapter 14 (Sections 66–71)
+
+Chapter 14 is entitled "Controversies Among Government Offices and Corporations." "Controversies" covers all disputes, claims, and controversies between departments, bureaus, offices, agencies, and instrumentalities arising from the interpretation or application of statutes, contracts, or agreements between them.
+
+Coverage limits: the chapter does NOT apply to Congress, the Supreme Court, the Constitutional Commissions, or LGUs.
+
+Routing rules in the lecture notes:
+
+- Questions of LAW go to the Secretary of Justice as Attorney-General and ex officio legal adviser of all GOCCs. Rulings are conclusive and binding.
+- Questions of FACT AND LAW go to the Solicitor-General where only departments, bureaus, offices, agencies, and GOCCs of which he is principal law officer or general counsel are involved; otherwise they go to the Secretary of Justice.
+- Factual issues may be referred to an arbitration panel of one representative from each party, presided over by a representative of the Secretary of Justice or the Solicitor-General.
+- Appeals go to the PRESIDENT where the claim or property value exceeds ₱1,000,000. The President's decision is final.
+- The Secretary of Justice dictates the implementing rules and regulations.
+
+> **Check:** Confirm the Section 66–71 numbering and the exact routing language against EO 292 before quoting.
+
+### B. DOJ Uniform Rules on Dispute Resolution (arbitration track)
+
+A party starts by filing a petition in three copies with the adjudicating office, with proof the other party received a copy.
+
+Filing map:
+
+- Fact-and-law petitions go to the Solicitor-General (among national government agencies), the OGCC (among GOCCs), or the Secretary of Justice (everything else).
+- Pure questions of law go to the Secretary of Justice only — though petitions originally filed there may be kept or handed to the OSG or OGCC, which may still handle a pure-law petition and draft the resolution for SOJ approval.
+
+The head of the adjudicating office organizes an arbitration tribunal (Chairman plus two members picked by the head); a pure question of law gets a sole arbitrator. Within 15 days of the petition the tribunal issues an Order to Respond (answer within 30 days, copy to the claimant), then notices a mandatory conciliation conference within 5 days after the answer or lapse — representatives must hold settlement authority. Without settlement, a preliminary conference follows within 3 months (admissions, simplification, hearing plan); its order defines and limits the issues and controls the proceedings.
+
+Defaults are strict: a missing claimant means dismissal; a missing respondent means ex parte proceedings. The preliminary brief must reach the other side 3 days before the conference (failure equals non-attendance). An abandoning claimant faces motu proprio dismissal. Hearings happen only for factual issues; otherwise the case is decided on documents.
+
+Appeals follow the same rule as Administrative Code Section 70. General provisions: the Section 66 exclusions apply; the Rules of Court do not (except by analogy or suppletory application); unobjected non-compliance waives objection; no court intervention during proceedings; records stay confidential without both parties' consent.
+
+### C. OSG Rules on ADR for NGAs (2010)
+
+Mediation covers NGA disputes EXCEPT constitutional issues, public order, public policy, morals, public exemplarity, and other public-interest matters — those are better adjudicated. Third-party involvement does not rule mediation out.
+
+Flow: the Solicitor-General or designated ASG directs a preliminary mediation conference; representatives need full authority (stipulations, compromise) backed by board resolution or SPA; the parties sign an agreement to mediate and pick from the roster of accredited OSG lawyer-mediators (the ASG assigns on deadlock; the SolGen trains and accredits the roster; party lawyers may attend under SC guidelines). The joint conference runs opening statements, interest exploration, options, co-mediators or experts as needed, caucuses when stuck, and a second joint session weighing strengths and weaknesses. No recording (personal notes only); the OSG keeps only the mediator's report; documents go back.
+
+Settlement window: 30 working days, extendable once by 30 with the SolGen's written approval. Later proceedings cannot use the other side's views, admissions, settlement proposals, or willingness to settle. A full or partial compromise is drafted at once with mediator legal assistance and signed with counsels.
+
+Arbitration covers first-instance petitions, post-failed-mediation cases, and SOJ referrals. Pure questions of law, constitutional issues, and non-compromisable matters are excluded.
+
+> **Check:** The notes end the OSG arbitration procedure with "To be continued before finals" — the rest is missing from every source in hand. Do not present the arbitration half as complete.
+
+### D. RA 9285 — ADR Act of 2004
+
+State policy: encourage and promote ADR for speedy, impartial justice; provide the means; enlist private-sector participation.
+
+The Act CANNOT apply to: labor disputes under the Labor Code; civil status; validity of marriage; legal separation grounds; court jurisdiction; future legitime; criminal liability; and matters non-compromisable by law.
+
+Other ADR forms named: third-person evaluation, mini-trial, and mediation-arbitration — plus international commercial, domestic, and construction arbitration. The Office for ADR (OADR) sets practitioner training standards, certifies training, coordinates and evaluates government ADR programs, charges fees, and performs catch-all implementation acts.
+
+### E. LGC Section 118 — boundary disputes ladder
+
+- Barangay vs. barangay (same city/municipality) → Sangguniang Panlungsod/Bayan.
+- Municipality vs. municipality (same province) → Sangguniang Panlalawigan.
+- Municipalities or component cities across provinces → the Sanggunian(s) of the provinces involved.
+- Component city/municipality vs. HUC, or HUC vs. HUC → the respective Sanggunian(s) of all parties.
+- No settlement in 60 days → certification; formal trial and decision within 60 days of the certificate.
+
+### Key takeaways for 5.1
+
+- Intra-government disputes follow special rules, not ordinary court procedure.
+- Law goes to the SOJ; fact-and-law follows the SolGen/OSG/OGCC/SOJ party map; facts can arbitrate; claims over ₱1M reach a final presidential decision.
+- DOJ arbitration runs petition, answer, conciliation, preliminary conference, then hearing or documents — with strict defaults.
+- OSG mediation is confidential, time-boxed, and privilege-protected; its arbitration half is incomplete in the notes.
+- RA 9285 excludes labor, status, family, jurisdiction, legitime, criminal, and non-compromisable matters.
+- Boundary disputes climb the sanggunian ladder on 60-day clocks.
+
+## 5.2 Street-level Bureaucracy and Citizenship
+
+### Overview
+
+Policy is made in offices but felt on the street. Topic 5.2 pairs two readings: Chang and Brewer on the frontline bureaucrats who ARE the government for most citizens, and Diokno on what Filipino citizenship and democracy demand of both citizens and the state.
+
+### A. Chang and Brewer — street-level bureaucracy review
+
+- Street-level bureaucrats (SLBs) work the frontlines facing citizens directly, while juggling managers, politicians, and stakeholders with conflicting preferences.
+- They must meet citizen demands AND achieve policy objectives, under occupational rigidity and professional ideologies.
+- They experience their work as RELATIONSHIPS more than as rules or policies.
+- Authority paradox: higher officials hold more formal authority, but SLBs affect citizens' lives more.
+- SLB is granular and context-specific; it differs across policy settings.
+- The literature runs on two tracks: the POLISCI view (elected–bureaucrat–voter relations; wary of discretion's negatives) and the POLICY view (SLBs as implementers and (re)formulators; optimistic about discretion).
+- Knowledge gap: formal documents (rules, SOPs) are well studied; the unwritten craft knowledge administrators pass down is barely known.
+- Trust finding: citizens find SLBs more trustworthy and down-to-earth than distant officials, while delivery grows more complex through interorganizational networks and collaborative governance.
+
+### B. Diokno — becoming a Filipino citizen
+
+The project: redefine citizens' roles in decision-making participation and in access to services and the benefits of citizenship.
+
+- Anchor line: democratic traditions form an evolving collection of beliefs, processes, and structures — not one systematic philosophy of governance.
+- The Philippine Democracy Agenda: citizenship and democracy are intrinsically linked but rarely practiced together; institutions alone do not guarantee exercisable rights.
+- Democracy descriptors: empowerment, consultation, popular decision-making, total development, service delivery, fair and impartial justice, and official accountability.
+- Democracy attributes: respect for others' rights, welfare concern, unity, justice, equity — boiled down to POWER and the FRUITS of power.
+- Four elements of democratic vision: individual freedom plus responsibility; popular sovereignty plus political equality; a legal system against arbitrariness; human rationality and its power over events.
+- Democracy exceeds the ballot: a way of life, of relating to others and the state, of collective decision-making toward liberty, social justice, and equity.
+- Three models: ELITE democracy (the vote merely picks among elite bids for power); PARTICIPATORY democracy (good leaders make good citizens — ruling and being ruled, shaping public will); INDIGENOUS democracy (pragmatic, participatory, representative, common-good-centered — absent from formal democracy).
+- Citizenship: a legalistic frame, but better seen as belonging to a community plus negotiation of rights and duties — "an identity defined by a bundle of rights and duties and by an awareness of others in a similar position."
+- The good citizen goes beyond taxpaying and honest voting: asserting rights, defending the voiceless, respecting the environment, treating all equally.
+- Obligations run BOTH ways, citizen and state; Filipinos practice DUALISM — self-interest against the community good.
+- Kinship-first identity: the family so strong that "nothing else pales in comparison"; loyalty questioned toward entities that never help ("Why be loyal to an entity that does not help you, or comes to you only when it needs your vote?"); injustice measured by relation to the victim.
+- The state's role: transmitting values and forming national identity — the craft of institutions that hold political community, equality, and reason TOGETHER WITH pluralism and diversity, sustaining trust amid inconsistent subgroup demands of family, religion, ethnicity, language, and affinity.
+- Honest caveats: officials and institutions have proved unreliable citizenship promoters; the community-vs-nation dichotomy persists; too little democracy discourse happens in our languages.
+- The citizen must be free AND responsible — not either alone.
+- Five actions: structural anti-poverty reforms; reexamine value-forming institutions (inculcate, not indoctrinate); cross-cultural activities across sectors; Filipino and Philippine languages in all transactions; harness formal and informal participation spaces.
+
+### Key takeaways for 5.2
+
+- Frontline workers experience policy as relationships; their discretion IS policy for most citizens.
+- The literature splits: wary of discretion (PolSci) vs. optimistic about it (policy).
+- Citizens trust nearby bureaucrats more than distant officials.
+- Democracy exceeds elections and citizenship exceeds legal status — both demand participation.
+- Elite, participatory, and indigenous democracy are three distinct models; know each in one line.
+- Kinship-first loyalty, dualism, and the language gap are examinable diagnoses, not asides.
+
+## 5.3 Crises and Futureproofing the Bureaucracy
+
+### Overview
+
+The last chapter asks what happens when bureaucracy itself becomes the problem: whether the hierarchical machine can survive global governance crises, and what a "post-bureaucratic" alternative would even look like. The assigned materials are a 2025 essay and two videos; the notes below stay close to what each source actually gives.
+
+### A. Nancarrow — what comes after bureaucracy?
+
+Susan Nancarrow, "What Comes After Bureaucracy? The Rise of Post-Bureaucratic Governance" (blog, 19 July 2025).
+
+Core claim: a new model is emerging — POST-BUREAUCRATIC GOVERNANCE, a way of organizing power, accountability, and decision-making beyond rigid hierarchies. It replaces centralized control with distributed, adaptive, and networked forms of governance.
+
+The essay's eight-part arc: bureaucracy as the industrial-age machine; how neoliberalism propped up — and hollowed out — bureaucracy; a simple definition of post-bureaucratic governance; why now (the drivers of the shift); what it looks like; what is lost and gained after bureaucracy; the bigger paradigm shift; and what comes next.
+
+> **Check:** This section follows the essay's headings and thesis only — the full piece was not in the notes. Read Nancarrow before the exam; do not quote body arguments from this summary.
+
+### B. The two assigned videos (pointers, not summaries)
+
+- GreenTV, "Our global governance crisis" (YouTube, 18 May 2012).
+- Crisis in Perception, "The Deepening Crisis — How Global Governance Became Fragmented" (YouTube, 7 March 2026).
+
+> **Check:** No transcript or notes for either video are in any source in hand. Watch both and take your own notes; nothing here substitutes for them.
+
+### Key takeaways for 5.3
+
+- Post-bureaucratic governance means distributed, adaptive, networked — the opposite pole of centralized hierarchy.
+- The exam question this chapter invites: diagnose WHY hierarchy fails under crisis, then argue what replaces it.
+- 5.3 is the thinnest-sourced chapter: verify everything against the originals.
+
 ## Finals Practice Questions
 
-Finals practice bank: 10 modified true-or-false items, 15 agency identifications, 1 agency–function matching set, 5 fiction-based scenarios, and 5 coverage checks — patterned after the December 12 exam format. These are practice items written for this reviewer, not the actual examination questions. Answers sit under each question.
+Finals practice bank: 50 items — 16 modified true-or-false, 21 agency identifications, 1 agency–function matching set, 5 fiction-based scenarios, 5 coverage checks, and 2 short answers — patterned after the December 12 exam format. These are practice items written for this reviewer, not the actual examination questions. Answers sit under each question.
 
-Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2.2, 2.3, 2.4, 2.5; Topic 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7; Topic 4.1; OCT 3 Raw Notes; Practice Questions. Finals: Topic 4.2 (legislative and judicial bureaucracies); Topic 4.3 (constitutional commissions and independent bodies); Topic 4.4 (fiscal, financial, and monetary bureaucracy); Topic 4.5 (government corporate and enterprise bureaucracy); Topic 4.6 (military, uniformed, and security bureaucracy); Topic 4.7 (local, regional, and intergovernmental bureaucracies); Practice Questions. Use this inventory for coverage questions; anything outside both lists can only be confirmed against the official course coverage.
+Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2.2, 2.3, 2.4, 2.5; Topic 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7; Topic 4.1; OCT 3 Raw Notes; Practice Questions. Finals: Topic 4.2 (legislative and judicial bureaucracies); Topic 4.3 (constitutional commissions and independent bodies); Topic 4.4 (fiscal, financial, and monetary bureaucracy); Topic 4.5 (government corporate and enterprise bureaucracy); Topic 4.6 (military, uniformed, and security bureaucracy); Topic 4.7 (local, regional, and intergovernmental bureaucracies); Topic 5.1 (intra- and inter-bureaucratic friction); Topic 5.2 (street-level bureaucracy and citizenship); Topic 5.3 (crises and futureproofing); Practice Questions. Use this inventory for coverage questions; anything outside both lists can only be confirmed against the official course coverage.
 
 ### Questions
 
@@ -1041,6 +1207,20 @@ Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2
 35. Midterm or finals — and which topic? "The PNP–NAPOLCOM framework and the Coast Guard."
 36. Midterm or finals — and which section? "OCT 3 raw notes on the Presidency and Executive Bureaucracy."
 
+37. [5.1] Questions of law between government offices are settled by the Solicitor-General, whose rulings are merely advisory.
+38. [5.1] Book IV, Chapter 14 covers controversies involving Congress, the Supreme Court, the Constitutional Commissions, and LGUs.
+39. [5.1] Which office adjudicates fact-and-law petitions among national government agencies under the DOJ Uniform Rules?
+40. [5.1] Which office adjudicates fact-and-law petitions among GOCCs?
+41. [5.1] A claimant skips the mandatory conciliation conference. What is the consequence?
+42. [5.1] A boundary dispute arises between two municipalities in the same province. Who settles it?
+43. [5.2] Street-level bureaucrats experience their work mainly as adherence to rules and policies.
+44. [5.2] In which democracy model does the vote merely pick among elite bids for power?
+45. [5.2] Per Diokno, name the two components every citizen must combine.
+46. [5.3] Define post-bureaucratic governance in Nancarrow's thesis.
+47. [4.3] Under Ifurung v. Carpio Morales, an Ombudsman appointee filling a vacancy serves only the unexpired portion of the term.
+48. [4.3] Under Cariño v. CHR, the Commission may try and decide human-rights cases on the merits like a quasi-judicial body.
+49. [4.6] Which center, created by EO 62 and strengthened by EO 100, coordinates the concerted anti-transnational-crime program?
+50. [4.2] Under Ayer Productions v. Capulong, a public figure's right to privacy is as broad as an ordinary citizen's and always defeats freedom of expression.
 ### Answer key
 
 1. FALSE — plenary means broad, general, and comprehensive, but constitutionally limited and subject to judicial review (4.2).
@@ -1079,3 +1259,17 @@ Coverage inventory. Midterm: How to Use; Foundational Concepts; Topic 2, 2.1–2
 34. Midterm — Topic 3.3: American colonization (1898–1946).
 35. Finals — Topic 4.6: The Military, Uniformed, and Security Bureaucracy.
 36. Midterm — OCT 3 Raw Notes.
+37. FALSE — questions of law go to the Secretary of Justice as Attorney-General, and the rulings are conclusive and binding (5.1).
+38. FALSE — Congress, the Supreme Court, the Constitutional Commissions, and LGUs are expressly excluded from Chapter 14 (5.1).
+39. The Office of the Solicitor General (OSG) — the Solicitor-General (5.1).
+40. The Office of the Government Corporate Counsel (OGCC) (5.1).
+41. Immediate dismissal of the petition (5.1).
+42. The Sangguniang Panlalawigan (5.1).
+43. FALSE — they experience it mainly as relationships, more than rules or policies (5.2).
+44. Elite democracy (5.2).
+45. Free AND responsible — not either alone (5.2).
+46. Organizing power, accountability, and decision-making beyond rigid hierarchies: distributed, adaptive, networked forms replacing centralized control (5.3).
+47. FALSE — appointees serve FULL seven-year terms from appointment, expired or unexpired vacancy alike; the Ombudsman is not an Article IX commission (4.3).
+48. FALSE — to investigate is not to adjudicate; the CHR makes findings of fact but cannot try and decide cases (4.3).
+49. The Philippine Center on Transnational Crime (PCTC) (4.6).
+50. FALSE — a public figure's privacy is necessarily narrower, and expression prevails for truthful historical matters of public interest (4.2).
