@@ -1,5 +1,12 @@
 // Clicking a group tab shows its sub-tabs (one row open at a time).
 document.addEventListener("nav", () => {
+  // Sticky needs a tall parent, but the tab bar renders in the short page
+  // header — so move it to the top of the article, where it can stick for
+  // the whole scroll. No-JS keeps the header position (works, not sticky).
+  const tabs = document.querySelector<HTMLElement>(".page-header .topic-tabs")
+  const article = document.querySelector<HTMLElement>(".center > article")
+  if (tabs && article) article.prepend(tabs)
+
   const buttons = document.querySelectorAll<HTMLButtonElement>(".topic-tabs [data-group-target]")
 
   const open = (event: Event) => {

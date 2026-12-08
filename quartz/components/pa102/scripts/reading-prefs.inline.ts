@@ -104,8 +104,30 @@ document.addEventListener("nav", () => {
   }
 
   const onFocus = () => setFocus(!focusOn())
+
+  // Floating upgrade: the inline toolbar becomes a button + panel.
+  const toolbar = document.querySelector<HTMLElement>(".reading-toolbar")
+  const fab = toolbar?.querySelector<HTMLButtonElement>(".toolbar-fab") ?? null
+  const panel = toolbar?.querySelector<HTMLElement>(".toolbar-panel") ?? null
+  const isPanelOpen = () => !!panel && !panel.hidden
+  const setPanel = (open: boolean) => {
+    if (!toolbar || !fab || !panel) return
+    toolbar.classList.add("is-enhanced")
+    fab.hidden = false
+    fab.setAttribute("aria-expanded", String(open))
+    panel.hidden = !open
+    if (open) panel.querySelector<HTMLButtonElement>("button")?.focus()
+  }
+  if (toolbar && fab && panel) setPanel(false)
+
   const onKey = (event: KeyboardEvent) => {
-    if (event.key === "Escape" && focusOn()) setFocus(false)
+    if (event.key !== "Escape") return
+    if (isPanelOpen()) {
+      setPanel(false)
+      fab?.focus()
+    } else if (focusOn()) {
+      setFocus(false)
+    }
   }
 
   // Follow the system theme until the reader picks one.
@@ -133,6 +155,17 @@ document.addEventListener("nav", () => {
   }
   for (const button of document.querySelectorAll(".focus-toggle")) {
     listen(button, "click", onFocus)
+  }
+  if (fab) {
+    const onFab = () => setPanel(!isPanelOpen())
+    listen(fab, "click", onFab)
+    const onOutside = (event: Event) => {
+      if (isPanelOpen() && !toolbar?.contains(event.target as Node)) setPanel(false)
+    }
+    // NOTE: direct calls (not listen()) — Document is not assignable to
+    // EventTarget under this tsconfig's DOM lib, same as onKey below.
+    document.addEventListener("pointerdown", onOutside)
+    window.addCleanup(() => document.removeEventListener("pointerdown", onOutside))
   }
   document.addEventListener("keydown", onKey)
   window.addCleanup(() => document.removeEventListener("keydown", onKey))

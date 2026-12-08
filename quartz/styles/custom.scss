@@ -325,7 +325,8 @@ article .table-container {
 
 // ---------- Focus mode ----------
 // Hides both sidebars and the tab bar; the reading toolbar stays so the
-// reader can leave focus mode (or press Escape).
+// reader can leave focus mode (or press Escape). The column is centered at
+// a readable measure instead of stretching edge to edge.
 
 :root[reader-mode="on"] {
   & .page > #quartz-body {
@@ -336,11 +337,43 @@ article .table-container {
       "grid-footer" !important;
   }
 
+  & .page > #quartz-body .center {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
   & .sidebar.left,
   & .sidebar.right,
   & .topic-tabs {
     display: none !important;
   }
+}
+
+// ---------- Landing: drop the empty right track on desktop ----------
+// The index hides the whole right rail, so reclaim its 320px track for the
+// cinema page (:has keeps this correct across SPA navigations). The empty
+// sidebar container must go too, or it spawns implicit grid tracks; and the
+// header's readable-measure cap is lifted so the film can use the room.
+
+@media all and ($desktop) {
+  .page:has(> #quartz-body .coverage-home) {
+    & > #quartz-body {
+      grid-template-columns: $sidePanelWidth minmax(0, 1fr);
+      grid-template-areas:
+        "grid-sidebar-left grid-header"
+        "grid-sidebar-left grid-center"
+        "grid-sidebar-left grid-footer";
+    }
+
+    & .sidebar.right {
+      display: none;
+    }
+  }
+}
+
+.page:has(> #quartz-body .coverage-home) .page-header {
+  max-width: none;
 }
 
 // ---------- Motion ----------

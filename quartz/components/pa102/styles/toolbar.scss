@@ -1,3 +1,5 @@
+// Base look: an inline toolbar (also the no-JS fallback). The script adds
+// .is-enhanced to collapse it into a floating action button + panel.
 .reading-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -55,6 +57,78 @@
   font-variant-numeric: tabular-nums;
 }
 
+// ---------- Floating upgrade (JS only) ----------
+
+.reading-toolbar .toolbar-fab[hidden] {
+  display: none;
+}
+
+.reading-toolbar.is-enhanced {
+  margin-bottom: 0;
+
+  & .toolbar-fab {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 60;
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 20px;
+    font-weight: 700;
+    color: var(--light);
+    background: var(--darkgray);
+    border: 1px solid var(--gray);
+    border-radius: 999px;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--light);
+      border-color: var(--light);
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--secondary);
+      outline-offset: 2px;
+    }
+
+    &[aria-expanded="true"] {
+      color: var(--light);
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+  }
+
+  & .toolbar-panel {
+    position: fixed;
+    right: 24px;
+    bottom: 84px;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    min-width: 264px;
+    max-width: calc(100vw - 48px);
+    padding: 1rem 1.1rem;
+    background: var(--light);
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+    &[hidden] {
+      display: none;
+    }
+
+    & .toolbar-group {
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    & .focus-toggle {
+      width: 100%;
+    }
+  }
+}
+
 @media (max-width: 800px) {
   .reading-toolbar {
     justify-content: flex-start;
@@ -63,5 +137,15 @@
       min-height: 44px;
       min-width: 44px;
     }
+  }
+
+  .reading-toolbar.is-enhanced .toolbar-fab {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .reading-toolbar.is-enhanced .toolbar-panel {
+    right: 16px;
+    bottom: 76px;
   }
 }
