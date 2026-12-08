@@ -5,11 +5,11 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
-- [ ] Step 7 (2026-12-09): production serves via Vercel
+- [x] Step 7 (2026-12-09): production serves via Vercel
   (https://finalpa102.vercel.app/), NOT Cloudflare — all topic/coverage URLs
-  404'd because extensionless Quartz links need `cleanUrls`. Fix: committed
-  `vercel.json` (`cleanUrls: true` + build/output pins). Needs push + Vercel
-  rebuild to take effect. wrangler.jsonc left untouched.
+  404'd because extensionless Quartz links need `cleanUrls`. Fix: `vercel.json`
+  (`cleanUrls: true` + build/output pins). Verified live: Midterm, Finals,
+  all topics, both Second Brains return 200. wrangler.jsonc left untouched.
 - [x] Step 6 (2026-12-09): Letterboxd-style landing with a real-time 3D
       classroom (three.js, built from the room dossier; smartboard shows a live
       PA 102 screen, right glass board carries the photographed Jones chart).
