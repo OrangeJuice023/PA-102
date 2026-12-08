@@ -6,8 +6,10 @@ diary of decisions, open questions, and what the owner changed by hand.
 ## Source of truth
 
 - `content/reviewer.md` is the midterm source. Never rewrite, summarize, or add facts.
-- `content/finals-reviewer.md` is the finals source (Topic 4.2 onwards). Same
-  verbatim rules once it has sections; today it holds only its preamble.
+- `content/finals-reviewer.md` is the finals source (Topic 4.2 onwards):
+  7 sections (4.2–4.7 adopted from the reviewed PR #1 draft + a 36-item
+  practice bank). Same verbatim rules: lecture text is never rewritten,
+  only the practice bank is authored (grounded, with section cites).
 - "OCT 3 - RAW NOTES" stays word for word (checked byte for byte).
 - Keep every table, "Check:" note, and `[NEEDS VERIFICATION]` tag.
 - No personal names anywhere in site content: no student/owner/lecturer names

@@ -9,6 +9,11 @@ topics:
   - "[[Topics/14 Topic 4.1]]"
   - "[[Topics/15 OCT 3 Raw Notes]]"
   - "[[Topics/16 Practice Questions]]"
+  - "[[Finals/4.2 The Legislative and Judicial Bureaucracies]]"
+  - "[[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy]]"
+  - "[[Finals/4.5 The Government Corporate and Enterprise Bureaucracy]]"
+  - "[[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies]]"
+  - "[[Finals/Practice Questions]]"
 ---
 
 # Bureaucracy (Weber)
@@ -25,3 +30,8 @@ Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/15 OCT 3 Raw Notes|OCT 3 - RAW NOTES]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+- [[Finals/4.2 The Legislative and Judicial Bureaucracies|4.2 The Legislative and Judicial Bureaucracies]]
+- [[Finals/4.4 The Fiscal, Financial, and Monetary Bureaucracy|4.4 The Fiscal, Financial, and Monetary Bureaucracy]]
+- [[Finals/4.5 The Government Corporate and Enterprise Bureaucracy|4.5 The Government Corporate and Enterprise Bureaucracy]]
+- [[Finals/4.7 Local, Regional, and Intergovernmental Bureaucracies|4.7 Local, Regional, and Intergovernmental Bureaucracies]]
+- [[Finals/Practice Questions|Finals Practice Questions]]

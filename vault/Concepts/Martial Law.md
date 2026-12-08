@@ -11,6 +11,8 @@ topics:
   - "[[Topics/14 Topic 4.1]]"
   - "[[Topics/15 OCT 3 Raw Notes]]"
   - "[[Topics/16 Practice Questions]]"
+  - "[[Finals/4.2 The Legislative and Judicial Bureaucracies]]"
+  - "[[Finals/4.6 The Military, Uniformed, and Security Bureaucracy]]"
 ---
 
 # Martial Law
@@ -29,3 +31,5 @@ topics:
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/15 OCT 3 Raw Notes|OCT 3 - RAW NOTES]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+- [[Finals/4.2 The Legislative and Judicial Bureaucracies|4.2 The Legislative and Judicial Bureaucracies]]
+- [[Finals/4.6 The Military, Uniformed, and Security Bureaucracy|4.6 The Military, Uniformed, and Security Bureaucracy]]

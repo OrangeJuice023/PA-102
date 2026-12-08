@@ -7,6 +7,7 @@ topics:
   - "[[Topics/09 Topic 3.3]]"
   - "[[Topics/14 Topic 4.1]]"
   - "[[Topics/16 Practice Questions]]"
+  - "[[Finals/4.3 Constitutional Commissions and Independent Bodies]]"
 ---
 
 # Malolos Constitution
@@ -21,3 +22,4 @@ topics:
 - [[Topics/09 Topic 3.3|Topic 3.3: American colonization (1898 to 1946)]]
 - [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
 - [[Topics/16 Practice Questions|Likely exam questions]]
+- [[Finals/4.3 Constitutional Commissions and Independent Bodies|4.3 Constitutional Commissions and Independent Bodies]]

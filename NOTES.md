@@ -5,6 +5,12 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
+- [x] Step 8 (2026-12-09): finals content shipped — Topics 4.2–4.7 adopted
+  from the reviewed PR #1 draft (owner-reviewed 4.2–4.5 wording kept),
+  scrubbed, cross-links rewritten to Finals/ paths; new 36-item practice
+  bank (10 T/F, 15 agency ID, 1 matching set, 5 scenarios, 5 coverage
+  checks) written from the adopted text with answer key. Finals home,
+  tabs, practice toggle, and Second Brain (13 concepts) all live.
 - [x] Step 7 (2026-12-09): production serves via Vercel
   (https://finalpa102.vercel.app/), NOT Cloudflare — all topic/coverage URLs
   404'd because extensionless Quartz links need `cleanUrls`. Fix: `vercel.json`
@@ -70,6 +76,25 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Decisions
 
+- 2026-12-09: Finals source = PR #1's `reviewer-4-2-to-4-7.md` text adopted
+  into `content/finals-reviewer.md` (7 sections: 4.2–4.7 + practice), NOT a
+  branch merge: PR #1's tab groups predate the coverage split and its text
+  carried pre-scrub names. Adoption rewrote branch-internal links
+  (`[[14x …]]` → `[[Finals/…]]`), normalized 2 bare Check notes to callouts,
+  applied the 2026-12-08 scrub rules (12 substitutions), and dropped the
+  drafter's reference-filename comment (provenance: Nov 7 docx wins; Second
+  Year + Galindez (2) PDFs cross-check; all gitignored locals). PR #1 can be
+  closed on GitHub (owner action; gh CLI here is the work account).
+- 2026-12-09: Finals practice is authored (not quoted): 36 items in the
+  legacy Questions/Answer-key shape, each grounded in the adopted 4.2–4.7
+  text with section cites in answers, plus an explicit not-the-real-exam
+  disclaimer. Coverage inventory lists both coverages factually; excluded
+  topics are NEVER asserted — Section D prep stays an inventory + placement
+  self-checks until official coverage is complete.
+- 2026-12-09: No new concepts for finals yet: the shared 27-concept registry
+  gained finals appearances (13 concepts), so both Second Brains differ
+  honestly. Agency-as-concept entries and ADR/SLB lecture material
+  (Second Year PDF pp. 53–63) are scoped follow-ups, not shipped.
 - 2026-12-09: Landing art direction (taste skill, one-motif, seed 1863437241):
   the cinema frame / letterbox bars are the motif; palette taken from the
   Letterboxd brief instead of the dealt one (dark #14181c ground, green
