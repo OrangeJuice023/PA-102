@@ -1,12 +1,13 @@
 ---
 title: "Likely exam questions"
 order: 16
+coverage: "midterm"
 group: "Practice"
 ---
 
 # Likely exam questions
 
-Comprehensive active-recall practice bank aligned with Sir LTD's midterm exam specifications: 60% individual written exam (multiple choice, identification, fill in the blanks, distinctions, scenarios, doctrines), 40% team Jeopardy quiz game (5 categories × 5 point values from 100 to 500 points), essay and synthesis prompts, and multi-theme Final Jeopardy questions.
+Comprehensive active-recall practice bank aligned with the midterm exam specifications: 60% individual written exam (multiple choice, identification, fill in the blanks, distinctions, scenarios, doctrines), 40% team Jeopardy quiz game (5 categories × 5 point values from 100 to 500 points), essay and synthesis prompts, and multi-theme Final Jeopardy questions.
 
 ## Written exam practice questions
 
@@ -534,20 +535,20 @@ Practice traditional written-exam retrieval across all covered topics. Try answe
 > [!answer]- Show answer
 > The **Kartilya ng Katipunan** was the Katipunan's moral and political code. Its core formula: **personal morality → social equality → national liberation**. It taught equality, brotherhood, defense of the oppressed, good character, duty, respect for women, and equality regardless of status or race.
 
-105. **Identification.** [3.2] Sir's "conquest structure" describing the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
+105. **Identification.** [3.2] The "conquest structure" describing the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
 
 > [!answer]- Show answer
-> Sir's **"conquest structure"**: **Friar → Captain → Army** — the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
+> The **"conquest structure"**: **Friar → Captain → Army** — the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
 
 106. **Short answer.** [3.6] Describe the institutional structure of government under the 1973 Constitution during the Marcos era, including the roles of the President and Prime Minister and the composition of the legislature.
 
 > [!answer]- Show answer
 > The 1973 Constitution moved toward a **parliamentary** government: the **President** was head of state and the **Prime Minister** was head of government; the legislature was a **unicameral Batasang Pambansa** (no Senate), whose members were called mambabatas pambansa. In practice, however, presidential decrees meant **executive and legislative power sat in one office**.
 
-107. **Short answer.** [3.6] What are three distinctive features of the 1987 Constitution that set it apart as a reaction to authoritarian rule, and what is Sir's critique of these features?
+107. **Short answer.** [3.6] What are three distinctive features of the 1987 Constitution that set it apart as a reaction to authoritarian rule, and what is the lecture's critique of these features?
 
 > [!answer]- Show answer
-> Distinctive 1987 features: (1) branded the **"charter of positive liberties"** — the only PH constitution to mention **love**; (2) directly addresses **separation of church and state**; (3) **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**). Sir's critique: **too many fail-safes restrict us** — for example, martial law cannot be declared even with China in our seas, only upon actual invasion (landfall), which may be too late.
+> Distinctive 1987 features: (1) branded the **"charter of positive liberties"** — the only PH constitution to mention **love**; (2) directly addresses **separation of church and state**; (3) **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**). Lecture critique: **too many fail-safes restrict us** — for example, martial law cannot be declared even with China in our seas, only upon actual invasion (landfall), which may be too late.
 
 108. **Short answer.** [2.4] According to the Filipino Story Studio narrative, what were the three core values of early Filipino society, and how did roughly 500 years of colonization distort them?
 

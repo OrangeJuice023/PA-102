@@ -1,12 +1,13 @@
 ---
 title: "Foundational concepts (before Topic 2)"
 order: 1
+coverage: "midterm"
 group: "Start"
 ---
 
 # Foundational concepts (before Topic 2)
 
-This part is in the exam coverage but sits before Topic 2. It comes from Galindez's lecture notes.
+This part is in the exam coverage but sits before Topic 2. It comes from a classmate's lecture notes.
 
 > [!plain] In plain words
 > a State needs people, territory, government, and [[Sovereignty|sovereignty]]. The government acts for the State, and the [[Bureaucracy (Weber)|bureaucracy]] does the day-to-day work. Public administration should be guided by values, not only by efficiency.
@@ -19,7 +20,7 @@ This part is in the exam coverage but sits before Topic 2. It comes from Galinde
   2. The **Roaring 20s**: more wealth, and the belief that government shouldn't interfere with the private sector.
 - Then the **Great Depression** hit. People realized that without government, no one saves the economy when it fails.
 - **Dwight Waldo**: PA should follow a **pyramid of values**, not just the **3 Es** (efficiency, economy, effectiveness).
-- **Sir's example of PA without values:** EO 66 under Duterte prioritized enforcing anti-drug laws. The dichotomy made PA "cold-hearted": it asked how to neutralize drug users, not why people turned to drugs or how health services could help.
+- **Lecture example of PA without values:** EO 66 under Duterte prioritized enforcing anti-drug laws. The dichotomy made PA "cold-hearted": it asked how to neutralize drug users, not why people turned to drugs or how health services could help.
 
 ## What is a State?
 
@@ -69,7 +70,7 @@ Head of state, head of government, chief executive, general supervisor of LGUs, 
 | Polity | What it means |
 | --- | --- |
 | **Bureaucratic polity** | Run by a **technocratic elite** |
-| **Proprietary polity** | **Weak state institutions**, strong **resource elites**. Sir's point: in the PH, resource elites dictate what state institutions do. |
+| **Proprietary polity** | **Weak state institutions**, strong **resource elites**. The lecture's point: in the PH, resource elites dictate what state institutions do. |
 
 > [!warning] Check
 > The "iron cage" reference is Weber's metaphor for the dehumanizing effects of rationalization; it is not a separate feature but describes the consequence of specialization + impersonality.

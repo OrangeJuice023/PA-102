@@ -2,6 +2,7 @@
 title: "Topic 2.1 to 2.2: Constitutional design and mandates"
 topic: "2.1–2.2"
 order: 3
+coverage: "midterm"
 group: "Topic 2"
 ---
 
@@ -16,13 +17,13 @@ group: "Topic 2"
 
 - **Feliciano:** lays out the whole structure of the State and government: its power, functions, and control.
 - **The 3 branches:** **Art. VI = Legislative, Art. VII = Executive, Art. VIII = Judicial.**
-- Beyond the 3 branches are the **independent bodies** (Constitutional Commissions, Ombudsman). They protect the integrity of government and people, like a "fourth branch" (Galindez compares this to Australia).
-- **Sir's (LTD's) own way of ranking institutions:** by **power**, **function**, and **independent bodies**.
+- Beyond the 3 branches are the **independent bodies** (Constitutional Commissions, Ombudsman). They protect the integrity of government and people, like a "fourth branch" (a classmate's notes compare this to Australia).
+- **The lecturer's own way of ranking institutions:** by **power**, **function**, and **independent bodies**.
 - **Administrative State** = the State intervenes in the economy.
 - **Quasi-legislative power:** Congress is slow, so agencies issue rules (election, human rights, civil service rules) to make things move faster.
 
 > [!warning] Check
-> Galindez's notes say Legislative = Art. 7, Executive = Art. 8, Judicial = Art. 9. That is wrong. Your notes are correct (VI, VII, VIII).
+> A classmate's notes say Legislative = Art. 7, Executive = Art. 8, Judicial = Art. 9. That is wrong. Your notes are correct (VI, VII, VIII).
 
 > [!warning] Check
 > The Civil Service Act (Act No. 5) was enacted **September 19, 1900** — not "November 31, 1900" (November has only 30 days).
@@ -35,7 +36,7 @@ group: "Topic 2"
 **Readings:** Civil Code Art. 7; Manila Prince Hotel; Tañada; Sameer Overseas.
 
 - The Constitution is the **[[Constitutional Supremacy|supreme law]]** that sets the boundaries of public power. Hierarchy: **Constitution → statutes → administrative rules/orders.**
-- **4 keywords (Sir's):**
+- **4 keywords (lecture):**
 
 | Keyword | Meaning |
 | --- | --- |
@@ -72,7 +73,7 @@ group: "Topic 2"
 | --- | --- | --- |
 | Meaning | The **very bonds of society** | Advance the **general interests** of society |
 | Nature | **Compulsory** | **Optional**; support functions the private sector can also manage |
-| Examples | See the 8 below | Public works, public education, public charity, health and safety regulations, regulation of trade and industry. Galindez adds inventions and scientific discovery. |
+| Examples | See the 8 below | Public works, public education, public charity, health and safety regulations, regulation of trade and industry. A classmate's notes add inventions and scientific discovery. |
 
 **The 8 constituent functions:**
 
@@ -105,7 +106,7 @@ group: "Topic 2"
 - **Calalang v. Williams** (1940) is in the syllabus here, but neither set of notes covers it.
 
 > [!warning] Check
-> your notes say Art. III is about **citizenship** under the **1973** Constitution. For the **1987** Constitution, **Art. III = Bill of Rights** and **Art. IV = Citizenship**. Galindez's notes match this.
+> your notes say Art. III is about **citizenship** under the **1973** Constitution. For the **1987** Constitution, **Art. III = Bill of Rights** and **Art. IV = Citizenship**. A classmate's notes match this.
 
 **Public finance mandates:** Constitution; Admin Code Bk. VI; **State Audit Code (1978)**. These govern government spending and public money.
 
@@ -128,16 +129,16 @@ group: "Topic 2"
 
 These hold officials accountable for misusing public funds or using their position for personal gain.
 
-## How the 1987 Constitution responded to Marcos (Galindez)
+## How the 1987 Constitution responded to Marcos
 
 - **Expanded [[Judicial Review|judicial review]]:** courts can review **any branch** for **grave abuse of discretion**.
 - **[[Martial Law|Martial law]] time limit:** **60 days**; any extension is subject to review and approval.
 
 > [!warning] Check
-> Galindez cites these as "Sec. 8, Art. 2, par. 2" and "Sec. 18, Art. 8." The standard cites are **Art. VIII, Sec. 1(2)** (judicial review) and **Art. VII, Sec. 18** (martial law).
+> A classmate's notes cite these as "Sec. 8, Art. 2, par. 2" and "Sec. 18, Art. 8." The standard cites are **Art. VIII, Sec. 1(2)** (judicial review) and **Art. VII, Sec. 18** (martial law).
 
 > [!warning] Check
-> Galindez wrote "Commonwealth 1936." Standard: the Commonwealth was inaugurated on **November 15, 1935**. The 1936 date refers to Constitution Day, not the Commonwealth inauguration.
+> A classmate's notes say "Commonwealth 1936." Standard: the Commonwealth was inaugurated on **November 15, 1935**. The 1936 date refers to Constitution Day, not the Commonwealth inauguration.
 
 ## Core idea
 

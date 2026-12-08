@@ -2,6 +2,7 @@
 title: "Topic 3.1: Precolonial period"
 topic: "3.1"
 order: 7
+coverage: "midterm"
 group: "Topic 3"
 ---
 
@@ -44,7 +45,7 @@ The contrast is **not absolute**: they traded, migrated, fought, intermarried, a
 
 ## "Baranganic" societies
 
-Sir stresses that the barangay was **not just a small village**.
+The lecture stresses that the barangay was **not just a small village**.
 
 | Scholar | View |
 | --- | --- |
@@ -62,7 +63,7 @@ Sir stresses that the barangay was **not just a small village**.
 | --- | --- |
 | **Atubang sa Datu** | Administrative role under the datu |
 | **Council of Elders** | Advisory and community authority |
-| **Baylan / Catalonan** | **Spiritual authority**; could be a **woman or a queer man** (Sir) |
+| **Baylan / Catalonan** | **Spiritual authority**; could be a **woman or a queer man** (lecture) |
 | **Umalohokan / Paratawag** | Announcer |
 | **Tribute collector** | Collected tribute or contributions |
 
@@ -86,10 +87,10 @@ Sir stresses that the barangay was **not just a small village**.
 - The sea was **not a barrier**. It was a **geo-political + geo-strategic + geo-economic** space that connected peoples, goods, and services.
 - **Tanah air** ("land-water") / a **"water-land" or liquid world**: land and sea interconnected. **Sea → movement → trade → interaction → political/economic power.**
 - **Malay World peoples:** Malays of the Straits of Malacca, Minangkabaus, Javanese, Bugis, Tagalogs, Tausugs.
-- **Sir's major maritime societies:** **Tagalog, Tausug, Magindanawon, Marawi, Iranun/Illanun.** Major **non-maritime** society: **Ifugao**.
+- **Major maritime societies (lecture):** **Tagalog, Tausug, Magindanawon, Marawi, Iranun/Illanun.** Major **non-maritime** society: **Ifugao**.
 
 > [!warning] Check
-> Talib's "tanah air" (land-water/liquid world) concept and the geo-political/strategic/economic sea space — the maritime societies list (Tagalog, Tausug, Magindanawon, Marawi, Iranun) vs. non-maritime (Ifugao) is Sir's specific classification.
+> Talib's "tanah air" (land-water/liquid world) concept and the geo-political/strategic/economic sea space — the maritime societies list (Tagalog, Tausug, Magindanawon, Marawi, Iranun) vs. non-maritime (Ifugao) is the lecture's specific classification.
 
 ## The Philippines in Maritime Asia (Abinales & Amoroso)
 
@@ -109,7 +110,7 @@ The PH was part of **Maritime Asia**, not an isolated archipelago: early politie
 | 1521 | **Magellan** arrives |
 
 > [!warning] Check
-> The Maritime Asia timeline (Laguna Copperplate 900 CE, Butuan 1001, Islam to Sulu c.1275, Sulu Sultanate c.1450) — confirm the exact dates with Sir's slides; some sources vary by a few decades.
+> The Maritime Asia timeline (Laguna Copperplate 900 CE, Butuan 1001, Islam to Sulu c.1275, Sulu Sultanate c.1450) — confirm the exact dates with the lecture slides; some sources vary by a few decades.
 
 ## Main idea of 3.1
 

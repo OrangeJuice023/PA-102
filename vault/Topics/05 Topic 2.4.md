@@ -2,6 +2,7 @@
 title: "Topic 2.4: Context of Philippine governance"
 topic: "2.4"
 order: 5
+coverage: "midterm"
 group: "Topic 2"
 ---
 
@@ -23,7 +24,7 @@ group: "Topic 2"
 - Regardless of belief, they believed in an **afterlife**.
 
 > [!warning] Check
-> The Ayala Museum notes emphasize material culture (stilts, weaving, metalworking) and social practices (community weddings, divorce, matrilocal naming) as evidence of precolonial sophistication — confirm the marriage/property details match Sir's lecture.
+> The Ayala Museum notes emphasize material culture (stilts, weaving, metalworking) and social practices (community weddings, divorce, matrilocal naming) as evidence of precolonial sophistication — confirm the marriage/property details match the lecture.
 
 ## 2.4.2 Niels Mulder: "Filipino Identity: The Haunting Question"
 
@@ -64,7 +65,7 @@ group: "Topic 2"
 - **Safe academic framing:** present problems should be understood through **historical development**, not as isolated modern problems.
 
 > [!warning] Check
-> The Filipino Story Studio narrative (kapwa/bayanihan/kabutihang loob → 500 years of colonization → distorted identity) is a popular framing — confirm Sir's lecture treated it as a narrative lens, not academic theory.
+> The Filipino Story Studio narrative (kapwa/bayanihan/kabutihang loob → 500 years of colonization → distorted identity) is a popular framing — confirm the lecture treated it as a narrative lens, not academic theory.
 
 ## 2.4.5 FEATR: "How Dangerous is Mindanao?"
 

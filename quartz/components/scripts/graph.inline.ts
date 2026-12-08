@@ -95,10 +95,13 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       v,
     ]),
   )
-  // PA 102 change: the home page and the Second Brain page link to every
-  // note, so leave them out of whole-site graphs (depth -1) to avoid a hub.
+  // PA 102 change: the home page, the coverage homes, and the Second
+  // Brain page link to every note, so leave them out of whole-site graphs
+  // (depth -1) to avoid a hub.
   if (depth < 0) {
     data.delete("/" as SimpleSlug)
+    data.delete("Midterm" as SimpleSlug)
+    data.delete("Finals" as SimpleSlug)
     data.delete("Second-Brain" as SimpleSlug)
   }
   const links: SimpleLinkData[] = []
@@ -208,7 +211,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     if (d.id.startsWith("tags/")) return computedStyleMap["--tertiary"]
     if (d.tags.includes("oct3")) return computedStyleMap["--pa-node-oct3"]
     if (d.tags.includes("concept")) return computedStyleMap["--pa-node-concept"]
-    if (d.id.startsWith("Topics/")) return computedStyleMap["--pa-node-topic"]
+    if (d.id.startsWith("Topics/") || d.id.startsWith("Finals/"))
+      return computedStyleMap["--pa-node-topic"]
     return computedStyleMap["--gray"]
   }
   void visited

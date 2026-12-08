@@ -1,21 +1,55 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import * as PA from "./quartz/components/pa102"
+import { coverageOf } from "./quartz/components/pa102/topics"
 
-// Sidebar lists the topic notes in reviewer order (filenames are numbered 00–16).
-// Concept notes and the Second Brain page belong to the Second Brain tab, so
-// they are left out here.
-const topicExplorer = Component.Explorer({
+// Sidebar lists the current coverage's topic notes in reviewer order
+// (midterm filenames are numbered 00–16). Concept notes and the Second
+// Brain page belong to the Second Brain tab, so they are left out here.
+// Each coverage gets its own explorer (filters must stay self-contained:
+// Explorer serializes them into the page). The Finals home file shares its
+// "Finals" slug segment with the Finals folder, so the finals explorer
+// keeps the folder but drops the file.
+const explorerSort = (
+  a: { isFolder: boolean; slugSegment: string },
+  b: { isFolder: boolean; slugSegment: string },
+) => {
+  if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+  return a.slugSegment.localeCompare(b.slugSegment, undefined, { numeric: true })
+}
+
+const midtermExplorer = Component.Explorer({
   title: "Topics",
   folderDefaultState: "open",
   folderClickBehavior: "collapse",
   filterFn: (node) =>
-    !["tags", "Concepts", "Second-Brain"].includes(node.slugSegment),
-  sortFn: (a, b) => {
-    if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
-    return a.slugSegment.localeCompare(b.slugSegment, undefined, { numeric: true })
-  },
+    !["tags", "Concepts", "Second-Brain", "Finals", "Midterm"].includes(node.slugSegment),
+  sortFn: explorerSort,
 })
+
+const finalsExplorer = Component.Explorer({
+  title: "Topics",
+  folderDefaultState: "open",
+  folderClickBehavior: "collapse",
+  filterFn: (node) =>
+    node.slugSegment === "Finals"
+      ? node.isFolder
+      : !["tags", "Concepts", "Second-Brain", "Topics", "Midterm"].includes(node.slugSegment),
+  sortFn: explorerSort,
+})
+
+const coverageExplorer = [
+  Component.ConditionalRender({
+    component: finalsExplorer,
+    condition: (page) => coverageOf(page.fileData) === "finals",
+  }),
+  Component.ConditionalRender({
+    // The coverage selector shows no topic tree: it must not favor either
+    // coverage before the student has chosen one.
+    component: midtermExplorer,
+    condition: (page) => coverageOf(page.fileData) === "midterm",
+  }),
+]
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -29,8 +63,13 @@ export const sharedPageComponents: SharedLayout = {
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ArticleTitle(),
-    Component.ContentMeta({ showReadingTime: true }),
+    // The coverage selector is not an article; "1 min read" would be noise.
+    Component.ConditionalRender({
+      component: Component.ContentMeta({ showReadingTime: true }),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
     Component.TagList(),
+    PA.CoverageHome(),
     PA.AnswerToggle(),
     PA.SecondBrainGraph(),
   ],
@@ -38,7 +77,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    topicExplorer,
+    ...coverageExplorer,
   ],
   right: [
     Component.DesktopOnly(Component.TableOfContents()),
@@ -62,7 +101,7 @@ export const defaultListPageLayout: PageLayout = {
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    topicExplorer,
+    ...coverageExplorer,
   ],
   right: [],
 }

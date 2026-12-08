@@ -2,6 +2,7 @@
 title: "Topic 4.1: Hyper Pangulo"
 topic: "4.1"
 order: 14
+coverage: "midterm"
 group: "Topic 4"
 tags:
   - needs-verification
@@ -14,7 +15,7 @@ tags:
 > [!plain] In plain words
 > there isn't one [[Bureaucracy (Weber)|bureaucracy]] but many, and all of them answer to the President. The PH has a **[[Pangulo Regime|pangulo regime]]** where the **executive is supreme**, rooted in the value of **[[Pagdamay|pagdamay]]** (fraternity). It's "hyper" because many gaps let the President dominate.
 
-**Sources:** your 4.1 notes, cross-checked with Galindez. The President's specific powers (control, qualified political agency, reorganization, appointments) are in **OCT 3 - RAW NOTES**, so they aren't repeated here.
+**Sources:** your 4.1 notes, cross-checked with a classmate's notes. The President's specific powers (control, qualified political agency, reorganization, appointments) are in **OCT 3 - RAW NOTES**, so they aren't repeated here.
 
 ## Not one bureaucracy, but many
 
@@ -35,7 +36,7 @@ tags:
 **All these bureaucracies are run by the President.** That's the Philippine pangulo regime.
 
 > [!warning] Check
-> The functional breakdown (each branch, independent bodies, state finance fiscal/monetary, public corporations LGUs/GOCCs, national security + military separate, law enforcement PNP/SAF/Coast Guard, regional autonomous/administrative, intergovernmental) — all under presidential prerogative — is Sir's lecture punchline.
+> The functional breakdown (each branch, independent bodies, state finance fiscal/monetary, public corporations LGUs/GOCCs, national security + military separate, law enforcement PNP/SAF/Coast Guard, regional autonomous/administrative, intergovernmental) — all under presidential prerogative — is the lecture's punchline.
 
 ## Agpalo's pangulo regime
 
@@ -63,7 +64,7 @@ tags:
 | **Gloria Arroyo** | Declared a **state of national emergency**, using [[Emergency Powers\|emergency powers]]. Questioned in court. **SC:** the President may declare it, but **only Congress can grant the exercise of emergency powers**. Seen as an attempt to create a regime. |
 
 > [!warning] Check
-> Galindez wrote that the SC said Arroyo "can declare [[Martial Law|martial law]]." Your 4.1 notes say **state of national emergency**. Go with your notes, but confirm.
+> A classmate's notes say the SC said Arroyo "can declare [[Martial Law|martial law]]." Your 4.1 notes say **state of national emergency**. Go with your notes, but confirm.
 
 **Regime vs. model of a regime:**
 
@@ -101,11 +102,11 @@ tags:
 - The President is like an **edge case**: the only real bound is the **Bill of Rights**.
 
 > [!warning] Check
-> the case names for the Cory and Arroyo rulings aren't in your notes. Commonly cited: **Lawyers League v. Aquino (1986)** and **Estrada v. Desierto (2001)**. Confirm with Sir's slides.
+> the case names for the Cory and Arroyo rulings aren't in your notes. Commonly cited: **Lawyers League v. Aquino (1986)** and **Estrada v. Desierto (2001)**. Confirm with the lecture slides.
 
 ## Immunity from suit
 
-- You **can't sue the President during incumbency**. Origin: the old idea that "the king can do no wrong" (Galindez: a bit contradictory).
+- You **can't sue the President during incumbency**. Origin: the old idea that "the king can do no wrong" (a classmate's notes call this a bit contradictory).
 - Suits are **deferred**, not erased; they can pile up ("pwedeng maipon").
 - Covers **liabilities only**, not accountability.
 - **Workaround:** file the case against the **Executive Secretary**.

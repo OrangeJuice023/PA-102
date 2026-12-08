@@ -4,7 +4,7 @@
 // above the word-for-word reviewer line. Keep the owner's wording as given.
 export const OWNER_DEFINITIONS = {
   Pagdamay: {
-    source: "Galindez's notes",
+    source: "classmate's notes",
     text: `**Pagdamay** = a Filipino value of fraternity, solidarity, and helping or supporting others, especially through shared concern and collective action. In the PA 102 discussion, it helps explain why fraternity became associated with the Filipino pangulo regime.`,
   },
   "Due Process": {
@@ -25,11 +25,11 @@ export const OWNER_DEFINITIONS = {
     text: `**Decentralization** = the transfer of authority, administrative functions, and decision-making from the central government to lower levels of government. It can involve political authority, administrative responsibilities, or economic resources.`,
   },
   "Pangulo Regime": {
-    source: "Galindez's notes",
+    source: "classmate's notes",
     text: `**Pangulo Regime** = a political regime characterized by the supremacy of the executive, where the President holds a central position over the state’s many bureaucracies and exercises broad political and administrative influence. Agpalo contrasts it with the parliamentary system’s legislative supremacy and the presidential system’s balance/separation of powers.`,
   },
   "Emergency Powers": {
-    source: "Sir's Oct 3 guide",
+    source: "the Oct 3 study guide",
     text: `**Emergency Powers** = powers that Congress may authorize the President to exercise by law during war or another national emergency to carry out a declared national policy. The delegation must have restrictions set by Congress and may be withdrawn by Congress.`,
   },
   Diskarte: {

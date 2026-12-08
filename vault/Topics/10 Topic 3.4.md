@@ -2,6 +2,7 @@
 title: "Topic 3.4: British and Japanese occupation"
 topic: "3.4"
 order: 10
+coverage: "midterm"
 group: "Topic 3"
 tags:
   - needs-verification
@@ -27,7 +28,7 @@ tags:
 **The invasion:**
 
 - Japanese immigrants in Manila were **sleeper agents** for about a decade, so Manila fell quickly, surrounded from the inside.
-- Japanese planes bombed **Davao, Cebu, Iloilo, then Manila**, surprising the Americans. Galindez notes a massacre of people at a fiesta near the Welcome Rotonda in QC.
+- Japanese planes bombed **Davao, Cebu, Iloilo, then Manila**, surprising the Americans. A classmate's notes mention a massacre of people at a fiesta near the Welcome Rotonda in QC.
 - The Americans fled to **Corregidor**, then Australia. **Quezon** was already at Corregidor and left with the government in exile.
 - **Jorge B. Vargas** and **José Abad Santos** were left behind to deal with the Japanese. **Abad Santos** (Supreme Court Chief Justice) was taken with his family to Mindanao and **executed** for refusing to bow to the imperial flag.
 
@@ -51,7 +52,7 @@ tags:
 **Link to Foundational concepts:** Japan was a **de facto government by paramount force** (an invading force overwhelming the defenders), not a de jure government.
 
 > [!warning] Check
-> Galindez wrote "1934 constitution." Standard: **1935 Constitution**. The sovereignty distinction — Japan as de facto (paramount force) vs. Quezon's government-in-exile maintaining de jure sovereignty — is the lecture's framing.
+> A classmate's notes say "1934 constitution." Standard: **1935 Constitution**. The sovereignty distinction — Japan as de facto (paramount force) vs. Quezon's government-in-exile maintaining de jure sovereignty — is the lecture's framing.
 
 > [!warning] Check
 > **José Abad Santos** executed for refusing allegiance to the Japanese flag; **Jorge B. Vargas** collaborated without shifting allegiance — both followed Quezon/MacArthur guidance.

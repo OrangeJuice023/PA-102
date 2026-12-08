@@ -3,8 +3,9 @@ import { FullSlug, resolveRelative } from "../../util/path"
 import {
   SECOND_BRAIN,
   SECOND_BRAIN_SLUG,
-  TOPIC_GROUPS,
+  coverageOf,
   groupOf,
+  groupsFor,
   shortLabel,
   titleOf,
   topicPages,
@@ -15,16 +16,23 @@ import style from "./styles/topic-tabs.scss"
 
 const idFor = (group: string) => `subtabs-${group.toLowerCase().replace(/\s+/g, "-")}`
 
-// Top tab bar. A group with several pages opens a row of sub-tabs; a group
-// with a single page (Topic 4, Oct 3, Practice) links straight to it.
+// Top tab bar, scoped to the current coverage. A group with several pages
+// opens a row of sub-tabs; a group with a single page (Topic 4, Oct 3,
+// Practice) links straight to it. The coverage selector (index) has no
+// tab bar: CoverageHome is its navigation.
 const TopicTabs: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const here = fileData.slug as FullSlug
+  const coverage = coverageOf(fileData)
+  if (coverage === undefined) return null
   const currentGroup = groupOf(fileData)
-  const pages = topicPages(allFiles)
-  const groups = TOPIC_GROUPS.map((name) => ({
-    name,
-    pages: pages.filter((page) => groupOf(page) === name),
-  })).filter((group) => group.pages.length > 0)
+  const pages = topicPages(allFiles, coverage)
+  const groups = groupsFor(coverage)
+    .map((name) => ({
+      name,
+      pages: pages.filter((page) => groupOf(page) === name),
+    }))
+    .filter((group) => group.pages.length > 0)
+  const showSecondBrain = coverage === "midterm"
 
   return (
     <nav class="topic-tabs" aria-label="Reviewer topics">
@@ -56,13 +64,15 @@ const TopicTabs: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
             </button>
           )
         })}
-        <a
-          class={`group-tab second-brain-tab${currentGroup === SECOND_BRAIN ? " active" : ""}`}
-          href={resolveRelative(here, SECOND_BRAIN_SLUG)}
-          aria-current={here === SECOND_BRAIN_SLUG ? "page" : undefined}
-        >
-          {SECOND_BRAIN}
-        </a>
+        {showSecondBrain && (
+          <a
+            class={`group-tab second-brain-tab${currentGroup === SECOND_BRAIN ? " active" : ""}`}
+            href={resolveRelative(here, SECOND_BRAIN_SLUG)}
+            aria-current={here === SECOND_BRAIN_SLUG ? "page" : undefined}
+          >
+            {SECOND_BRAIN}
+          </a>
+        )}
       </div>
       {groups
         .filter((group) => group.pages.length > 1)

@@ -1,6 +1,7 @@
 ---
 title: "OCT 3 - RAW NOTES"
 order: 15
+coverage: "midterm"
 group: "Oct 3"
 tags:
   - oct3

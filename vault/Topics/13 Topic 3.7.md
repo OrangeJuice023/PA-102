@@ -2,6 +2,7 @@
 title: "Topic 3.7: The unconquered Filipinos"
 topic: "3.7"
 order: 13
+coverage: "midterm"
 group: "Topic 3"
 tags:
   - needs-verification
@@ -17,7 +18,7 @@ tags:
 **Big question:** how can distinct communities with their own identities, territories, and histories be integrated into the Filipino state while keeping **meaningful autonomy**?
 
 > [!warning] Check
-> The V2 framing separates Bangsamoro (land + dispossession + self-government) and Cordillera (ancestral land + resistance + autonomy) as two distinct chains — confirm this matches Sir's lecture structure.
+> The V2 framing separates Bangsamoro (land + dispossession + self-government) and Cordillera (ancestral land + resistance + autonomy) as two distinct chains — confirm this matches the lecture's structure.
 
 ## Cordillera
 
@@ -31,7 +32,7 @@ tags:
 | **1990** | First attempt; **only Ifugao** approved |
 | **1998** | Second attempt; **only Apayao** approved |
 
-- **Why (Galindez):** the tribes **did not trust each other** and didn't want to be governed by each other.
+- **Why (classmate notes):** the tribes **did not trust each other** and didn't want to be governed by each other.
 - So there is no Cordillera autonomous region, only the **Cordillera Administrative Region (CAR)**. **Administrative recognition ≠ full constitutional autonomy.**
 
 > [!warning] Check

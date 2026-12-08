@@ -3,8 +3,8 @@ title: "Police Power"
 tags:
   - concept
 topics:
-  - "[[11 Topic 3.5]]"
-  - "[[16 Practice Questions]]"
+  - "[[Topics/11 Topic 3.5]]"
+  - "[[Topics/16 Practice Questions]]"
 ---
 
 # Police Power
@@ -18,9 +18,9 @@ topics:
 
 **Police power** = the State's power to regulate private conduct, property, and business for **public welfare and self-protection**.
 
-*Copied from [[11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]].*
+*Copied from [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]].*
 
 ## Where it appears
 
-- [[11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
-- [[16 Practice Questions|Likely exam questions]]
+- [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
+- [[Topics/16 Practice Questions|Likely exam questions]]

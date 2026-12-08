@@ -2,6 +2,7 @@
 title: "Topic 2.3: Informal institutions"
 topic: "2.3"
 order: 4
+coverage: "midterm"
 group: "Topic 2"
 ---
 
@@ -47,7 +48,7 @@ group: "Topic 2"
 - **Limit:** a small qualitative study, so it **can't be generalized** to all Filipino voters.
 
 > [!warning] Check
-> The study's Class E finding (lower-income voters valuing immediate help) and the targeting of lower-income voters more heavily are from the De Joya et al. data — confirm with Sir's slides whether both points were discussed in lecture.
+> The study's Class E finding (lower-income voters valuing immediate help) and the targeting of lower-income voters more heavily are from the De Joya et al. data — confirm with the lecture slides whether both points were discussed in lecture.
 
 ## 2.3.3 Diskarte
 
@@ -96,11 +97,11 @@ group: "Topic 2"
 - **Positive:** "Ayokong mapahiya yung ibang tao" → consideration. **Negative:** "Ayokong magsalita kasi baka ma-offend sila" → silence.
 - **PA example:** formal rule: "Report the wrongdoing." Informal pressure: "Wag na, nakakahiya." Result: **silence**.
 - **Mendoza (2025):** hiya, tino, and bait are not fixed traits but **"vernacular grammars"** people use to judge political scandals.
-- **Galindez:** hiya can be **abused** for social control ("walang hiya," "ano ba sasabihin ng iba?"). "Walang hiya" is a **colonial** idea not grounded in **kapwa**, tied to **panghihimasok** (entering without consent) and **pananakop** (taking without consent).
+- **A classmate's notes:** hiya can be **abused** for social control ("walang hiya," "ano ba sasabihin ng iba?"). "Walang hiya" is a **colonial** idea not grounded in **kapwa**, tied to **panghihimasok** (entering without consent) and **pananakop** (taking without consent).
 - **Hiya + pakikisama:** when the ICC arrested Duterte, supporters claimed disgracing him disgraced the whole country.
 
 > [!warning] Check
-> Mendoza's "vernacular grammars" (hiya, tino, bait as interpretive lenses for political scandals) and Galindez's colonial critique of "walang hiya" (linking it to panghihimasok/pananakop, not kapwa) — both are from the lecture readings.
+> Mendoza's "vernacular grammars" (hiya, tino, bait as interpretive lenses for political scandals) and the colonial critique of "walang hiya" in a classmate's notes (linking it to panghihimasok/pananakop, not kapwa) — both are from the lecture readings.
 
 ## Core idea of 2.3
 

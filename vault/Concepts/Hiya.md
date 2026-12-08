@@ -3,8 +3,8 @@ title: "Hiya"
 tags:
   - concept
 topics:
-  - "[[04 Topic 2.3]]"
-  - "[[16 Practice Questions]]"
+  - "[[Topics/04 Topic 2.3]]"
+  - "[[Topics/16 Practice Questions]]"
 ---
 
 # Hiya
@@ -18,9 +18,9 @@ topics:
 
 **Hiya** = shame; sensitivity to social judgment; concern about embarrassment and relationships.
 
-*Copied from [[04 Topic 2.3|Topic 2.3: Informal institutions]].*
+*Copied from [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]].*
 
 ## Where it appears
 
-- [[04 Topic 2.3|Topic 2.3: Informal institutions]]
-- [[16 Practice Questions|Likely exam questions]]
+- [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
+- [[Topics/16 Practice Questions|Likely exam questions]]

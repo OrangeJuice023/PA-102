@@ -2,6 +2,7 @@
 title: "Topic 3.5: The birth of the mestizo (Agabin)"
 topic: "3.5"
 order: 11
+coverage: "midterm"
 group: "Topic 3"
 tags:
   - needs-verification
@@ -24,7 +25,7 @@ tags:
 - **Dec. 10, 1898:** **Treaty of Paris**: Spain cedes the PH to the US for **$20 million**.
 - **Feb. 1899:** Philippine-American War.
 - The **US War Department** (Secretary **Elihu Root**) ran PH affairs.
-- **Sir's point:** the takeover was not just military; it became a **legal and institutional transformation**.
+- **Lecture point:** the takeover was not just military; it became a **legal and institutional transformation**.
 
 ## 3 levels of American penetration
 
@@ -34,7 +35,7 @@ tags:
 
 **Conquest → institutionalization → legal hybridization.**
 
-## What Spain left vs. what America added (Sir's lecture)
+## What Spain left vs. what America added (lecture)
 
 | Spanish changes | American changes |
 | --- | --- |
@@ -46,7 +47,7 @@ tags:
 - **Fun fact:** the **easement of light and view** lets you act against a structure that blocks your window's light.
 
 > [!warning] Check
-> The Spanish/American legal divide table (Código Civil/Comercio/Penal vs. constitutionalism/police power/due process) and the "easement of light and view" example are Sir's lecture framing.
+> The Spanish/American legal divide table (Código Civil/Comercio/Penal vs. constitutionalism/police power/due process) and the "easement of light and view" example are the lecture's framing.
 
 ## Constitutionalism and the colonial contradiction
 
@@ -90,7 +91,7 @@ tags:
 | --- | --- |
 | Apply established legal rules | Find the **appropriate solution with respect to the rights involved**: fairness, remedies, balancing rights |
 
-Over time, law and equity **merged**. (Galindez: common law used to be just courts of equity; when merged with courts of law, law and rights were combined.)
+Over time, law and equity **merged**. (a classmate's notes: common law used to be just courts of equity; when merged with courts of law, law and rights were combined.)
 
 | Civil law | Common law |
 | --- | --- |

@@ -2,6 +2,7 @@
 title: "Topic 3.3: American colonization (1898 to 1946)"
 topic: "3.3"
 order: 9
+coverage: "midterm"
 group: "Topic 3"
 tags:
   - needs-verification
@@ -10,18 +11,18 @@ tags:
 # Topic 3.3: American colonization (1898 to 1946)
 
 > [!verify] \[NEEDS VERIFICATION\]
-> **Topics 3.3 to 4.1 come from your uncertain notes, cross-checked with Galindez's lecture notes. Double-check them with your classmates before you memorize.** Lines marked **Check:** are where the notes disagree with each other or with standard history.
+> **Topics 3.3 to 4.1 come from your uncertain notes, cross-checked with a classmate's lecture notes. Double-check them with your classmates before you memorize.** Lines marked **Check:** are where the notes disagree with each other or with standard history.
 
 > [!plain] In plain words
 > the US built the PH state through a civil service, English-language schools, and a military police, and slowly let Filipinos take part. But the US kept [[Sovereignty|sovereignty]]. This is where our militarized governance and copied American system come from.
 
-## Legal status (Galindez)
+## Legal status
 
 - The PH was an **[[Unincorporated Territory|unincorporated territory]]** of the US.
 - The **First Philippine Republic never had sovereignty**; it was a **belligerent [[De Facto Government|de facto]]** government. Sovereignty passed from **Spain to the US**, so the US represented the PH internationally and replaced the de facto Philippine government.
 - The Americans removed the powers Filipinos had over local governments and replaced them.
 
-## McKinley's orders (Galindez)
+## McKinley's orders
 
 1. Establish order and municipal government.
 2. Build the state and conquer the rest of the territory (Mindanao).
@@ -33,7 +34,7 @@ tags:
 2. **Public education:** free elementary and secondary schooling, because a democracy needs literate citizens. **English** as the common language, since Filipinos had no unified language. The first English-speaking Filipinos became teachers. Spain had avoided teaching Spanish widely for fear it would give Filipinos too much **cohesion** and lead to uprisings. Tagalog was considered (newspapers used it), but the Americans **vetoed vernaculars** until the end of colonial rule.
 3. **[[Philippine Constabulary]] (1901 to 1991):** a **gendarmerie** (military doing law enforcement) replacing the insular police. Regulated firearms, handled **health emergencies** (no health department yet), expanded telegraph and postal systems, suppressed brigandage and insurrection, supervised local police.
 
-- **Sir's point:** the Constabulary is why PH governance is **militarized**: military and police handle disasters and health crises, even the pandemic. The US wanted to demilitarize colonies but keep a security force. It was raised to **suppress its own people**, which shaped soldiers' attitudes during [[Martial Law|martial law]].
+- **Lecture point:** the Constabulary is why PH governance is **militarized**: military and police handle disasters and health crises, even the pandemic. The US wanted to demilitarize colonies but keep a security force. It was raised to **suppress its own people**, which shaped soldiers' attitudes during [[Martial Law|martial law]].
 - **Failures:** **land policy** (land reform without support; farmers went back to tenancy) and **tax policy** (one peso for a poor peasant, only 35 pesos for a rich landowner).
 
 > [!warning] Check
@@ -48,14 +49,14 @@ tags:
 ## Special provinces (Mindanao, Cordillera)
 
 - Areas Spain barely colonized, mostly non-Christian. Both were held under **military control**; some local leaders saw the US as protection for their trade from Filipino control.
-- **Two governments (Galindez):** the main Government of the PH and the special **Moro Province** under a military governor. The Americans had no prior experience with Islam. The Moro Province was never integrated; local leaders stayed under American control.
+- **Two governments (classmate notes):** the main Government of the PH and the special **Moro Province** under a military governor. The Americans had no prior experience with Islam. The Moro Province was never integrated; local leaders stayed under American control.
 - **Bureau of Non-Christian Tribes:** shifted from religious to **ethno-racial** categories; said **"Filipino" applied only to Christians**. Non-Christians were still seen as uncivilized.
 - Constabulary officers thought integration was **two generations away**. The army eventually handed power to civilian leaders in Manila.
 - **Legacy:** non-Christians became "minority outsiders," and the **American-drawn map** shaped the Bangsamoro territory Islamic movements fight for.
-- The **Sultan of Sulu** surrendered sovereignty through a **memorandum agreement** with the US (Galindez).
+- The **Sultan of Sulu** surrendered sovereignty through a **memorandum agreement** with the US (classmate notes).
 
 > [!warning] Check
-> your notes say the Sultan surrendered sovereignty "by 1950" and the Sabah incursion was in "2012." Standard dates: the **Carpenter Agreement, 1915**, and the **Lahad Datu standoff, 2013**. Ask what Sir said.
+> your notes say the Sultan surrendered sovereignty "by 1950" and the Sabah incursion was in "2012." Standard dates: the **Carpenter Agreement, 1915**, and the **Lahad Datu standoff, 2013**. Ask what the lecturer said.
 
 ## Organic laws and structure
 
@@ -65,12 +66,12 @@ tags:
 | **Jones Law** | **Aug. 29, 1916** | The upper house (Philippine Commission) became the **Philippine Senate**, with a **Senate President**: the first local use of "President." |
 | **Commonwealth** | **1935** | First government of our own: President **Manuel Quezon**, VP, cabinet |
 
-- **Structure under the Philippine Bill (Galindez):** US President → Governor → Executive Bureau, alongside the Philippine Assembly and Supreme Court. Later the Commission was the upper house and the Assembly the lower house.
-- **Galindez's summary:** 1902, everything dictated by the US (Cooper Act) → 1916, Senate and Senate President → Commonwealth.
-- **Senate history (Galindez):** the National Assembly (1935) became bicameral (1940). Senators were first elected by **senatorial districts** (drawn arbitrarily), later dissolved; districts became administrative regions. After **1973**, senators no longer represented regions but served as a **national check** guarding democracy against the executive.
+- **Structure under the Philippine Bill:** US President → Governor → Executive Bureau, alongside the Philippine Assembly and Supreme Court. Later the Commission was the upper house and the Assembly the lower house.
+- **Summary from a classmate's notes:** 1902, everything dictated by the US (Cooper Act) → 1916, Senate and Senate President → Commonwealth.
+- **Senate history (classmate notes):** the National Assembly (1935) became bicameral (1940). Senators were first elected by **senatorial districts** (drawn arbitrarily), later dissolved; districts became administrative regions. After **1973**, senators no longer represented regions but served as a **national check** guarding democracy against the executive.
 
 > [!warning] Check
-> Galindez wrote "Commonwealth 1936." Standard: the Commonwealth was inaugurated **November 15, 1935**.
+> A classmate's notes say "Commonwealth 1936." Standard: the Commonwealth was inaugurated **November 15, 1935**.
 
 ## Malcolm: rise of constitutional thought
 
@@ -93,7 +94,7 @@ tags:
 - **Taft-era observers:** some favorable, some critical.
 - **Sofia de Veyra:** women in government, medicine (UP School of Hygiene), and public health.
 - **Rafael Palma** (in your notes as a reading).
-- **Sir's counterpoint:** Filipino women already reached high positions despite American limits. **So who is really immature?**
+- **Lecture counterpoint:** Filipino women already reached high positions despite American limits. **So who is really immature?**
 - Filipinos were **divided** on what they wanted from independence.
 
 ## Big idea of 3.3

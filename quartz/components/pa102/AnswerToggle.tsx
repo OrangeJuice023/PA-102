@@ -3,10 +3,13 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import script from "./scripts/answers.inline"
 import style from "./styles/answers.scss"
 
-// "Show all / Hide all answers" for the Practice Questions note. The answers
-// themselves are folded "answer" callouts written by scripts/build-vault.mjs.
+// "Show all / Hide all answers" for a coverage's Practice Questions note.
+// The answers themselves are folded "answer" callouts written by
+// scripts/build-vault.mjs.
+const PRACTICE_GROUPS = ["Practice", "Finals Practice"]
 const AnswerToggle: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
-  if ((fileData.frontmatter as Record<string, unknown> | undefined)?.group !== "Practice") {
+  const group = (fileData.frontmatter as Record<string, unknown> | undefined)?.group
+  if (typeof group !== "string" || !PRACTICE_GROUPS.includes(group)) {
     return null
   }
   return (

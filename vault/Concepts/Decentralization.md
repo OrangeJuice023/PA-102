@@ -3,8 +3,8 @@ title: "Decentralization"
 tags:
   - concept
 topics:
-  - "[[12 Topic 3.6]]"
-  - "[[16 Practice Questions]]"
+  - "[[Topics/12 Topic 3.6]]"
+  - "[[Topics/16 Practice Questions]]"
 ---
 
 # Decentralization
@@ -18,9 +18,9 @@ topics:
 
 **Decentralization** = transfer of authority from the center to lower levels.
 
-*Copied from [[12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]].*
+*Copied from [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]].*
 
 ## Where it appears
 
-- [[12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
-- [[16 Practice Questions|Likely exam questions]]
+- [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
+- [[Topics/16 Practice Questions|Likely exam questions]]

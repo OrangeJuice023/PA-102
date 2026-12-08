@@ -2,6 +2,7 @@
 title: "Topic 3.2: Spanish colonization (1521; 1565 to 1898)"
 topic: "3.2"
 order: 8
+coverage: "midterm"
 group: "Topic 3"
 ---
 
@@ -12,7 +13,7 @@ group: "Topic 3"
 
 ## Conquest and the colonial state
 
-- **Sir's conquest structure:** **Friar → Captain → Army** (religious + political + military power).
+- **Conquest structure (lecture):** **Friar → Captain → Army** (religious + political + military power).
 - **1521** = first contact (**Magellan**). **1565** = permanent rule begins (**Legazpi**).
 - **Precolonial political communities → Spanish conquest → colonial state.**
 - **Elizalde:** Spanish rule (1565–1898) changed over time: different colonial models and economic regimes reorganized political, economic, social, and cultural life.
@@ -96,7 +97,7 @@ Possible penalties: fines, dismissal, imprisonment, property sequestration.
 - Brought together executive departments, legislature, local government, judiciary, and constitutional rules.
 - **Malolos Constitution:** free and independent republic, popular sovereignty, representative and responsible government, 3 branches, religious freedom, **separation of Church and State**.
 - **Structure:** Republic → Legislature (Assembly), Executive (President + Cabinet), Judiciary (Supreme Court). Features: separation of powers, continuing legislature, strong President of the Cabinet, accountability to the legislature, indirect elections.
-- **Sir's final slide:** a shift toward **Haring Bayang Katagalugan**, later **Filipinas**; separation of Church and State; national unity; international recognition; government should **not stay in military hands**.
+- **Final lecture slide:** a shift toward **Haring Bayang Katagalugan**, later **Filipinas**; separation of Church and State; national unity; international recognition; government should **not stay in military hands**.
 
 > [!warning] Check
 > Malolos Constitution (popular sovereignty, 3 branches, Church-State separation) — the tension: on paper it looked parliamentary (President elected by Assembly), but Art. 99 transitory provisions gave Aguinaldo decree powers during the war. Agpalo calls it a "true pangulo regime" — this tension is revisited in Topic 4.1.

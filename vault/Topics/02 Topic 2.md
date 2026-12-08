@@ -2,6 +2,7 @@
 title: "Topic 2: Institutional overview of the Philippines"
 topic: "2"
 order: 2
+coverage: "midterm"
 group: "Topic 2"
 ---
 
@@ -17,7 +18,7 @@ group: "Topic 2"
 | 1. **Written down** | Constitution, statutes (Congress), admin issuances (President, admin agencies), jurisprudence or **"case law"** (Supreme Court) | The formal, legal picture |
 | 2. **Believed to exist** | People's own perceptions of government | Often goes **against** what is written |
 | 3. **Actually exists** | Org charts, citizen's charters, mission and vision, each office's real hierarchy | Hard to see: you need the issue first, and to find it you must **diagnose** (organizational diagnosis) |
-| 4. **Actually needed** | The government we need after finding and diagnosing the issues | From Galindez's lecture notes |
+| 4. **Actually needed** | The government we need after finding and diagnosing the issues | From a classmate's lecture notes |
 
 Different scholars give different perspectives on what is needed.
 

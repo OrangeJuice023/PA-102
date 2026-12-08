@@ -5,6 +5,14 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Status
 
+- [x] Step 5 (2026-12-08): two-coverage foundation. Home is a Midterm/Finals
+  selector; `content/finals-reviewer.md` (empty source) + `vault/Finals/` hold
+  the future finals reviewer; midterm notes keep their URLs and behavior.
+  Finals home is an honest coming-soon page until its notes exist.
+- [x] Step 5 (2026-12-08): reviewer scrubbed of personal names (78 reviewer
+  substitutions + 3 concept source-labels + 1 script comment). Rule going
+  forward: no student/owner/lecturer names anywhere in site content; scholar
+  citations (Weber, Morales, Agabin) and public/historical figures stay.
 - [x] Step 1: vault built and approved (17 topic notes, 26 concept notes).
 - [x] Step 2: Quartz v4 + Reviewer tab, approved 2026-10-06.
       The Second Brain tab link 404s until step 3.
@@ -25,10 +33,52 @@ on top. Add a line whenever you change something by hand or decide something.
 
 ## Open items
 
-- Reference files are not in `references/` yet (4 PDFs + LTD-Midterms-Message.docx).
+- PR #1 (`add-topics-4-2-to-4-7`, unmerged, awaiting owner review) overlaps the
+  new finals track: its `content/reviewer-4-2-to-4-7.md` (Topics 4.2–4.7) is
+  the candidate seed for `content/finals-reviewer.md`. Do NOT merge it blindly:
+  its tab groups predate the coverage split, and its text still carries the
+  pre-scrub names. Merge strategy after owner review: adopt its sections into
+  `content/finals-reviewer.md`, register them in `scripts/topics.mjs` as
+  `Finals/<topic#> <title>.md`, scrub names, rebuild, verify.
+- Finals content is unwritten: `content/finals-reviewer.md` holds only its
+  preamble. Intake is ready (2026-12-08 agent inventory): the 88-page Second
+  Year PDF mixes student case digests (pp. 2–31) with instructor lecture notes
+  (pp. 32–88, non-chronological); strong on 4.2-legislative, independent
+  bodies, fiscal, GOCCs (RA 10149 + 2 cases), ADR; stubs for military, local,
+  crises; Art VIII text missing. All 7 board photos are midterm-era (no
+  finals boards). Gaps/ambiguities logged in the session's intake report.
+- Classroom 3D (Phase 4) has its reference dossier (2026-12-08): 2 wide shots
+  + 7 board photos inventoried (Huawei smartboard on easel stand, 2 glass
+  boards, teacher desk + credenza, tablet-arm chairs, door with slit window,
+  rear window bank + ACs seen only in reflection). Blind spots: rear wall
+  direct view, side walls, exact dimensions.
+- Reference files are not in `references/` yet (4 old PDFs + LTD-Midterms-Message.docx).
 
 ## Decisions
 
+- 2026-12-08: Coverage split. `coverageOf()` (slug-based) scopes tabs,
+  explorer, and prev/next per coverage. Midterm keeps `vault/Topics/` and all
+  URLs; finals live in `vault/Finals/`. `vault/index.md` is the selector (no
+  tab bar, no topic tree, no reading time); `vault/Midterm.md` carries the old
+  home's contents; `vault/Finals.md` is coming-soon until notes exist.
+  Concepts stay GLOBAL (one Second Brain; "Where it appears" spans both
+  coverages) to support cross-coverage study. Midterm/Finals homes are
+  excluded from whole-site graph hubs like the old index was. Side effect:
+  every midterm topic now lists "PA 102 Midterm Reviewer" in Backlinks (the
+  old index never appeared there).
+- 2026-12-08: Finals note filenames will be `Finals/<topic#> <title>.md`
+  (e.g. `Finals/4.2 Legislative and Judicial Bureaucracies.md`); links are
+  folder-qualified (`[[Finals/…]]`) so a future finals practice bank can reuse
+  the "Practice Questions" filename without ambiguity.
+- 2026-12-08: Name scrub. "Galindez('s)" → "a classmate('s)"; "Sir('s)" →
+  "the lecture('s)"/"Lecture …"/"the lecturer('s)"; byline handle dropped;
+  "LTD" initials dropped. Kept: SIR (Jocano academic acronym), scholar
+  citations, public/historical figures, and "SWX" (section code, confirmed by
+  the Second Year PDF header — not a personal name). OCT 3 section had zero
+  hits, untouched. New site content must keep this rule.
+- 2026-12-08: `references/` (gitignored) now holds `midterms/` (empty, for the
+  4 old PDFs + docx) and `finals/{raw-pdfs,raw-documents,images,processed-notes}/`
+  with the Second Year PDF, 7 lecture-board photos, and 2 classroom photos.
 - 2026-10-06: Owner supplied fuller definitions for 13 concepts (from Galindez's
   notes, the SWX class notes, the 2–3.7 notes, Sir's Oct 3 guide and the
   reviewer). They live in `scripts/owner-definitions.mjs` and show as a

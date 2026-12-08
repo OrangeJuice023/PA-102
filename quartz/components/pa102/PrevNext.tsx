@@ -1,12 +1,15 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
 import { FullSlug, resolveRelative } from "../../util/path"
-import { isTopic, titleOf, topicPages } from "./topics"
+import { coverageOf, isTopic, titleOf, topicPages } from "./topics"
 import style from "./styles/prev-next.scss"
 
-// Previous / Next topic links at the bottom of every topic note, in reviewer order.
+// Previous / Next topic links at the bottom of every topic note, in
+// reviewer order within the same coverage (never across coverages).
 const PrevNext: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   if (!isTopic(fileData)) return null
-  const pages = topicPages(allFiles)
+  const coverage = coverageOf(fileData)
+  if (coverage === undefined) return null
+  const pages = topicPages(allFiles, coverage)
   const index = pages.findIndex((page) => page.slug === fileData.slug)
   const prev = pages[index - 1]
   const next = pages[index + 1]

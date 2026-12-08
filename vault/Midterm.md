@@ -1,0 +1,45 @@
+---
+title: "PA 102 Midterm Reviewer"
+coverage: "midterm"
+---
+
+Oct 6, 2026
+
+## Contents
+
+**Start**
+
+- [[Topics/00 How to Use|How to use this reviewer]]
+- [[Topics/01 Foundational Concepts|Foundational concepts (before Topic 2)]]
+
+**Topic 2**
+
+- [[Topics/02 Topic 2|Topic 2: Institutional overview of the Philippines]]
+- [[Topics/03 Topic 2.1-2.2|Topic 2.1 to 2.2: Constitutional design and mandates]]
+- [[Topics/04 Topic 2.3|Topic 2.3: Informal institutions]]
+- [[Topics/05 Topic 2.4|Topic 2.4: Context of Philippine governance]]
+- [[Topics/06 Topic 2.5|Topic 2.5: Public demands and the street-level dilemma]]
+
+**Topic 3**
+
+- [[Topics/07 Topic 3.1|Topic 3.1: Precolonial period]]
+- [[Topics/08 Topic 3.2|Topic 3.2: Spanish colonization (1521; 1565 to 1898)]]
+- [[Topics/09 Topic 3.3|Topic 3.3: American colonization (1898 to 1946)]]
+- [[Topics/10 Topic 3.4|Topic 3.4: British and Japanese occupation]]
+- [[Topics/11 Topic 3.5|Topic 3.5: The birth of the mestizo (Agabin)]]
+- [[Topics/12 Topic 3.6|Topic 3.6: The quest for the "Filipino"]]
+- [[Topics/13 Topic 3.7|Topic 3.7: The unconquered Filipinos]]
+
+**Topic 4**
+
+- [[Topics/14 Topic 4.1|Topic 4.1: Hyper Pangulo]]
+
+**Oct 3**
+
+- [[Topics/15 OCT 3 Raw Notes|OCT 3 - RAW NOTES]]
+
+**Practice**
+
+- [[Topics/16 Practice Questions|Likely exam questions]]
+
+[[index|← Choose a coverage]]

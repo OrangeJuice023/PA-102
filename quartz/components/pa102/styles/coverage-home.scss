@@ -1,0 +1,84 @@
+.coverage-home {
+  margin: 0 0 2rem;
+
+  & a {
+    text-decoration: none;
+    background: none;
+  }
+}
+
+.coverage-course {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.coverage-sub {
+  margin: 0.35rem 0 0;
+  color: var(--darkgray);
+}
+
+.coverage-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.coverage-card {
+  display: block;
+  padding: 1.25rem 1.35rem;
+  color: inherit;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+
+  & h2 {
+    margin: 0;
+    font-size: 1.25rem;
+  }
+
+  &:hover {
+    border-color: var(--secondary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+  }
+}
+
+.coverage-card .card-desc,
+.coverage-card .card-meta {
+  font-weight: 400;
+}
+
+.card-desc {
+  margin: 0.5rem 0 0;
+}
+
+.card-meta {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.card-cta {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.card-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-style: italic;
+  color: var(--gray);
+}
+
+@media (max-width: 800px) {
+  .coverage-cards {
+    grid-template-columns: 1fr;
+  }
+}

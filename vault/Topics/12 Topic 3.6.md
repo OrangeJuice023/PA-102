@@ -2,6 +2,7 @@
 title: "Topic 3.6: The quest for the \"Filipino\""
 topic: "3.6"
 order: 12
+coverage: "midterm"
 group: "Topic 3"
 tags:
   - needs-verification
@@ -24,13 +25,13 @@ tags:
 
 - The **1935 Constitution** allowed [[Martial Law|martial law]] for **invasion, insurrection, rebellion, or imminent danger thereof**.
 - **1971 Constitutional Convention** was drafting a new constitution. Marcos used **presidential decrees** to push it through.
-- **Ratification by Citizens' Assemblies** (barangay assemblies), **January 10–15, 1973**, by **show of hands / voice vote**. Sir's example: people were asked "Would you like free rice?" and photos of raised hands became "proof" of a yes vote. **Proclamation No. 1102** declared it ratified (effective about two days later).
+- **Ratification by Citizens' Assemblies** (barangay assemblies), **January 10–15, 1973**, by **show of hands / voice vote**. Lecture example: people were asked "Would you like free rice?" and photos of raised hands became "proof" of a yes vote. **Proclamation No. 1102** declared it ratified (effective about two days later).
 - **1973 structure:** moved toward **parliamentary** government with **Transitory Provisions** and an **Interim National Assembly**.
   - **President = head of state; Prime Minister = head of government.**
   - **Unicameral Batasang Pambansa** (no Senate). Members = mambabatas pambansa; nicknamed "butasan pang-bulsa."
 - **Presidential decrees:** the President made laws, so **executive + legislative power sat in one office**.
 - **1976 amendment** let the President make laws whenever he wanted under martial law. **1976 and 1981 amendments** made the state highly centralized and authoritarian.
-- Galindez: Marcos planned the authoritarian setup through studies in UP, involving two NCPAG professors.
+- A classmate's notes: Marcos planned the authoritarian setup through studies in UP, involving two NCPAG professors.
 - **Key issue:** a parliamentary transition on paper, but continued extraordinary presidential power in practice.
 
 > [!warning] Check
@@ -56,9 +57,9 @@ tags:
 - Branded the **"charter of positive liberties"**: the only PH constitution to mention **love**; direct on **separation of church and state**; **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**).
 - **Filipino ownership focus:** fear of foreign control made us **insular**.
 - Martial law destroyed and centralized the industrial "movers," so we lost domestic capital; capital is still drained abroad (e.g., foreign-controlled telecoms).
-- **Term limits** and **no presidential re-election**: a **double-edged sword**. Even a great president can't continue. Galindez's Mindanao example: defeating one dynasty often just starts a new one, since continuity seems the only way to sustain programs.
+- **Term limits** and **no presidential re-election**: a **double-edged sword**. Even a great president can't continue. The Mindanao example in a classmate's notes: defeating one dynasty often just starts a new one, since continuity seems the only way to sustain programs.
 - **A reaction to martial law:** many fail-safes against corruption, yet corruption persists.
-- **Sir's critique:** **too many fail-safes restrict us**. Example: martial law can't be declared even with China in our seas; only upon actual invasion (landfall), which may be too late.
+- **Lecture critique:** **too many fail-safes restrict us**. Example: martial law can't be declared even with China in our seas; only upon actual invasion (landfall), which may be too late.
 
 ## Centralization vs. decentralization
 
@@ -136,7 +137,7 @@ tags:
 
 **Memory:** ABUEVA = 11 + Parliamentary; PIMENTEL JR. = 12 + Presidential; PIMENTEL III = 11 + Semi-presidential.
 
-- **Galindez's notes:** under **Gloria Arroyo**, a federal-parliamentary plan (11 states, President as figurehead, bicameral parliament) stalled because she wanted to continue as PM. Under Duterte, federalism was pushed more by his party than by Duterte himself.
+- **A classmate's notes:** under **Gloria Arroyo**, a federal-parliamentary plan (11 states, President as figurehead, bicameral parliament) stalled because she wanted to continue as PM. Under Duterte, federalism was pushed more by his party than by Duterte himself.
 - **Teehankee** discusses each system's pros and cons: parliamentary allows a no-confidence vote that can bring down a government; semi-presidential gives the executive more power but spreads it better.
 
 > [!warning] Check
@@ -146,21 +147,21 @@ tags:
 > **Pimentel III / PDP-Laban (2017):** Senate materials describe a **federal model with a hybrid/semi-presidential executive**, built around **11 regional governments**, with a directly elected President as head of State and a Prime Minister heading government.
 
 > [!warning] Check
-> Galindez's notes say Nene Pimentel wanted federal **semi-presidential**. Your notes and class notes say Pimentel **Jr.** = federal-**presidential** and Pimentel **III** = semi-presidential. Confirm which Sir used.
+> A classmate's notes say Nene Pimentel wanted federal **semi-presidential**. Your notes and class notes say Pimentel **Jr.** = federal-**presidential** and Pimentel **III** = semi-presidential. Confirm which version the lecture used.
 
 ## Constitutional interpretation: text and intent
 
 1. **Text:** if the Constitution is **clear**, apply its **ordinary meaning**; no interpretation needed.
-2. **Intent:** only if unclear, look at the records and the **inspiration** behind the provision (Sir mentioned 35 references for checking intent). If the source was "evil" (e.g., Marcos's martial law), later provisions were changed in reaction, such as the legal review of martial law.
+2. **Intent:** only if unclear, look at the records and the **inspiration** behind the provision (the lecture mentioned 35 references for checking intent). If the source was "evil" (e.g., Marcos's martial law), later provisions were changed in reaction, such as the legal review of martial law.
 
 **COMELEC example:** a rule required a majority vote of **all members** of the Commission; 3 of 7 didn't participate. The SC applied the **ordinary meaning**: count the **total composition**.
 
 **Impeachment example (Art. XI, Sec. 3):**
 
 - Conviction needs **two-thirds of all Members of the Senate**: **16 of 24** (Art. VI, Sec. 2 sets 24 senators). "Of the Senate" is clear text, so it can't be reinterpreted.
-- The lecture discussed fewer senators being available to vote (Galindez lists specific senators as unable to participate).
+- The lecture discussed fewer senators being available to vote (a classmate's notes list specific senators as unable to participate).
 
-| Amicus (per Galindez) | View |
+| Amicus (per classmate notes) | View |
 | --- | --- |
 | **CJ Puno** | "All" is contextual: those **qualified and participating** |
 | **CJ Panganiban** | The duty is **truth and justice**; senators judge from where they sit, so not all are needed |
@@ -171,7 +172,7 @@ tags:
 - Your notes also contrast "all members" (common law reading) with "all Senate" (civil law reading), but the notes don't explain it. Ask a classmate.
 
 > [!warning] Check
-> the specific senators Galindez lists as unavailable are current events from lecture, not from a reading. Confirm before writing them on the exam.
+> the specific senators a classmate's notes list as unavailable are current events from lecture, not from a reading. Confirm before writing them on the exam.
 
 ## Essay chain
 

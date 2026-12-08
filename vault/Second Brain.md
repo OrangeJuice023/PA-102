@@ -10,13 +10,13 @@ title: "Second Brain"
 
 **CAR** = administrative region. **BARMM** = autonomous region.
 
-**Connects:** [[05 Topic 2.4|Topic 2.4]] · [[12 Topic 3.6|Topic 3.6]] · [[13 Topic 3.7|Topic 3.7]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/05 Topic 2.4|Topic 2.4]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/13 Topic 3.7|Topic 3.7]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Bureaucracy (Weber)]]
 
 Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 
-**Connects:** [[01 Foundational Concepts|Foundational Concepts]] · [[05 Topic 2.4|Topic 2.4]] · [[09 Topic 3.3|Topic 3.3]] · [[14 Topic 4.1|Topic 4.1]] · [[15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/01 Foundational Concepts|Foundational Concepts]] · [[Topics/05 Topic 2.4|Topic 2.4]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Centralization]]
 
@@ -24,19 +24,19 @@ Bureaucracy = **rational-legal authority** + **division of labor (hierarchy)**.
 
 *Source: PA 102 notes (2–3.7)*
 
-**Connects:** [[07 Topic 3.1|Topic 3.1]] · [[08 Topic 3.2|Topic 3.2]] · [[12 Topic 3.6|Topic 3.6]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/07 Topic 3.1|Topic 3.1]] · [[Topics/08 Topic 3.2|Topic 3.2]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Constitutional Supremacy]]
 
 The Constitution is the **supreme law** that sets the boundaries of public power. Hierarchy: **Constitution → statutes → administrative rules/orders.**
 
-**Connects:** [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[11 Topic 3.5|Topic 3.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[De Facto Government]]
 
 **De facto** = "of the fact": it occupies, so it rules (example: Japanese occupation).
 
-**Connects:** [[01 Foundational Concepts|Foundational Concepts]] · [[09 Topic 3.3|Topic 3.3]] · [[10 Topic 3.4|Topic 3.4]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/01 Foundational Concepts|Foundational Concepts]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/10 Topic 3.4|Topic 3.4]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Decentralization]]
 
@@ -44,7 +44,7 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: PA 102 notes (2–3.7)*
 
-**Connects:** [[12 Topic 3.6|Topic 3.6]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Diskarte]]
 
@@ -52,7 +52,7 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: PA 102 Midterm Reviewer*
 
-**Connects:** [[04 Topic 2.3|Topic 2.3]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Due Process]]
 
@@ -63,15 +63,15 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: SWX class notes*
 
-**Connects:** [[11 Topic 3.5|Topic 3.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Emergency Powers]]
 
 **Emergency Powers** = powers that Congress may authorize the President to exercise by law during war or another national emergency to carry out a declared national policy. The delegation must have restrictions set by Congress and may be withdrawn by Congress.
 
-*Source: Sir's Oct 3 guide*
+*Source: the Oct 3 study guide*
 
-**Connects:** [[14 Topic 4.1|Topic 4.1]] · [[15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Federalism]]
 
@@ -79,13 +79,13 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source not given*
 
-**Connects:** [[12 Topic 3.6|Topic 3.6]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Filipino First Policy]]
 
 **Filipino First policy**, started under **Pres. Carlos P. Garcia**: local businesses and products get priority over foreign ones.
 
-**Connects:** [[02 Topic 2|Topic 2]] · [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/02 Topic 2|Topic 2]] · [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Hiya]]
 
@@ -93,31 +93,31 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: PA 102 Midterm Reviewer*
 
-**Connects:** [[04 Topic 2.3|Topic 2.3]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Informal Institutions]]
 
 **Informal institution** = socially established rules, norms, relationships, or practices that shape behavior even when not written into law.
 
-**Connects:** [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[04 Topic 2.3|Topic 2.3]] · [[06 Topic 2.5|Topic 2.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/06 Topic 2.5|Topic 2.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Judicial Review]]
 
 **Expanded judicial review:** courts can review **any branch** for **grave abuse of discretion**.
 
-**Connects:** [[02 Topic 2|Topic 2]] · [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[11 Topic 3.5|Topic 3.5]] · [[15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/02 Topic 2|Topic 2]] · [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Malolos Constitution]]
 
 **Malolos Constitution:** free and independent republic, popular sovereignty, representative and responsible government, 3 branches, religious freedom, **separation of Church and State**.
 
-**Connects:** [[08 Topic 3.2|Topic 3.2]] · [[09 Topic 3.3|Topic 3.3]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/08 Topic 3.2|Topic 3.2]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Martial Law]]
 
 **Martial law** exists to counter paramount force and revolt/insurrection.
 
-**Connects:** [[01 Foundational Concepts|Foundational Concepts]] · [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[05 Topic 2.4|Topic 2.4]] · [[09 Topic 3.3|Topic 3.3]] · [[12 Topic 3.6|Topic 3.6]] · [[14 Topic 4.1|Topic 4.1]] · [[15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/01 Foundational Concepts|Foundational Concepts]] · [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/05 Topic 2.4|Topic 2.4]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/15 OCT 3 Raw Notes|OCT 3 Raw Notes]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Mestizo Legal System]]
 
@@ -125,15 +125,15 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: PA 102 notes (2–3.7)*
 
-**Connects:** [[11 Topic 3.5|Topic 3.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Pagdamay]]
 
 **Pagdamay** = a Filipino value of fraternity, solidarity, and helping or supporting others, especially through shared concern and collective action. In the PA 102 discussion, it helps explain why fraternity became associated with the Filipino pangulo regime.
 
-*Source: Galindez's notes*
+*Source: classmate's notes*
 
-**Connects:** [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Pakikisama]]
 
@@ -141,21 +141,21 @@ The Constitution is the **supreme law** that sets the boundaries of public power
 
 *Source: PA 102 Midterm Reviewer*
 
-**Connects:** [[04 Topic 2.3|Topic 2.3]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Pangulo Regime]]
 
 **Pangulo Regime** = a political regime characterized by the supremacy of the executive, where the President holds a central position over the state’s many bureaucracies and exercises broad political and administrative influence. Agpalo contrasts it with the parliamentary system’s legislative supremacy and the presidential system’s balance/separation of powers.
 
-*Source: Galindez's notes*
+*Source: classmate's notes*
 
-**Connects:** [[08 Topic 3.2|Topic 3.2]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/08 Topic 3.2|Topic 3.2]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Patronage]]
 
 The **patronage / spoils system** (jobs given as political rewards).
 
-**Connects:** [[01 Foundational Concepts|Foundational Concepts]] · [[04 Topic 2.3|Topic 2.3]] · [[12 Topic 3.6|Topic 3.6]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/01 Foundational Concepts|Foundational Concepts]] · [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Philippine Constabulary]]
 
@@ -163,7 +163,7 @@ The **patronage / spoils system** (jobs given as political rewards).
 
 *Source: SWX class notes*
 
-**Connects:** [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[09 Topic 3.3|Topic 3.3]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Police Power]]
 
@@ -171,28 +171,28 @@ The **patronage / spoils system** (jobs given as political rewards).
 
 *Source: SWX class notes*
 
-**Connects:** [[11 Topic 3.5|Topic 3.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Separation of Powers]]
 
 Separation of powers **prevents concentrating** legislative, executive, and judicial power in one branch.
 
-**Connects:** [[02 Topic 2|Topic 2]] · [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[08 Topic 3.2|Topic 3.2]] · [[12 Topic 3.6|Topic 3.6]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/02 Topic 2|Topic 2]] · [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/08 Topic 3.2|Topic 3.2]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Sovereignty]]
 
 **Sovereignty** = free from external influence; can be **transferred to a successor**.
 
-**Connects:** [[01 Foundational Concepts|Foundational Concepts]] · [[03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[07 Topic 3.1|Topic 3.1]] · [[08 Topic 3.2|Topic 3.2]] · [[09 Topic 3.3|Topic 3.3]] · [[10 Topic 3.4|Topic 3.4]] · [[11 Topic 3.5|Topic 3.5]] · [[12 Topic 3.6|Topic 3.6]] · [[14 Topic 4.1|Topic 4.1]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/01 Foundational Concepts|Foundational Concepts]] · [[Topics/03 Topic 2.1-2.2|Topic 2.1–2.2]] · [[Topics/07 Topic 3.1|Topic 3.1]] · [[Topics/08 Topic 3.2|Topic 3.2]] · [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/10 Topic 3.4|Topic 3.4]] · [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/12 Topic 3.6|Topic 3.6]] · [[Topics/14 Topic 4.1|Topic 4.1]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Unincorporated Territory]]
 
 The PH was an **unincorporated territory** of the US.
 
-**Connects:** [[09 Topic 3.3|Topic 3.3]] · [[11 Topic 3.5|Topic 3.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/09 Topic 3.3|Topic 3.3]] · [[Topics/11 Topic 3.5|Topic 3.5]] · [[Topics/16 Practice Questions|Practice Questions]]
 
 ### [[Utang na Loob]]
 
 A **"debt of good will"** from receiving someone's kindness.
 
-**Connects:** [[02 Topic 2|Topic 2]] · [[04 Topic 2.3|Topic 2.3]] · [[05 Topic 2.4|Topic 2.4]] · [[06 Topic 2.5|Topic 2.5]] · [[16 Practice Questions|Practice Questions]]
+**Connects:** [[Topics/02 Topic 2|Topic 2]] · [[Topics/04 Topic 2.3|Topic 2.3]] · [[Topics/05 Topic 2.4|Topic 2.4]] · [[Topics/06 Topic 2.5|Topic 2.5]] · [[Topics/16 Practice Questions|Practice Questions]]

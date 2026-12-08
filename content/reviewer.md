@@ -1,10 +1,10 @@
 # PA 102 Midterm Reviewer
 
-Oct 6, 2026 · @Gervi Paulo Corado
+Oct 6, 2026
 
 ## How to use this reviewer
 
-Study Sir's lecture points first. Your classmate is right: the exam comes mostly from lecture, and the readings are only references. This reviewer uses only your main sources: your "so far" notes (plus your 4.1 notes), Galindez's lecture notes, Sir's midterms message, and Sir's Oct 3 guide. The 177-page class notes are left out to keep it lean. Topics 2 to 3.2 follow your notes; Galindez fills gaps and is the main cross-check for 3.3 to 4.1. Sir's own materials win any conflict. It is still a draft, so check anything that looks off against the lecture.
+Study the lecture's key points first. Your classmate is right: the exam comes mostly from lecture, and the readings are only references. This reviewer uses only your main sources: your "so far" notes (plus your 4.1 notes), a classmate's lecture notes, the midterms message, and the Oct 3 study guide. The 177-page class notes are left out to keep it lean. Topics 2 to 3.2 follow your notes; A classmate's notes fill gaps and are the main cross-check for 3.3 to 4.1. The lecturer's own materials win any conflict. It is still a draft, so check anything that looks off against the lecture.
 
 | Part | Weight | Format | Notes |
 | --- | --- | --- | --- |
@@ -13,13 +13,13 @@ Study Sir's lecture points first. Your classmate is right: the exam comes mostly
 
 **Coverage:** Foundational Concepts up to the Executive Bureaucracy and the Hyper Pangulo sections of the syllabus.
 
-**Study tip from Sir's own Oct 3 guide:** Sir writes in short legal bullets, uses the exact constitutional wording, and lists powers and their limits. Expect questions like "What is X?", "Give the limits of Y", and "Distinguish A from B." Memorize definitions word for word, and know the limit or exception attached to each power.
+**Study tip from the Oct 3 study guide:** It uses short legal bullets, uses the exact constitutional wording, and lists powers and their limits. Expect questions like "What is X?", "Give the limits of Y", and "Distinguish A from B." Memorize definitions word for word, and know the limit or exception attached to each power.
 
 **About the Presidency topic:** You asked to leave out "The Philippine Presidency and Executive Bureaucracy" since you have separate notes. That topic only appears in the OCT 3 - RAW NOTES section (copied exactly, as you asked) and in the exam questions built from it. The topic sections do not add new notes on it. Each topic section starts with an "In plain words" summary, then the detailed notes.
 
 ## Foundational concepts (before Topic 2)
 
-This part is in the exam coverage but sits before Topic 2. It comes from Galindez's lecture notes.
+This part is in the exam coverage but sits before Topic 2. It comes from a classmate's lecture notes.
 
 **In plain words:** a State needs people, territory, government, and sovereignty. The government acts for the State, and the bureaucracy does the day-to-day work. Public administration should be guided by values, not only by efficiency.
 
@@ -31,7 +31,7 @@ This part is in the exam coverage but sits before Topic 2. It comes from Galinde
   2. The **Roaring 20s**: more wealth, and the belief that government shouldn't interfere with the private sector.
 - Then the **Great Depression** hit. People realized that without government, no one saves the economy when it fails.
 - **Dwight Waldo**: PA should follow a **pyramid of values**, not just the **3 Es** (efficiency, economy, effectiveness).
-- **Sir's example of PA without values:** EO 66 under Duterte prioritized enforcing anti-drug laws. The dichotomy made PA "cold-hearted": it asked how to neutralize drug users, not why people turned to drugs or how health services could help.
+- **Lecture example of PA without values:** EO 66 under Duterte prioritized enforcing anti-drug laws. The dichotomy made PA "cold-hearted": it asked how to neutralize drug users, not why people turned to drugs or how health services could help.
 
 ### What is a State?
 
@@ -81,7 +81,7 @@ Head of state, head of government, chief executive, general supervisor of LGUs, 
 | Polity | What it means |
 | --- | --- |
 | **Bureaucratic polity** | Run by a **technocratic elite** |
-| **Proprietary polity** | **Weak state institutions**, strong **resource elites**. Sir's point: in the PH, resource elites dictate what state institutions do. |
+| **Proprietary polity** | **Weak state institutions**, strong **resource elites**. The lecture's point: in the PH, resource elites dictate what state institutions do. |
 
 > **Check:** The "iron cage" reference is Weber's metaphor for the dehumanizing effects of rationalization; it is not a separate feature but describes the consequence of specialization + impersonality.
 
@@ -96,7 +96,7 @@ Head of state, head of government, chief executive, general supervisor of LGUs, 
 | 1. **Written down** | Constitution, statutes (Congress), admin issuances (President, admin agencies), jurisprudence or **"case law"** (Supreme Court) | The formal, legal picture |
 | 2. **Believed to exist** | People's own perceptions of government | Often goes **against** what is written |
 | 3. **Actually exists** | Org charts, citizen's charters, mission and vision, each office's real hierarchy | Hard to see: you need the issue first, and to find it you must **diagnose** (organizational diagnosis) |
-| 4. **Actually needed** | The government we need after finding and diagnosing the issues | From Galindez's lecture notes |
+| 4. **Actually needed** | The government we need after finding and diagnosing the issues | From a classmate's lecture notes |
 
 Different scholars give different perspectives on what is needed.
 
@@ -136,12 +136,12 @@ Different scholars give different perspectives on what is needed.
 
 - **Feliciano:** lays out the whole structure of the State and government: its power, functions, and control.
 - **The 3 branches:** **Art. VI = Legislative, Art. VII = Executive, Art. VIII = Judicial.**
-- Beyond the 3 branches are the **independent bodies** (Constitutional Commissions, Ombudsman). They protect the integrity of government and people, like a "fourth branch" (Galindez compares this to Australia).
-- **Sir's (LTD's) own way of ranking institutions:** by **power**, **function**, and **independent bodies**.
+- Beyond the 3 branches are the **independent bodies** (Constitutional Commissions, Ombudsman). They protect the integrity of government and people, like a "fourth branch" (a classmate's notes compare this to Australia).
+- **The lecturer's own way of ranking institutions:** by **power**, **function**, and **independent bodies**.
 - **Administrative State** = the State intervenes in the economy.
 - **Quasi-legislative power:** Congress is slow, so agencies issue rules (election, human rights, civil service rules) to make things move faster.
 
-> **Check:** Galindez's notes say Legislative = Art. 7, Executive = Art. 8, Judicial = Art. 9. That is wrong. Your notes are correct (VI, VII, VIII).
+> **Check:** A classmate's notes say Legislative = Art. 7, Executive = Art. 8, Judicial = Art. 9. That is wrong. Your notes are correct (VI, VII, VIII).
 
 > **Check:** The Civil Service Act (Act No. 5) was enacted **September 19, 1900** — not "November 31, 1900" (November has only 30 days).
 
@@ -152,7 +152,7 @@ Different scholars give different perspectives on what is needed.
 **Readings:** Civil Code Art. 7; Manila Prince Hotel; Tañada; Sameer Overseas.
 
 - The Constitution is the **supreme law** that sets the boundaries of public power. Hierarchy: **Constitution → statutes → administrative rules/orders.**
-- **4 keywords (Sir's):**
+- **4 keywords (lecture):**
 
 | Keyword | Meaning |
 | --- | --- |
@@ -189,7 +189,7 @@ Different scholars give different perspectives on what is needed.
 | --- | --- | --- |
 | Meaning | The **very bonds of society** | Advance the **general interests** of society |
 | Nature | **Compulsory** | **Optional**; support functions the private sector can also manage |
-| Examples | See the 8 below | Public works, public education, public charity, health and safety regulations, regulation of trade and industry. Galindez adds inventions and scientific discovery. |
+| Examples | See the 8 below | Public works, public education, public charity, health and safety regulations, regulation of trade and industry. A classmate's notes add inventions and scientific discovery. |
 
 **The 8 constituent functions:**
 
@@ -221,7 +221,7 @@ Different scholars give different perspectives on what is needed.
 - **Art. XI, Sec. 1:** **Public office is a public trust.** Art. XI sets accountability for the President, VP, SC justices, Constitutional Commission members, and the Ombudsman.
 - **Calalang v. Williams** (1940) is in the syllabus here, but neither set of notes covers it.
 
-> **Check:** your notes say Art. III is about **citizenship** under the **1973** Constitution. For the **1987** Constitution, **Art. III = Bill of Rights** and **Art. IV = Citizenship**. Galindez's notes match this.
+> **Check:** your notes say Art. III is about **citizenship** under the **1973** Constitution. For the **1987** Constitution, **Art. III = Bill of Rights** and **Art. IV = Citizenship**. A classmate's notes match this.
 
 **Public finance mandates:** Constitution; Admin Code Bk. VI; **State Audit Code (1978)**. These govern government spending and public money.
 
@@ -244,14 +244,14 @@ Different scholars give different perspectives on what is needed.
 
 These hold officials accountable for misusing public funds or using their position for personal gain.
 
-### How the 1987 Constitution responded to Marcos (Galindez)
+### How the 1987 Constitution responded to Marcos
 
 - **Expanded judicial review:** courts can review **any branch** for **grave abuse of discretion**.
 - **Martial law time limit:** **60 days**; any extension is subject to review and approval.
 
-> **Check:** Galindez cites these as "Sec. 8, Art. 2, par. 2" and "Sec. 18, Art. 8." The standard cites are **Art. VIII, Sec. 1(2)** (judicial review) and **Art. VII, Sec. 18** (martial law).
+> **Check:** A classmate's notes cite these as "Sec. 8, Art. 2, par. 2" and "Sec. 18, Art. 8." The standard cites are **Art. VIII, Sec. 1(2)** (judicial review) and **Art. VII, Sec. 18** (martial law).
 
-> **Check:** Galindez wrote "Commonwealth 1936." Standard: the Commonwealth was inaugurated on **November 15, 1935**. The 1936 date refers to Constitution Day, not the Commonwealth inauguration.
+> **Check:** A classmate's notes say "Commonwealth 1936." Standard: the Commonwealth was inaugurated on **November 15, 1935**. The 1936 date refers to Constitution Day, not the Commonwealth inauguration.
 
 ### Core idea
 
@@ -297,7 +297,7 @@ These hold officials accountable for misusing public funds or using their positi
 - **The problem isn't gratitude itself.** It's when **personal obligation overrides fair evaluation** of candidates and performance.
 - **Limit:** a small qualitative study, so it **can't be generalized** to all Filipino voters.
 
-> **Check:** The study's Class E finding (lower-income voters valuing immediate help) and the targeting of lower-income voters more heavily are from the De Joya et al. data — confirm with Sir's slides whether both points were discussed in lecture.
+> **Check:** The study's Class E finding (lower-income voters valuing immediate help) and the targeting of lower-income voters more heavily are from the De Joya et al. data — confirm with the lecture slides whether both points were discussed in lecture.
 
 ### 2.3.3 Diskarte
 
@@ -344,10 +344,10 @@ These hold officials accountable for misusing public funds or using their positi
 - **Positive:** "Ayokong mapahiya yung ibang tao" → consideration. **Negative:** "Ayokong magsalita kasi baka ma-offend sila" → silence.
 - **PA example:** formal rule: "Report the wrongdoing." Informal pressure: "Wag na, nakakahiya." Result: **silence**.
 - **Mendoza (2025):** hiya, tino, and bait are not fixed traits but **"vernacular grammars"** people use to judge political scandals.
-- **Galindez:** hiya can be **abused** for social control ("walang hiya," "ano ba sasabihin ng iba?"). "Walang hiya" is a **colonial** idea not grounded in **kapwa**, tied to **panghihimasok** (entering without consent) and **pananakop** (taking without consent).
+- **A classmate's notes:** hiya can be **abused** for social control ("walang hiya," "ano ba sasabihin ng iba?"). "Walang hiya" is a **colonial** idea not grounded in **kapwa**, tied to **panghihimasok** (entering without consent) and **pananakop** (taking without consent).
 - **Hiya + pakikisama:** when the ICC arrested Duterte, supporters claimed disgracing him disgraced the whole country.
 
-> **Check:** Mendoza's "vernacular grammars" (hiya, tino, bait as interpretive lenses for political scandals) and Galindez's colonial critique of "walang hiya" (linking it to panghihimasok/pananakop, not kapwa) — both are from the lecture readings.
+> **Check:** Mendoza's "vernacular grammars" (hiya, tino, bait as interpretive lenses for political scandals) and the colonial critique of "walang hiya" in a classmate's notes (linking it to panghihimasok/pananakop, not kapwa) — both are from the lecture readings.
 
 ### Core idea of 2.3
 
@@ -371,7 +371,7 @@ The question is not "are Filipino values good or bad?" It's **how do informal in
 - **Weddings** were community affairs; the man took the woman's name; **divorce** existed, with property split by who was at fault.
 - Regardless of belief, they believed in an **afterlife**.
 
-> **Check:** The Ayala Museum notes emphasize material culture (stilts, weaving, metalworking) and social practices (community weddings, divorce, matrilocal naming) as evidence of precolonial sophistication — confirm the marriage/property details match Sir's lecture.
+> **Check:** The Ayala Museum notes emphasize material culture (stilts, weaving, metalworking) and social practices (community weddings, divorce, matrilocal naming) as evidence of precolonial sophistication — confirm the marriage/property details match the lecture.
 
 ### 2.4.2 Niels Mulder: "Filipino Identity: The Haunting Question"
 
@@ -409,7 +409,7 @@ The question is not "are Filipino values good or bad?" It's **how do informal in
 - About **500 years** of colonization and invasion distorted our identity.
 - **Safe academic framing:** present problems should be understood through **historical development**, not as isolated modern problems.
 
-> **Check:** The Filipino Story Studio narrative (kapwa/bayanihan/kabutihang loob → 500 years of colonization → distorted identity) is a popular framing — confirm Sir's lecture treated it as a narrative lens, not academic theory.
+> **Check:** The Filipino Story Studio narrative (kapwa/bayanihan/kabutihang loob → 500 years of colonization → distorted identity) is a popular framing — confirm the lecture treated it as a narrative lens, not academic theory.
 
 ### 2.4.5 FEATR: "How Dangerous is Mindanao?"
 
@@ -455,9 +455,9 @@ Philippine governance is not produced by institutions alone: **history + identit
 - **March 2026 Pulse Asia:** **affordable food 41%**, **reducing corruption 26%**, **jobs/livelihood 24%**.
 - **July 2026 Pulse Asia:** face-to-face interviews with **2,400 Filipino adults**, nationwide, including 2028 electoral preferences.
 - Pulse Asia describes its surveys as systematic measurement of public opinion on key issues.
-- **Sir's point:** not the exact percentages, but that citizens have **concrete, immediate** demands.
+- **Lecture point:** not the exact percentages, but that citizens have **concrete, immediate** demands.
 
-> **Check:** Baroña (Manila Times, July 2026) and Pulse Asia (March/July 2026) are the two public-opinion sources — Sir's lecture point is the *concreteness* of demands, not the exact percentages.
+> **Check:** Baroña (Manila Times, July 2026) and Pulse Asia (March/July 2026) are the two public-opinion sources — The lecture's point is the *concreteness* of demands, not the exact percentages.
 
 ### 2.5.3 Street-level dilemma
 
@@ -477,7 +477,7 @@ Philippine governance is not produced by institutions alone: **history + identit
 ### 2.5.5 Esguerra: Why Robin Padilla led the senatorial survey
 
 - The point is not the prediction, but **why voters respond** to certain figures.
-- Galindez's notes: surveys and lists can be biased; some have low response rates. Much of the vote is about **name, identity, and who they support**: Padilla backed Duterte, so a Duterte fanbase backs Padilla, regardless of credentials.
+- A classmate's notes: surveys and lists can be biased; some have low response rates. Much of the vote is about **name, identity, and who they support**: Padilla backed Duterte, so a Duterte fanbase backs Padilla, regardless of credentials.
 - Connects to Dulay & Arguelles: political behavior is not explained by platforms or ideology alone.
 
 ### 2.5.6 Dulay & Arguelles (2026): "The Contemporary Filipino Voter"
@@ -510,9 +510,9 @@ These figures describe that one dataset before the 2025 election, not all Filipi
 - **Ideology is weak:** most voters call themselves **centrists**; little left-right split.
 - **Broad agreement** on redistributive economic policy. **Differences** on social issues: death penalty, mandatory ROTC, divorce.
 - **Duterte alignment is the most electorally potent and polarizing:** Duterte supporters were much more likely to vote for Duterte-endorsed senatorial candidates.
-- **Galindez's takeaway:** PH politics runs on factions, demographics, and loyalty, not even charisma or misinformation alone. Personality + faction + region + social identity, not just left vs. right.
+- **Takeaway from a classmate's notes:** PH politics runs on factions, demographics, and loyalty, not even charisma or misinformation alone. Personality + faction + region + social identity, not just left vs. right.
 
-> **Check:** Dulay & Arguelles (2026) pre-2025 election data — the 4 factions (Duterte 37.8%, Opposition 26.4%, None 21.2%, Marcos 14.5%) and regional splits (Marcos→Luzon, Duterte→Mindanao, Opposition→Visayas) are lecture-specific — confirm the exact percentages with Sir's slides.
+> **Check:** Dulay & Arguelles (2026) pre-2025 election data — the 4 factions (Duterte 37.8%, Opposition 26.4%, None 21.2%, Marcos 14.5%) and regional splits (Marcos→Luzon, Duterte→Mindanao, Opposition→Visayas) are lecture-specific — confirm the exact percentages with the lecture slides.
 
 ### Why 2.5 matters for PA
 
@@ -560,7 +560,7 @@ The contrast is **not absolute**: they traded, migrated, fought, intermarried, a
 
 ### "Baranganic" societies
 
-Sir stresses that the barangay was **not just a small village**.
+The lecture stresses that the barangay was **not just a small village**.
 
 | Scholar | View |
 | --- | --- |
@@ -578,7 +578,7 @@ Sir stresses that the barangay was **not just a small village**.
 | --- | --- |
 | **Atubang sa Datu** | Administrative role under the datu |
 | **Council of Elders** | Advisory and community authority |
-| **Baylan / Catalonan** | **Spiritual authority**; could be a **woman or a queer man** (Sir) |
+| **Baylan / Catalonan** | **Spiritual authority**; could be a **woman or a queer man** (lecture) |
 | **Umalohokan / Paratawag** | Announcer |
 | **Tribute collector** | Collected tribute or contributions |
 
@@ -601,9 +601,9 @@ Sir stresses that the barangay was **not just a small village**.
 - The sea was **not a barrier**. It was a **geo-political + geo-strategic + geo-economic** space that connected peoples, goods, and services.
 - **Tanah air** ("land-water") / a **"water-land" or liquid world**: land and sea interconnected. **Sea → movement → trade → interaction → political/economic power.**
 - **Malay World peoples:** Malays of the Straits of Malacca, Minangkabaus, Javanese, Bugis, Tagalogs, Tausugs.
-- **Sir's major maritime societies:** **Tagalog, Tausug, Magindanawon, Marawi, Iranun/Illanun.** Major **non-maritime** society: **Ifugao**.
+- **Major maritime societies (lecture):** **Tagalog, Tausug, Magindanawon, Marawi, Iranun/Illanun.** Major **non-maritime** society: **Ifugao**.
 
-> **Check:** Talib's "tanah air" (land-water/liquid world) concept and the geo-political/strategic/economic sea space — the maritime societies list (Tagalog, Tausug, Magindanawon, Marawi, Iranun) vs. non-maritime (Ifugao) is Sir's specific classification.
+> **Check:** Talib's "tanah air" (land-water/liquid world) concept and the geo-political/strategic/economic sea space — the maritime societies list (Tagalog, Tausug, Magindanawon, Marawi, Iranun) vs. non-maritime (Ifugao) is the lecture's specific classification.
 
 ### The Philippines in Maritime Asia (Abinales & Amoroso)
 
@@ -622,7 +622,7 @@ The PH was part of **Maritime Asia**, not an isolated archipelago: early politie
 | c. 1450 | **Sayyid Abu Bakr** founds the **Sulu Sultanate** |
 | 1521 | **Magellan** arrives |
 
-> **Check:** The Maritime Asia timeline (Laguna Copperplate 900 CE, Butuan 1001, Islam to Sulu c.1275, Sulu Sultanate c.1450) — confirm the exact dates with Sir's slides; some sources vary by a few decades.
+> **Check:** The Maritime Asia timeline (Laguna Copperplate 900 CE, Butuan 1001, Islam to Sulu c.1275, Sulu Sultanate c.1450) — confirm the exact dates with the lecture slides; some sources vary by a few decades.
 
 ### Main idea of 3.1
 
@@ -634,7 +634,7 @@ The precolonial Philippines was **not a single nation-state**, but **not isolate
 
 ### Conquest and the colonial state
 
-- **Sir's conquest structure:** **Friar → Captain → Army** (religious + political + military power).
+- **Conquest structure (lecture):** **Friar → Captain → Army** (religious + political + military power).
 - **1521** = first contact (**Magellan**). **1565** = permanent rule begins (**Legazpi**).
 - **Precolonial political communities → Spanish conquest → colonial state.**
 - **Elizalde:** Spanish rule (1565–1898) changed over time: different colonial models and economic regimes reorganized political, economic, social, and cultural life.
@@ -713,7 +713,7 @@ Possible penalties: fines, dismissal, imprisonment, property sequestration.
 - Brought together executive departments, legislature, local government, judiciary, and constitutional rules.
 - **Malolos Constitution:** free and independent republic, popular sovereignty, representative and responsible government, 3 branches, religious freedom, **separation of Church and State**.
 - **Structure:** Republic → Legislature (Assembly), Executive (President + Cabinet), Judiciary (Supreme Court). Features: separation of powers, continuing legislature, strong President of the Cabinet, accountability to the legislature, indirect elections.
-- **Sir's final slide:** a shift toward **Haring Bayang Katagalugan**, later **Filipinas**; separation of Church and State; national unity; international recognition; government should **not stay in military hands**.
+- **Final lecture slide:** a shift toward **Haring Bayang Katagalugan**, later **Filipinas**; separation of Church and State; national unity; international recognition; government should **not stay in military hands**.
 
 > **Check:** Malolos Constitution (popular sovereignty, 3 branches, Church-State separation) — the tension: on paper it looked parliamentary (President elected by Assembly), but Art. 99 transitory provisions gave Aguinaldo decree powers during the war. Agpalo calls it a "true pangulo regime" — this tension is revisited in Topic 4.1.
 
@@ -733,17 +733,17 @@ Resistance **before** La Liga was often local, economic, parochial, and defensiv
 
 ## Topic 3.3: American colonization (1898 to 1946) \[NEEDS VERIFICATION\]
 
-**\[NEEDS VERIFICATION\] Topics 3.3 to 4.1 come from your uncertain notes, cross-checked with Galindez's lecture notes. Double-check them with your classmates before you memorize.** Lines marked **Check:** are where the notes disagree with each other or with standard history.
+**\[NEEDS VERIFICATION\] Topics 3.3 to 4.1 come from your uncertain notes, cross-checked with a classmate's lecture notes. Double-check them with your classmates before you memorize.** Lines marked **Check:** are where the notes disagree with each other or with standard history.
 
 **In plain words:** the US built the PH state through a civil service, English-language schools, and a military police, and slowly let Filipinos take part. But the US kept sovereignty. This is where our militarized governance and copied American system come from.
 
-### Legal status (Galindez)
+### Legal status
 
 - The PH was an **unincorporated territory** of the US.
 - The **First Philippine Republic never had sovereignty**; it was a **belligerent de facto** government. Sovereignty passed from **Spain to the US**, so the US represented the PH internationally and replaced the de facto Philippine government.
 - The Americans removed the powers Filipinos had over local governments and replaced them.
 
-### McKinley's orders (Galindez)
+### McKinley's orders
 
 1. Establish order and municipal government.
 2. Build the state and conquer the rest of the territory (Mindanao).
@@ -755,7 +755,7 @@ Resistance **before** La Liga was often local, economic, parochial, and defensiv
 2. **Public education:** free elementary and secondary schooling, because a democracy needs literate citizens. **English** as the common language, since Filipinos had no unified language. The first English-speaking Filipinos became teachers. Spain had avoided teaching Spanish widely for fear it would give Filipinos too much **cohesion** and lead to uprisings. Tagalog was considered (newspapers used it), but the Americans **vetoed vernaculars** until the end of colonial rule.
 3. **Philippine Constabulary (1901 to 1991):** a **gendarmerie** (military doing law enforcement) replacing the insular police. Regulated firearms, handled **health emergencies** (no health department yet), expanded telegraph and postal systems, suppressed brigandage and insurrection, supervised local police.
 
-- **Sir's point:** the Constabulary is why PH governance is **militarized**: military and police handle disasters and health crises, even the pandemic. The US wanted to demilitarize colonies but keep a security force. It was raised to **suppress its own people**, which shaped soldiers' attitudes during martial law.
+- **Lecture point:** the Constabulary is why PH governance is **militarized**: military and police handle disasters and health crises, even the pandemic. The US wanted to demilitarize colonies but keep a security force. It was raised to **suppress its own people**, which shaped soldiers' attitudes during martial law.
 - **Failures:** **land policy** (land reform without support; farmers went back to tenancy) and **tax policy** (one peso for a poor peasant, only 35 pesos for a rich landowner).
 
 > **Check:** **Civil Service Act (Act No. 5) was enacted September 19, 1900** — do not memorize "November 31, 1900" (November has 30 days).
@@ -767,13 +767,13 @@ Resistance **before** La Liga was often local, economic, parochial, and defensiv
 ### Special provinces (Mindanao, Cordillera)
 
 - Areas Spain barely colonized, mostly non-Christian. Both were held under **military control**; some local leaders saw the US as protection for their trade from Filipino control.
-- **Two governments (Galindez):** the main Government of the PH and the special **Moro Province** under a military governor. The Americans had no prior experience with Islam. The Moro Province was never integrated; local leaders stayed under American control.
+- **Two governments (classmate notes):** the main Government of the PH and the special **Moro Province** under a military governor. The Americans had no prior experience with Islam. The Moro Province was never integrated; local leaders stayed under American control.
 - **Bureau of Non-Christian Tribes:** shifted from religious to **ethno-racial** categories; said **"Filipino" applied only to Christians**. Non-Christians were still seen as uncivilized.
 - Constabulary officers thought integration was **two generations away**. The army eventually handed power to civilian leaders in Manila.
 - **Legacy:** non-Christians became "minority outsiders," and the **American-drawn map** shaped the Bangsamoro territory Islamic movements fight for.
-- The **Sultan of Sulu** surrendered sovereignty through a **memorandum agreement** with the US (Galindez).
+- The **Sultan of Sulu** surrendered sovereignty through a **memorandum agreement** with the US (classmate notes).
 
-> **Check:** your notes say the Sultan surrendered sovereignty "by 1950" and the Sabah incursion was in "2012." Standard dates: the **Carpenter Agreement, 1915**, and the **Lahad Datu standoff, 2013**. Ask what Sir said.
+> **Check:** your notes say the Sultan surrendered sovereignty "by 1950" and the Sabah incursion was in "2012." Standard dates: the **Carpenter Agreement, 1915**, and the **Lahad Datu standoff, 2013**. Ask what the lecturer said.
 
 ### Organic laws and structure
 
@@ -783,11 +783,11 @@ Resistance **before** La Liga was often local, economic, parochial, and defensiv
 | **Jones Law** | **Aug. 29, 1916** | The upper house (Philippine Commission) became the **Philippine Senate**, with a **Senate President**: the first local use of "President." |
 | **Commonwealth** | **1935** | First government of our own: President **Manuel Quezon**, VP, cabinet |
 
-- **Structure under the Philippine Bill (Galindez):** US President → Governor → Executive Bureau, alongside the Philippine Assembly and Supreme Court. Later the Commission was the upper house and the Assembly the lower house.
-- **Galindez's summary:** 1902, everything dictated by the US (Cooper Act) → 1916, Senate and Senate President → Commonwealth.
-- **Senate history (Galindez):** the National Assembly (1935) became bicameral (1940). Senators were first elected by **senatorial districts** (drawn arbitrarily), later dissolved; districts became administrative regions. After **1973**, senators no longer represented regions but served as a **national check** guarding democracy against the executive.
+- **Structure under the Philippine Bill:** US President → Governor → Executive Bureau, alongside the Philippine Assembly and Supreme Court. Later the Commission was the upper house and the Assembly the lower house.
+- **Summary from a classmate's notes:** 1902, everything dictated by the US (Cooper Act) → 1916, Senate and Senate President → Commonwealth.
+- **Senate history (classmate notes):** the National Assembly (1935) became bicameral (1940). Senators were first elected by **senatorial districts** (drawn arbitrarily), later dissolved; districts became administrative regions. After **1973**, senators no longer represented regions but served as a **national check** guarding democracy against the executive.
 
-> **Check:** Galindez wrote "Commonwealth 1936." Standard: the Commonwealth was inaugurated **November 15, 1935**.
+> **Check:** A classmate's notes say "Commonwealth 1936." Standard: the Commonwealth was inaugurated **November 15, 1935**.
 
 ### Malcolm: rise of constitutional thought
 
@@ -810,7 +810,7 @@ Resistance **before** La Liga was often local, economic, parochial, and defensiv
 - **Taft-era observers:** some favorable, some critical.
 - **Sofia de Veyra:** women in government, medicine (UP School of Hygiene), and public health.
 - **Rafael Palma** (in your notes as a reading).
-- **Sir's counterpoint:** Filipino women already reached high positions despite American limits. **So who is really immature?**
+- **Lecture counterpoint:** Filipino women already reached high positions despite American limits. **So who is really immature?**
 - Filipinos were **divided** on what they wanted from independence.
 
 ### Big idea of 3.3
@@ -833,7 +833,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 **The invasion:**
 
 - Japanese immigrants in Manila were **sleeper agents** for about a decade, so Manila fell quickly, surrounded from the inside.
-- Japanese planes bombed **Davao, Cebu, Iloilo, then Manila**, surprising the Americans. Galindez notes a massacre of people at a fiesta near the Welcome Rotonda in QC.
+- Japanese planes bombed **Davao, Cebu, Iloilo, then Manila**, surprising the Americans. A classmate's notes mention a massacre of people at a fiesta near the Welcome Rotonda in QC.
 - The Americans fled to **Corregidor**, then Australia. **Quezon** was already at Corregidor and left with the government in exile.
 - **Jorge B. Vargas** and **José Abad Santos** were left behind to deal with the Japanese. **Abad Santos** (Supreme Court Chief Justice) was taken with his family to Mindanao and **executed** for refusing to bow to the imperial flag.
 
@@ -855,7 +855,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 
 **Link to Foundational concepts:** Japan was a **de facto government by paramount force** (an invading force overwhelming the defenders), not a de jure government.
 
-> **Check:** Galindez wrote "1934 constitution." Standard: **1935 Constitution**. The sovereignty distinction — Japan as de facto (paramount force) vs. Quezon's government-in-exile maintaining de jure sovereignty — is the lecture's framing.
+> **Check:** A classmate's notes say "1934 constitution." Standard: **1935 Constitution**. The sovereignty distinction — Japan as de facto (paramount force) vs. Quezon's government-in-exile maintaining de jure sovereignty — is the lecture's framing.
 
 > **Check:** **José Abad Santos** executed for refusing allegiance to the Japanese flag; **Jorge B. Vargas** collaborated without shifting allegiance — both followed Quezon/MacArthur guidance.
 
@@ -873,7 +873,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 - **Dec. 10, 1898:** **Treaty of Paris**: Spain cedes the PH to the US for **$20 million**.
 - **Feb. 1899:** Philippine-American War.
 - The **US War Department** (Secretary **Elihu Root**) ran PH affairs.
-- **Sir's point:** the takeover was not just military; it became a **legal and institutional transformation**.
+- **Lecture point:** the takeover was not just military; it became a **legal and institutional transformation**.
 
 ### 3 levels of American penetration
 
@@ -883,7 +883,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 
 **Conquest → institutionalization → legal hybridization.**
 
-### What Spain left vs. what America added (Sir's lecture)
+### What Spain left vs. what America added (lecture)
 
 | Spanish changes | American changes |
 | --- | --- |
@@ -894,7 +894,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 
 - **Fun fact:** the **easement of light and view** lets you act against a structure that blocks your window's light.
 
-> **Check:** The Spanish/American legal divide table (Código Civil/Comercio/Penal vs. constitutionalism/police power/due process) and the "easement of light and view" example are Sir's lecture framing.
+> **Check:** The Spanish/American legal divide table (Código Civil/Comercio/Penal vs. constitutionalism/police power/due process) and the "easement of light and view" example are the lecture's framing.
 
 ### Constitutionalism and the colonial contradiction
 
@@ -938,7 +938,7 @@ American rule built institutions and let Filipinos participate, but **kept sover
 | --- | --- |
 | Apply established legal rules | Find the **appropriate solution with respect to the rights involved**: fairness, remedies, balancing rights |
 
-Over time, law and equity **merged**. (Galindez: common law used to be just courts of equity; when merged with courts of law, law and rights were combined.)
+Over time, law and equity **merged**. (a classmate's notes: common law used to be just courts of equity; when merged with courts of law, law and rights were combined.)
 
 | Civil law | Common law |
 | --- | --- |
@@ -990,13 +990,13 @@ We are a **mix of both**, and the two can say completely different things.
 
 - The **1935 Constitution** allowed martial law for **invasion, insurrection, rebellion, or imminent danger thereof**.
 - **1971 Constitutional Convention** was drafting a new constitution. Marcos used **presidential decrees** to push it through.
-- **Ratification by Citizens' Assemblies** (barangay assemblies), **January 10–15, 1973**, by **show of hands / voice vote**. Sir's example: people were asked "Would you like free rice?" and photos of raised hands became "proof" of a yes vote. **Proclamation No. 1102** declared it ratified (effective about two days later).
+- **Ratification by Citizens' Assemblies** (barangay assemblies), **January 10–15, 1973**, by **show of hands / voice vote**. Lecture example: people were asked "Would you like free rice?" and photos of raised hands became "proof" of a yes vote. **Proclamation No. 1102** declared it ratified (effective about two days later).
 - **1973 structure:** moved toward **parliamentary** government with **Transitory Provisions** and an **Interim National Assembly**.
   - **President = head of state; Prime Minister = head of government.**
   - **Unicameral Batasang Pambansa** (no Senate). Members = mambabatas pambansa; nicknamed "butasan pang-bulsa."
 - **Presidential decrees:** the President made laws, so **executive + legislative power sat in one office**.
 - **1976 amendment** let the President make laws whenever he wanted under martial law. **1976 and 1981 amendments** made the state highly centralized and authoritarian.
-- Galindez: Marcos planned the authoritarian setup through studies in UP, involving two NCPAG professors.
+- A classmate's notes: Marcos planned the authoritarian setup through studies in UP, involving two NCPAG professors.
 - **Key issue:** a parliamentary transition on paper, but continued extraordinary presidential power in practice.
 
 > **Check:** The 1973 Constitution ratification (Citizens' Assemblies, Jan 10-15 1973, show of hands, "free rice" example, Proclamation 1102) and the parliamentary-on-paper vs. presidential-in-practice tension are lecture frames.
@@ -1021,9 +1021,9 @@ We are a **mix of both**, and the two can say completely different things.
 - Branded the **"charter of positive liberties"**: the only PH constitution to mention **love**; direct on **separation of church and state**; **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**).
 - **Filipino ownership focus:** fear of foreign control made us **insular**.
 - Martial law destroyed and centralized the industrial "movers," so we lost domestic capital; capital is still drained abroad (e.g., foreign-controlled telecoms).
-- **Term limits** and **no presidential re-election**: a **double-edged sword**. Even a great president can't continue. Galindez's Mindanao example: defeating one dynasty often just starts a new one, since continuity seems the only way to sustain programs.
+- **Term limits** and **no presidential re-election**: a **double-edged sword**. Even a great president can't continue. The Mindanao example in a classmate's notes: defeating one dynasty often just starts a new one, since continuity seems the only way to sustain programs.
 - **A reaction to martial law:** many fail-safes against corruption, yet corruption persists.
-- **Sir's critique:** **too many fail-safes restrict us**. Example: martial law can't be declared even with China in our seas; only upon actual invasion (landfall), which may be too late.
+- **Lecture critique:** **too many fail-safes restrict us**. Example: martial law can't be declared even with China in our seas; only upon actual invasion (landfall), which may be too late.
 
 ### Centralization vs. decentralization
 
@@ -1100,28 +1100,28 @@ We are a **mix of both**, and the two can say completely different things.
 
 **Memory:** ABUEVA = 11 + Parliamentary; PIMENTEL JR. = 12 + Presidential; PIMENTEL III = 11 + Semi-presidential.
 
-- **Galindez's notes:** under **Gloria Arroyo**, a federal-parliamentary plan (11 states, President as figurehead, bicameral parliament) stalled because she wanted to continue as PM. Under Duterte, federalism was pushed more by his party than by Duterte himself.
+- **A classmate's notes:** under **Gloria Arroyo**, a federal-parliamentary plan (11 states, President as figurehead, bicameral parliament) stalled because she wanted to continue as PM. Under Duterte, federalism was pushed more by his party than by Duterte himself.
 - **Teehankee** discusses each system's pros and cons: parliamentary allows a no-confidence vote that can bring down a government; semi-presidential gives the executive more power but spreads it better.
 
 > **Check:** **Pimentel Jr. (2008) / Senate Resolution No. 10:** Official Senate materials describe **Joint Congressional Resolution No. 10** as proposing **11 federal states + one federal administrative region (Metro Manila)** with a **presidential form retained**. Treat the "12 autonomous regions" line above as a conflicting class-note version, not the verified 2008 proposal.
 
 > **Check:** **Pimentel III / PDP-Laban (2017):** Senate materials describe a **federal model with a hybrid/semi-presidential executive**, built around **11 regional governments**, with a directly elected President as head of State and a Prime Minister heading government.
 
-> **Check:** Galindez's notes say Nene Pimentel wanted federal **semi-presidential**. Your notes and class notes say Pimentel **Jr.** = federal-**presidential** and Pimentel **III** = semi-presidential. Confirm which Sir used.
+> **Check:** A classmate's notes say Nene Pimentel wanted federal **semi-presidential**. Your notes and class notes say Pimentel **Jr.** = federal-**presidential** and Pimentel **III** = semi-presidential. Confirm which version the lecture used.
 
 ### Constitutional interpretation: text and intent
 
 1. **Text:** if the Constitution is **clear**, apply its **ordinary meaning**; no interpretation needed.
-2. **Intent:** only if unclear, look at the records and the **inspiration** behind the provision (Sir mentioned 35 references for checking intent). If the source was "evil" (e.g., Marcos's martial law), later provisions were changed in reaction, such as the legal review of martial law.
+2. **Intent:** only if unclear, look at the records and the **inspiration** behind the provision (the lecture mentioned 35 references for checking intent). If the source was "evil" (e.g., Marcos's martial law), later provisions were changed in reaction, such as the legal review of martial law.
 
 **COMELEC example:** a rule required a majority vote of **all members** of the Commission; 3 of 7 didn't participate. The SC applied the **ordinary meaning**: count the **total composition**.
 
 **Impeachment example (Art. XI, Sec. 3):**
 
 - Conviction needs **two-thirds of all Members of the Senate**: **16 of 24** (Art. VI, Sec. 2 sets 24 senators). "Of the Senate" is clear text, so it can't be reinterpreted.
-- The lecture discussed fewer senators being available to vote (Galindez lists specific senators as unable to participate).
+- The lecture discussed fewer senators being available to vote (a classmate's notes list specific senators as unable to participate).
 
-| Amicus (per Galindez) | View |
+| Amicus (per classmate notes) | View |
 | --- | --- |
 | **CJ Puno** | "All" is contextual: those **qualified and participating** |
 | **CJ Panganiban** | The duty is **truth and justice**; senators judge from where they sit, so not all are needed |
@@ -1131,7 +1131,7 @@ We are a **mix of both**, and the two can say completely different things.
 - **Art. XI, Sec. 1:** accountability → loyalty and responsibility → **truth and justice**.
 - Your notes also contrast "all members" (common law reading) with "all Senate" (civil law reading), but the notes don't explain it. Ask a classmate.
 
-> **Check:** the specific senators Galindez lists as unavailable are current events from lecture, not from a reading. Confirm before writing them on the exam.
+> **Check:** the specific senators a classmate's notes list as unavailable are current events from lecture, not from a reading. Confirm before writing them on the exam.
 
 ### Essay chain
 
@@ -1143,7 +1143,7 @@ We are a **mix of both**, and the two can say completely different things.
 
 **Big question:** how can distinct communities with their own identities, territories, and histories be integrated into the Filipino state while keeping **meaningful autonomy**?
 
-> **Check:** The V2 framing separates Bangsamoro (land + dispossession + self-government) and Cordillera (ancestral land + resistance + autonomy) as two distinct chains — confirm this matches Sir's lecture structure.
+> **Check:** The V2 framing separates Bangsamoro (land + dispossession + self-government) and Cordillera (ancestral land + resistance + autonomy) as two distinct chains — confirm this matches the lecture's structure.
 
 ### Cordillera
 
@@ -1157,7 +1157,7 @@ We are a **mix of both**, and the two can say completely different things.
 | **1990** | First attempt; **only Ifugao** approved |
 | **1998** | Second attempt; **only Apayao** approved |
 
-- **Why (Galindez):** the tribes **did not trust each other** and didn't want to be governed by each other.
+- **Why (classmate notes):** the tribes **did not trust each other** and didn't want to be governed by each other.
 - So there is no Cordillera autonomous region, only the **Cordillera Administrative Region (CAR)**. **Administrative recognition ≠ full constitutional autonomy.**
 
 > **Check:** The 1990 (Ifugao only) and 1998 (Apayao only) autonomy plebiscites failed due to inter-tribal distrust and fear of "bureaucratic autonomy" without real resource control — CAR (EO 220, 1987) is administrative, not constitutional autonomy.
@@ -1187,7 +1187,7 @@ We are a **mix of both**, and the two can say completely different things.
 
 **In plain words:** there isn't one bureaucracy but many, and all of them answer to the President. The PH has a **pangulo regime** where the **executive is supreme**, rooted in the value of **pagdamay** (fraternity). It's "hyper" because many gaps let the President dominate.
 
-**Sources:** your 4.1 notes, cross-checked with Galindez. The President's specific powers (control, qualified political agency, reorganization, appointments) are in **OCT 3 - RAW NOTES**, so they aren't repeated here.
+**Sources:** your 4.1 notes, cross-checked with a classmate's notes. The President's specific powers (control, qualified political agency, reorganization, appointments) are in **OCT 3 - RAW NOTES**, so they aren't repeated here.
 
 ### Not one bureaucracy, but many
 
@@ -1207,7 +1207,7 @@ We are a **mix of both**, and the two can say completely different things.
 
 **All these bureaucracies are run by the President.** That's the Philippine pangulo regime.
 
-> **Check:** The functional breakdown (each branch, independent bodies, state finance fiscal/monetary, public corporations LGUs/GOCCs, national security + military separate, law enforcement PNP/SAF/Coast Guard, regional autonomous/administrative, intergovernmental) — all under presidential prerogative — is Sir's lecture punchline.
+> **Check:** The functional breakdown (each branch, independent bodies, state finance fiscal/monetary, public corporations LGUs/GOCCs, national security + military separate, law enforcement PNP/SAF/Coast Guard, regional autonomous/administrative, intergovernmental) — all under presidential prerogative — is the lecture's punchline.
 
 ### Agpalo's pangulo regime
 
@@ -1234,7 +1234,7 @@ We are a **mix of both**, and the two can say completely different things.
 | **Corazon Aquino** | 1986 Freedom Constitution; laws issued as **executive orders**, e.g., the **Administrative Code (EO 292)** and the **Family Code**. Like Aguinaldo's, her decrees were **transitory**. |
 | **Gloria Arroyo** | Declared a **state of national emergency**, using emergency powers. Questioned in court. **SC:** the President may declare it, but **only Congress can grant the exercise of emergency powers**. Seen as an attempt to create a regime. |
 
-> **Check:** Galindez wrote that the SC said Arroyo "can declare martial law." Your 4.1 notes say **state of national emergency**. Go with your notes, but confirm.
+> **Check:** A classmate's notes say the SC said Arroyo "can declare martial law." Your 4.1 notes say **state of national emergency**. Go with your notes, but confirm.
 
 **Regime vs. model of a regime:**
 
@@ -1271,11 +1271,11 @@ We are a **mix of both**, and the two can say completely different things.
 - **Assuming office:** the SC said **Arroyo** assumed office through the **direct exercise of democracy**, recognized by the sovereign Filipino people. **Cory** assumed office through **revolution**.
 - The President is like an **edge case**: the only real bound is the **Bill of Rights**.
 
-> **Check:** the case names for the Cory and Arroyo rulings aren't in your notes. Commonly cited: **Lawyers League v. Aquino (1986)** and **Estrada v. Desierto (2001)**. Confirm with Sir's slides.
+> **Check:** the case names for the Cory and Arroyo rulings aren't in your notes. Commonly cited: **Lawyers League v. Aquino (1986)** and **Estrada v. Desierto (2001)**. Confirm with the lecture slides.
 
 ### Immunity from suit
 
-- You **can't sue the President during incumbency**. Origin: the old idea that "the king can do no wrong" (Galindez: a bit contradictory).
+- You **can't sue the President during incumbency**. Origin: the old idea that "the king can do no wrong" (a classmate's notes call this a bit contradictory).
 - Suits are **deferred**, not erased; they can pile up ("pwedeng maipon").
 - Covers **liabilities only**, not accountability.
 - **Workaround:** file the case against the **Executive Secretary**.
@@ -1358,7 +1358,7 @@ The Philippine Presidency and Executive Bureaucracy
 
 ## Likely exam questions
 
-Comprehensive active-recall practice bank aligned with Sir LTD's midterm exam specifications: 60% individual written exam (multiple choice, identification, fill in the blanks, distinctions, scenarios, doctrines), 40% team Jeopardy quiz game (5 categories × 5 point values from 100 to 500 points), essay and synthesis prompts, and multi-theme Final Jeopardy questions.
+Comprehensive active-recall practice bank aligned with the midterm exam specifications: 60% individual written exam (multiple choice, identification, fill in the blanks, distinctions, scenarios, doctrines), 40% team Jeopardy quiz game (5 categories × 5 point values from 100 to 500 points), essay and synthesis prompts, and multi-theme Final Jeopardy questions.
 
 ### Written exam practice questions
 
@@ -1574,11 +1574,11 @@ Practice traditional written-exam retrieval across all covered topics. Try answe
 
 104. **Enumeration.** [3.2] What is the "Kartilya ng Katipunan," and what is its core formula linking personal morality, social equality, and national liberation?
 
-105. **Identification.** [3.2] Sir's "conquest structure" describing the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
+105. **Identification.** [3.2] The "conquest structure" describing the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
 
 106. **Short answer.** [3.6] Describe the institutional structure of government under the 1973 Constitution during the Marcos era, including the roles of the President and Prime Minister and the composition of the legislature.
 
-107. **Short answer.** [3.6] What are three distinctive features of the 1987 Constitution that set it apart as a reaction to authoritarian rule, and what is Sir's critique of these features?
+107. **Short answer.** [3.6] What are three distinctive features of the 1987 Constitution that set it apart as a reaction to authoritarian rule, and what is the lecture's critique of these features?
 
 108. **Short answer.** [2.4] According to the Filipino Story Studio narrative, what were the three core values of early Filipino society, and how did roughly 500 years of colonization distort them?
 
@@ -1796,11 +1796,11 @@ Practice traditional written-exam retrieval across all covered topics. Try answe
 
 104. The **Kartilya ng Katipunan** was the Katipunan's moral and political code. Its core formula: **personal morality → social equality → national liberation**. It taught equality, brotherhood, defense of the oppressed, good character, duty, respect for women, and equality regardless of status or race.
 
-105. Sir's **"conquest structure"**: **Friar → Captain → Army** — the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
+105. The **"conquest structure"**: **Friar → Captain → Army** — the tripartite alliance of religious, political, and military power that underpinned Spanish colonial rule.
 
 106. The 1973 Constitution moved toward a **parliamentary** government: the **President** was head of state and the **Prime Minister** was head of government; the legislature was a **unicameral Batasang Pambansa** (no Senate), whose members were called mambabatas pambansa. In practice, however, presidential decrees meant **executive and legislative power sat in one office**.
 
-107. Distinctive 1987 features: (1) branded the **"charter of positive liberties"** — the only PH constitution to mention **love**; (2) directly addresses **separation of church and state**; (3) **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**). Sir's critique: **too many fail-safes restrict us** — for example, martial law cannot be declared even with China in our seas, only upon actual invasion (landfall), which may be too late.
+107. Distinctive 1987 features: (1) branded the **"charter of positive liberties"** — the only PH constitution to mention **love**; (2) directly addresses **separation of church and state**; (3) **empowers the judiciary** against the other branches (a shift **from legislative to judicial supremacy**). Lecture critique: **too many fail-safes restrict us** — for example, martial law cannot be declared even with China in our seas, only upon actual invasion (landfall), which may be too late.
 
 108. The three core values were **kapwa** (shared self, equalness), **bayanihan** (togetherness), and **kabutihang loob** (kindness). Under these values women held high places, leaders were expected to rule fairly, and guests felt welcome. Roughly **500 years of colonization and invasion** — Spanish slavery and forced assimilation, American individualism, and Japanese distortion — eroded these values and distorted Filipino identity.
 
